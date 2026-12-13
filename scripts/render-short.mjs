@@ -107,7 +107,8 @@ try {
     let last = -1;
     await renderMedia({...common, inputProps, outputLocation, frameRange: sample ?? frames,
       codec: 'h264', crf: plan.crf, x264Preset: 'veryfast', audioCodec: 'aac', audioBitrate: '320k', pixelFormat: 'yuv420p',
-      concurrency: 1, disallowParallelEncoding: true, offthreadVideoThreads: 1,
+      imageFormat: 'jpeg', jpegQuality: 94,
+      concurrency: 1, disallowParallelEncoding: false, offthreadVideoThreads: 1,
       offthreadVideoCacheSizeInBytes: 64 * 1024 * 1024,
       ffmpegOverride: ({args}) => [...args.slice(0, -1), '-threads', String(plan.cpuLimit), args.at(-1)],
       onProgress: ({progress}) => {

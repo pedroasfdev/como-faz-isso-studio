@@ -24,7 +24,7 @@
         "expression": "fainted",
         "pose": "fainted_pilot",
         "x": 270,
-        "y": 870,
+        "y": 850,
         "scale": 1.45,
         "shirtColor": "#f8fafc",
         "accessories": ["pilot_cap"]
@@ -33,8 +33,8 @@
         "expression": "shocked",
         "pose": "hands_up_panic",
         "x": 760,
-        "y": 845,
-        "scale": 1.55,
+        "y": 825,
+        "scale": 1.5,
         "shirtColor": "#2f7cf6",
         "particles": ["exclamation", "sweat"]
       }
@@ -69,8 +69,8 @@
         "expression": "sweating",
         "pose": "shrug",
         "x": 760,
-        "y": 850,
-        "scale": 1.5,
+        "y": 825,
+        "scale": 1.48,
         "shirtColor": "#2f7cf6",
         "cueExpression": {"word": "nivelado", "fallback": 0.65, "to": "determined"},
         "cuePose": {"word": "nivelado", "fallback": 0.65, "to": "pointing_left"}
@@ -181,7 +181,6 @@
         "x": 540,
         "y": 740,
         "scale": 1.04,
-        "cue": {"word": "sete", "fallback": 0.38},
         "data": {
           "squawk": "7700",
           "mode": "AUTOLAND"

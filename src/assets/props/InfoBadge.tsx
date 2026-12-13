@@ -32,15 +32,15 @@ export function InfoBadge({
       transform={`translate(${x} ${y + (1 - phase) * 32}) scale(${scale * (0.9 + 0.1 * phase)})`}
       opacity={phase}
     >
-      <rect x={-370} y={-78} width={740} height={156} rx={24} fill={tone.bg} stroke={tone.border} strokeWidth={5} />
+      <rect x={-420} y={-78} width={840} height={156} rx={24} fill={tone.bg} stroke={tone.border} strokeWidth={5} />
       {kind === 'warning-banner' && (
-        <g transform="translate(-310 0)">
+        <g transform="translate(-355 0)">
           <polygon points="0,-32 30,24 -30,24" fill={tone.border} />
           <text x={0} y={14} fill="#141824" fontSize={34} fontWeight="900" textAnchor="middle">!</text>
         </g>
       )}
       <text
-        x={kind === 'warning-banner' ? -255 : 0}
+        x={kind === 'warning-banner' ? -295 : 0}
         y={subtitle ? -10 : 12}
         fill={tone.accent}
         fontSize={44}
@@ -52,10 +52,10 @@ export function InfoBadge({
       </text>
       {subtitle && (
         <text
-          x={kind === 'warning-banner' ? -255 : 0}
+          x={kind === 'warning-banner' ? -295 : 0}
           y={40}
           fill={tone.text}
-          fontSize={27}
+          fontSize={23}
           fontFamily="StudioBody, sans-serif"
           fontWeight="700"
           textAnchor={kind === 'warning-banner' ? 'start' : 'middle'}

@@ -41,9 +41,6 @@ export function StormCockpit({
     return {x: x0 - y0 * 0.24, y: y0, len, alpha: 0.28 + (seed % 40) / 100};
   });
 
-  // Blinking cockpit master warning light
-  const warningPulse = 0.45 + 0.55 * Math.abs(Math.sin(time * 7.5));
-
   return (
     <g>
       <defs>
@@ -55,10 +52,6 @@ export function StormCockpit({
         <linearGradient id="cockpitMetal" x1="0" y1="0" x2="0" y2="1">
           <stop offset="0%" stopColor="#1e2736" />
           <stop offset="100%" stopColor="#0e131d" />
-        </linearGradient>
-        <linearGradient id="flashGlow" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0%" stopColor="#e0f2fe" stopOpacity={flash * 0.55} />
-          <stop offset="100%" stopColor="#38bdf8" stopOpacity={flash * 0.12} />
         </linearGradient>
       </defs>
 
@@ -148,11 +141,43 @@ export function StormCockpit({
       <polygon points="0,170 95,220 65,980 0,980" fill="#111827" stroke="#283548" strokeWidth={3} />
       <polygon points="1080,170 985,220 1015,980 1080,980" fill="#111827" stroke="#283548" strokeWidth={3} />
       <rect x={522} y={220} width={36} height={740} fill="#111827" stroke="#283548" strokeWidth={3} />
+    </g>
+  );
+}
+
+export function StormCockpitForeground({
+  time,
+  sceneTime,
+  stormIntensity = 1,
+  lightningFrames = [0.55, 3.1, 5.7],
+  horizonTilt = 0,
+}: {
+  time: number;
+  sceneTime: number;
+  stormIntensity?: number;
+  lightningFrames?: number[];
+  horizonTilt?: number;
+}) {
+  const flash = computeLightning(sceneTime, lightningFrames) * stormIntensity;
+  const warningPulse = 0.45 + 0.55 * Math.abs(Math.sin(time * 7.5));
+
+  return (
+    <g>
+      <defs>
+        <linearGradient id="cockpitMetalFg" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="#1e2736" />
+          <stop offset="100%" stopColor="#0e131d" />
+        </linearGradient>
+        <linearGradient id="flashGlowFg" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="#e0f2fe" stopOpacity={flash * 0.48} />
+          <stop offset="100%" stopColor="#38bdf8" stopOpacity={flash * 0.14} />
+        </linearGradient>
+      </defs>
 
       {/* Glareshield / Lower cockpit dashboard */}
       <path
         d="M0 950 L1080 950 L1080 1920 L0 1920 Z"
-        fill="url(#cockpitMetal)"
+        fill="url(#cockpitMetalFg)"
         stroke="#334155"
         strokeWidth={4}
       />
@@ -207,8 +232,8 @@ export function StormCockpit({
         </text>
       </g>
 
-      {/* Dynamic lightning ambient wash across entire cockpit */}
-      {flash > 0.02 && <rect x={0} y={0} width={1080} height={1920} fill="url(#flashGlow)" />}
+      {/* Dynamic lightning ambient wash across entire cockpit & characters */}
+      {flash > 0.02 && <rect x={0} y={0} width={1080} height={1920} fill="url(#flashGlowFg)" />}
     </g>
   );
 }

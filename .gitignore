@@ -1,6 +1,6 @@
 # Dependências e ambientes
 node_modules/
-.venv/
+.venv
 
 # Caches, renderizações e mídias geradas
 .cache/

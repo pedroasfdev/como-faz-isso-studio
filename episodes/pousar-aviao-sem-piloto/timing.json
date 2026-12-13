@@ -1,0 +1,1975 @@
+{
+  "duration": 49.9,
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "gancho",
+      "start": 0.0,
+      "end": 7.2975,
+      "text": "Os dois pilotos desmaiaram no meio de uma tempestade e só sobrou você na cabine. Se puxar o manche agora, pode derrubar o avião."
+    },
+    {
+      "id": "regra",
+      "start": 7.2975,
+      "end": 15.6351,
+      "text": "Regra número um: não desligue o piloto automático. Mesmo com chuva forte e raios lá fora, o computador já está segurando o avião nivelado."
+    },
+    {
+      "id": "radio",
+      "start": 15.6351,
+      "end": 27.1998,
+      "text": "Passo dois: coloque o fone, aperte o botão P T T no manche e fale Mayday, piloto incapacitado. Se ninguém responder, sintonize cento e vinte e um ponto cinco."
+    },
+    {
+      "id": "torre",
+      "start": 27.1998,
+      "end": 35.3433,
+      "text": "A torre chama um piloto experiente daquele modelo pro rádio e pode pedir o código sete sete zero zero no radar. Você não vai pousar na mão."
+    },
+    {
+      "id": "pouso",
+      "start": 35.3433,
+      "end": 44.3326,
+      "text": "Botão por botão, a torre te guia pra alinhar o sistema Autoland com a pista. O próprio avião desce, toca o chão e ativa os freios sozinho."
+    },
+    {
+      "id": "encerramento",
+      "start": 44.3326,
+      "end": 49.9,
+      "text": "Você conseguiria manter a calma nessa cabine? Comenta qual outro como faz isso você quer ver aqui."
+    }
+  ],
+  "words": [
+    {
+      "w": "Os",
+      "s": 0.11,
+      "e": 0.2223,
+      "scene": "gancho"
+    },
+    {
+      "w": "dois",
+      "s": 0.2626,
+      "e": 0.3951,
+      "scene": "gancho"
+    },
+    {
+      "w": "pilotos",
+      "s": 0.4354,
+      "e": 0.8433,
+      "scene": "gancho"
+    },
+    {
+      "w": "desmaiaram",
+      "s": 0.8942,
+      "e": 1.4846,
+      "scene": "gancho"
+    },
+    {
+      "w": "no",
+      "s": 1.5047,
+      "e": 1.5767,
+      "scene": "gancho"
+    },
+    {
+      "w": "meio",
+      "s": 1.6477,
+      "e": 1.8416,
+      "scene": "gancho"
+    },
+    {
+      "w": "de",
+      "s": 1.8714,
+      "e": 1.9126,
+      "scene": "gancho"
+    },
+    {
+      "w": "uma",
+      "s": 1.9433,
+      "e": 2.0249,
+      "scene": "gancho"
+    },
+    {
+      "w": "tempestade",
+      "s": 2.0653,
+      "e": 2.6354,
+      "scene": "gancho"
+    },
+    {
+      "w": "e",
+      "s": 2.7679,
+      "e": 2.8696,
+      "scene": "gancho"
+    },
+    {
+      "w": "só",
+      "s": 2.931,
+      "e": 3.0433,
+      "scene": "gancho"
+    },
+    {
+      "w": "sobrou",
+      "s": 3.0942,
+      "e": 3.3486,
+      "scene": "gancho"
+    },
+    {
+      "w": "você",
+      "s": 3.3793,
+      "e": 3.5626,
+      "scene": "gancho"
+    },
+    {
+      "w": "na",
+      "s": 3.6337,
+      "e": 3.6846,
+      "scene": "gancho"
+    },
+    {
+      "w": "cabine.",
+      "s": 3.7249,
+      "e": 4.2039,
+      "scene": "gancho"
+    },
+    {
+      "w": "Se",
+      "s": 4.5907,
+      "e": 4.7135,
+      "scene": "gancho"
+    },
+    {
+      "w": "puxar",
+      "s": 4.7644,
+      "e": 5.0696,
+      "scene": "gancho"
+    },
+    {
+      "w": "o",
+      "s": 5.11,
+      "e": 5.131,
+      "scene": "gancho"
+    },
+    {
+      "w": "manche",
+      "s": 5.1714,
+      "e": 5.4161,
+      "scene": "gancho"
+    },
+    {
+      "w": "agora,",
+      "s": 5.4363,
+      "e": 5.9249,
+      "scene": "gancho"
+    },
+    {
+      "w": "pode",
+      "s": 6.0267,
+      "e": 6.2407,
+      "scene": "gancho"
+    },
+    {
+      "w": "derrubar",
+      "s": 6.281,
+      "e": 6.6275,
+      "scene": "gancho"
+    },
+    {
+      "w": "o",
+      "s": 6.6582,
+      "e": 6.6784,
+      "scene": "gancho"
+    },
+    {
+      "w": "avião.",
+      "s": 6.7196,
+      "e": 7.1775,
+      "scene": "gancho"
+    },
+    {
+      "w": "Regra",
+      "s": 7.3975,
+      "e": 7.7133,
+      "scene": "regra"
+    },
+    {
+      "w": "número",
+      "s": 7.7853,
+      "e": 8.08,
+      "scene": "regra"
+    },
+    {
+      "w": "um:",
+      "s": 8.1212,
+      "e": 8.3861,
+      "scene": "regra"
+    },
+    {
+      "w": "não",
+      "s": 8.6712,
+      "e": 8.8546,
+      "scene": "regra"
+    },
+    {
+      "w": "desligue",
+      "s": 8.8844,
+      "e": 9.2414,
+      "scene": "regra"
+    },
+    {
+      "w": "o",
+      "s": 9.2616,
+      "e": 9.2817,
+      "scene": "regra"
+    },
+    {
+      "w": "piloto",
+      "s": 9.323,
+      "e": 9.6686,
+      "scene": "regra"
+    },
+    {
+      "w": "automático.",
+      "s": 9.6896,
+      "e": 10.4125,
+      "scene": "regra"
+    },
+    {
+      "w": "Mesmo",
+      "s": 10.6975,
+      "e": 11.0028,
+      "scene": "regra"
+    },
+    {
+      "w": "com",
+      "s": 11.0335,
+      "e": 11.1458,
+      "scene": "regra"
+    },
+    {
+      "w": "chuva",
+      "s": 11.1861,
+      "e": 11.3905,
+      "scene": "regra"
+    },
+    {
+      "w": "forte",
+      "s": 11.4712,
+      "e": 11.7975,
+      "scene": "regra"
+    },
+    {
+      "w": "e",
+      "s": 11.8379,
+      "e": 11.8993,
+      "scene": "regra"
+    },
+    {
+      "w": "raios",
+      "s": 11.9703,
+      "e": 12.2046,
+      "scene": "regra"
+    },
+    {
+      "w": "lá",
+      "s": 12.2554,
+      "e": 12.337,
+      "scene": "regra"
+    },
+    {
+      "w": "fora,",
+      "s": 12.4186,
+      "e": 12.8563,
+      "scene": "regra"
+    },
+    {
+      "w": "o",
+      "s": 13.0098,
+      "e": 13.0809,
+      "scene": "regra"
+    },
+    {
+      "w": "computador",
+      "s": 13.1317,
+      "e": 13.6309,
+      "scene": "regra"
+    },
+    {
+      "w": "já",
+      "s": 13.6914,
+      "e": 13.7528,
+      "scene": "regra"
+    },
+    {
+      "w": "está",
+      "s": 13.794,
+      "e": 13.9467,
+      "scene": "regra"
+    },
+    {
+      "w": "segurando",
+      "s": 14.0282,
+      "e": 14.4554,
+      "scene": "regra"
+    },
+    {
+      "w": "o",
+      "s": 14.4756,
+      "e": 14.4967,
+      "scene": "regra"
+    },
+    {
+      "w": "avião",
+      "s": 14.5572,
+      "e": 14.8221,
+      "scene": "regra"
+    },
+    {
+      "w": "nivelado.",
+      "s": 14.8633,
+      "e": 15.5151,
+      "scene": "regra"
+    },
+    {
+      "w": "Passo",
+      "s": 15.7351,
+      "e": 16.0509,
+      "scene": "radio"
+    },
+    {
+      "w": "dois:",
+      "s": 16.1017,
+      "e": 16.5395,
+      "scene": "radio"
+    },
+    {
+      "w": "coloque",
+      "s": 16.8246,
+      "e": 17.1403,
+      "scene": "radio"
+    },
+    {
+      "w": "o",
+      "s": 17.171,
+      "e": 17.1912,
+      "scene": "radio"
+    },
+    {
+      "w": "fone,",
+      "s": 17.2421,
+      "e": 17.721,
+      "scene": "radio"
+    },
+    {
+      "w": "aperte",
+      "s": 17.9044,
+      "e": 18.271,
+      "scene": "radio"
+    },
+    {
+      "w": "o",
+      "s": 18.2912,
+      "e": 18.3114,
+      "scene": "radio"
+    },
+    {
+      "w": "botão",
+      "s": 18.3526,
+      "e": 18.6886,
+      "scene": "radio"
+    },
+    {
+      "w": "P",
+      "s": 18.7289,
+      "e": 18.8307,
+      "scene": "radio"
+    },
+    {
+      "w": "T",
+      "s": 19.014,
+      "e": 19.086,
+      "scene": "radio"
+    },
+    {
+      "w": "T",
+      "s": 19.2386,
+      "e": 19.3202,
+      "scene": "radio"
+    },
+    {
+      "w": "no",
+      "s": 19.4517,
+      "e": 19.5333,
+      "scene": "radio"
+    },
+    {
+      "w": "manche",
+      "s": 19.5947,
+      "e": 20.0017,
+      "scene": "radio"
+    },
+    {
+      "w": "e",
+      "s": 20.1553,
+      "e": 20.2667,
+      "scene": "radio"
+    },
+    {
+      "w": "fale",
+      "s": 20.3281,
+      "e": 20.6535,
+      "scene": "radio"
+    },
+    {
+      "w": "Mayday,",
+      "s": 20.8368,
+      "e": 21.4377,
+      "scene": "radio"
+    },
+    {
+      "w": "piloto",
+      "s": 21.5912,
+      "e": 22.0184,
+      "scene": "radio"
+    },
+    {
+      "w": "incapacitado.",
+      "s": 22.1202,
+      "e": 23.0877,
+      "scene": "radio"
+    },
+    {
+      "w": "Se",
+      "s": 23.6991,
+      "e": 23.821,
+      "scene": "radio"
+    },
+    {
+      "w": "ninguém",
+      "s": 23.8517,
+      "e": 24.086,
+      "scene": "radio"
+    },
+    {
+      "w": "responder,",
+      "s": 24.1263,
+      "e": 24.7579,
+      "scene": "radio"
+    },
+    {
+      "w": "sintonize",
+      "s": 24.9105,
+      "e": 25.4605,
+      "scene": "radio"
+    },
+    {
+      "w": "cento",
+      "s": 25.5017,
+      "e": 25.807,
+      "scene": "radio"
+    },
+    {
+      "w": "e",
+      "s": 25.8272,
+      "e": 25.8482,
+      "scene": "radio"
+    },
+    {
+      "w": "vinte",
+      "s": 25.9088,
+      "e": 26.1228,
+      "scene": "radio"
+    },
+    {
+      "w": "e",
+      "s": 26.143,
+      "e": 26.1842,
+      "scene": "radio"
+    },
+    {
+      "w": "um",
+      "s": 26.2553,
+      "e": 26.3061,
+      "scene": "radio"
+    },
+    {
+      "w": "ponto",
+      "s": 26.357,
+      "e": 26.5807,
+      "scene": "radio"
+    },
+    {
+      "w": "cinco.",
+      "s": 26.6114,
+      "e": 27.0798,
+      "scene": "radio"
+    },
+    {
+      "w": "A",
+      "s": 27.2803,
+      "e": 27.3409,
+      "scene": "torre"
+    },
+    {
+      "w": "torre",
+      "s": 27.4224,
+      "e": 27.647,
+      "scene": "torre"
+    },
+    {
+      "w": "chama",
+      "s": 27.6874,
+      "e": 27.9014,
+      "scene": "torre"
+    },
+    {
+      "w": "um",
+      "s": 27.9321,
+      "e": 27.9724,
+      "scene": "torre"
+    },
+    {
+      "w": "piloto",
+      "s": 28.0137,
+      "e": 28.3189,
+      "scene": "torre"
+    },
+    {
+      "w": "experiente",
+      "s": 28.3496,
+      "e": 28.8382,
+      "scene": "torre"
+    },
+    {
+      "w": "daquele",
+      "s": 28.8786,
+      "e": 29.1742,
+      "scene": "torre"
+    },
+    {
+      "w": "modelo",
+      "s": 29.2049,
+      "e": 29.5303,
+      "scene": "torre"
+    },
+    {
+      "w": "pro",
+      "s": 29.5716,
+      "e": 29.6733,
+      "scene": "torre"
+    },
+    {
+      "w": "rádio",
+      "s": 29.7137,
+      "e": 30.0198,
+      "scene": "torre"
+    },
+    {
+      "w": "e",
+      "s": 30.2031,
+      "e": 30.3049,
+      "scene": "torre"
+    },
+    {
+      "w": "pode",
+      "s": 30.3558,
+      "e": 30.5391,
+      "scene": "torre"
+    },
+    {
+      "w": "pedir",
+      "s": 30.5698,
+      "e": 30.7935,
+      "scene": "torre"
+    },
+    {
+      "w": "o",
+      "s": 30.8338,
+      "e": 30.8549,
+      "scene": "torre"
+    },
+    {
+      "w": "código",
+      "s": 30.9058,
+      "e": 31.2417,
+      "scene": "torre"
+    },
+    {
+      "w": "sete",
+      "s": 31.3031,
+      "e": 31.5882,
+      "scene": "torre"
+    },
+    {
+      "w": "sete",
+      "s": 31.6488,
+      "e": 31.8935,
+      "scene": "torre"
+    },
+    {
+      "w": "zero",
+      "s": 31.9338,
+      "e": 32.1277,
+      "scene": "torre"
+    },
+    {
+      "w": "zero",
+      "s": 32.1786,
+      "e": 32.3926,
+      "scene": "torre"
+    },
+    {
+      "w": "no",
+      "s": 32.4233,
+      "e": 32.4838,
+      "scene": "torre"
+    },
+    {
+      "w": "radar.",
+      "s": 32.5251,
+      "e": 32.9523,
+      "scene": "torre"
+    },
+    {
+      "w": "Você",
+      "s": 33.9303,
+      "e": 34.1444,
+      "scene": "torre"
+    },
+    {
+      "w": "não",
+      "s": 34.1953,
+      "e": 34.297,
+      "scene": "torre"
+    },
+    {
+      "w": "vai",
+      "s": 34.3374,
+      "e": 34.4602,
+      "scene": "torre"
+    },
+    {
+      "w": "pousar",
+      "s": 34.5005,
+      "e": 34.8058,
+      "scene": "torre"
+    },
+    {
+      "w": "na",
+      "s": 34.8365,
+      "e": 34.8874,
+      "scene": "torre"
+    },
+    {
+      "w": "mão.",
+      "s": 34.9286,
+      "e": 35.2233,
+      "scene": "torre"
+    },
+    {
+      "w": "Botão",
+      "s": 35.4433,
+      "e": 35.8205,
+      "scene": "pouso"
+    },
+    {
+      "w": "por",
+      "s": 35.8512,
+      "e": 35.953,
+      "scene": "pouso"
+    },
+    {
+      "w": "botão,",
+      "s": 35.9933,
+      "e": 36.4723,
+      "scene": "pouso"
+    },
+    {
+      "w": "a",
+      "s": 36.6556,
+      "e": 36.717,
+      "scene": "pouso"
+    },
+    {
+      "w": "torre",
+      "s": 36.7986,
+      "e": 37.0626,
+      "scene": "pouso"
+    },
+    {
+      "w": "te",
+      "s": 37.1135,
+      "e": 37.2161,
+      "scene": "pouso"
+    },
+    {
+      "w": "guia",
+      "s": 37.2872,
+      "e": 37.5109,
+      "scene": "pouso"
+    },
+    {
+      "w": "pra",
+      "s": 37.5521,
+      "e": 37.6538,
+      "scene": "pouso"
+    },
+    {
+      "w": "alinhar",
+      "s": 37.6845,
+      "e": 37.9898,
+      "scene": "pouso"
+    },
+    {
+      "w": "o",
+      "s": 38.0302,
+      "e": 38.0512,
+      "scene": "pouso"
+    },
+    {
+      "w": "sistema",
+      "s": 38.0916,
+      "e": 38.5705,
+      "scene": "pouso"
+    },
+    {
+      "w": "Autoland",
+      "s": 38.6723,
+      "e": 39.2424,
+      "scene": "pouso"
+    },
+    {
+      "w": "com",
+      "s": 39.5275,
+      "e": 39.6907,
+      "scene": "pouso"
+    },
+    {
+      "w": "a",
+      "s": 39.7416,
+      "e": 39.7617,
+      "scene": "pouso"
+    },
+    {
+      "w": "pista.",
+      "s": 39.803,
+      "e": 40.2205,
+      "scene": "pouso"
+    },
+    {
+      "w": "O",
+      "s": 40.4337,
+      "e": 40.4951,
+      "scene": "pouso"
+    },
+    {
+      "w": "próprio",
+      "s": 40.5968,
+      "e": 40.8924,
+      "scene": "pouso"
+    },
+    {
+      "w": "avião",
+      "s": 40.9231,
+      "e": 41.1872,
+      "scene": "pouso"
+    },
+    {
+      "w": "desce,",
+      "s": 41.2389,
+      "e": 41.7275,
+      "scene": "pouso"
+    },
+    {
+      "w": "toca",
+      "s": 41.9416,
+      "e": 42.2161,
+      "scene": "pouso"
+    },
+    {
+      "w": "o",
+      "s": 42.2363,
+      "e": 42.2775,
+      "scene": "pouso"
+    },
+    {
+      "w": "chão",
+      "s": 42.3179,
+      "e": 42.5933,
+      "scene": "pouso"
+    },
+    {
+      "w": "e",
+      "s": 42.6951,
+      "e": 42.8275,
+      "scene": "pouso"
+    },
+    {
+      "w": "ativa",
+      "s": 42.8679,
+      "e": 43.1731,
+      "scene": "pouso"
+    },
+    {
+      "w": "os",
+      "s": 43.1942,
+      "e": 43.2652,
+      "scene": "pouso"
+    },
+    {
+      "w": "freios",
+      "s": 43.3363,
+      "e": 43.5907,
+      "scene": "pouso"
+    },
+    {
+      "w": "sozinho.",
+      "s": 43.6214,
+      "e": 44.2126,
+      "scene": "pouso"
+    },
+    {
+      "w": "Você",
+      "s": 44.4326,
+      "e": 44.637,
+      "scene": "encerramento"
+    },
+    {
+      "w": "conseguiria",
+      "s": 44.6975,
+      "e": 45.0844,
+      "scene": "encerramento"
+    },
+    {
+      "w": "manter",
+      "s": 45.1256,
+      "e": 45.3598,
+      "scene": "encerramento"
+    },
+    {
+      "w": "a",
+      "s": 45.4001,
+      "e": 45.4212,
+      "scene": "encerramento"
+    },
+    {
+      "w": "calma",
+      "s": 45.4615,
+      "e": 45.6756,
+      "scene": "encerramento"
+    },
+    {
+      "w": "nessa",
+      "s": 45.7063,
+      "e": 45.8686,
+      "scene": "encerramento"
+    },
+    {
+      "w": "cabine?",
+      "s": 45.8993,
+      "e": 46.4291,
+      "scene": "encerramento"
+    },
+    {
+      "w": "Comenta",
+      "s": 46.8773,
+      "e": 47.3458,
+      "scene": "encerramento"
+    },
+    {
+      "w": "qual",
+      "s": 47.3966,
+      "e": 47.5493,
+      "scene": "encerramento"
+    },
+    {
+      "w": "outro",
+      "s": 47.6001,
+      "e": 47.8449,
+      "scene": "encerramento"
+    },
+    {
+      "w": "como",
+      "s": 47.8756,
+      "e": 48.0379,
+      "scene": "encerramento"
+    },
+    {
+      "w": "faz",
+      "s": 48.0791,
+      "e": 48.2826,
+      "scene": "encerramento"
+    },
+    {
+      "w": "isso",
+      "s": 48.3642,
+      "e": 48.5063,
+      "scene": "encerramento"
+    },
+    {
+      "w": "você",
+      "s": 48.537,
+      "e": 48.68,
+      "scene": "encerramento"
+    },
+    {
+      "w": "quer",
+      "s": 48.7405,
+      "e": 48.8528,
+      "scene": "encerramento"
+    },
+    {
+      "w": "ver",
+      "s": 48.9037,
+      "e": 49.0361,
+      "scene": "encerramento"
+    },
+    {
+      "w": "aqui.",
+      "s": 49.0773,
+      "e": 49.423,
+      "scene": "encerramento"
+    }
+  ],
+  "captions": [
+    {
+      "text": "Os dois pilotos desmaiaram",
+      "start": 0.11,
+      "end": 1.4897,
+      "words": [
+        {
+          "w": "Os",
+          "s": 0.11,
+          "e": 0.2223
+        },
+        {
+          "w": "dois",
+          "s": 0.2626,
+          "e": 0.3951
+        },
+        {
+          "w": "pilotos",
+          "s": 0.4354,
+          "e": 0.8433
+        },
+        {
+          "w": "desmaiaram",
+          "s": 0.8942,
+          "e": 1.4846
+        }
+      ]
+    },
+    {
+      "text": "no meio de uma",
+      "start": 1.5047,
+      "end": 2.0503,
+      "words": [
+        {
+          "w": "no",
+          "s": 1.5047,
+          "e": 1.5767
+        },
+        {
+          "w": "meio",
+          "s": 1.6477,
+          "e": 1.8416
+        },
+        {
+          "w": "de",
+          "s": 1.8714,
+          "e": 1.9126
+        },
+        {
+          "w": "uma",
+          "s": 1.9433,
+          "e": 2.0249
+        }
+      ]
+    },
+    {
+      "text": "tempestade e só sobrou",
+      "start": 2.0653,
+      "end": 3.3643,
+      "words": [
+        {
+          "w": "tempestade",
+          "s": 2.0653,
+          "e": 2.6354
+        },
+        {
+          "w": "e",
+          "s": 2.7679,
+          "e": 2.8696
+        },
+        {
+          "w": "só",
+          "s": 2.931,
+          "e": 3.0433
+        },
+        {
+          "w": "sobrou",
+          "s": 3.0942,
+          "e": 3.3486
+        }
+      ]
+    },
+    {
+      "text": "você na cabine.",
+      "start": 3.3793,
+      "end": 4.2739,
+      "words": [
+        {
+          "w": "você",
+          "s": 3.3793,
+          "e": 3.5626
+        },
+        {
+          "w": "na",
+          "s": 3.6337,
+          "e": 3.6846
+        },
+        {
+          "w": "cabine.",
+          "s": 3.7249,
+          "e": 4.2039
+        }
+      ]
+    },
+    {
+      "text": "Se puxar o manche",
+      "start": 4.5907,
+      "end": 5.4213,
+      "words": [
+        {
+          "w": "Se",
+          "s": 4.5907,
+          "e": 4.7135
+        },
+        {
+          "w": "puxar",
+          "s": 4.7644,
+          "e": 5.0696
+        },
+        {
+          "w": "o",
+          "s": 5.11,
+          "e": 5.131
+        },
+        {
+          "w": "manche",
+          "s": 5.1714,
+          "e": 5.4161
+        }
+      ]
+    },
+    {
+      "text": "agora, pode derrubar o",
+      "start": 5.4363,
+      "end": 6.7046,
+      "words": [
+        {
+          "w": "agora,",
+          "s": 5.4363,
+          "e": 5.9249
+        },
+        {
+          "w": "pode",
+          "s": 6.0267,
+          "e": 6.2407
+        },
+        {
+          "w": "derrubar",
+          "s": 6.281,
+          "e": 6.6275
+        },
+        {
+          "w": "o",
+          "s": 6.6582,
+          "e": 6.6784
+        }
+      ]
+    },
+    {
+      "text": "avião.",
+      "start": 6.7196,
+      "end": 7.2475,
+      "words": [
+        {
+          "w": "avião.",
+          "s": 6.7196,
+          "e": 7.1775
+        }
+      ]
+    },
+    {
+      "text": "Regra número um:",
+      "start": 7.3975,
+      "end": 8.4561,
+      "words": [
+        {
+          "w": "Regra",
+          "s": 7.3975,
+          "e": 7.7133
+        },
+        {
+          "w": "número",
+          "s": 7.7853,
+          "e": 8.08
+        },
+        {
+          "w": "um:",
+          "s": 8.1212,
+          "e": 8.3861
+        }
+      ]
+    },
+    {
+      "text": "não desligue o piloto",
+      "start": 8.6712,
+      "end": 9.6746,
+      "words": [
+        {
+          "w": "não",
+          "s": 8.6712,
+          "e": 8.8546
+        },
+        {
+          "w": "desligue",
+          "s": 8.8844,
+          "e": 9.2414
+        },
+        {
+          "w": "o",
+          "s": 9.2616,
+          "e": 9.2817
+        },
+        {
+          "w": "piloto",
+          "s": 9.323,
+          "e": 9.6686
+        }
+      ]
+    },
+    {
+      "text": "automático. Mesmo com",
+      "start": 9.6896,
+      "end": 11.1711,
+      "words": [
+        {
+          "w": "automático.",
+          "s": 9.6896,
+          "e": 10.4125
+        },
+        {
+          "w": "Mesmo",
+          "s": 10.6975,
+          "e": 11.0028
+        },
+        {
+          "w": "com",
+          "s": 11.0335,
+          "e": 11.1458
+        }
+      ]
+    },
+    {
+      "text": "chuva forte e raios",
+      "start": 11.1861,
+      "end": 12.2404,
+      "words": [
+        {
+          "w": "chuva",
+          "s": 11.1861,
+          "e": 11.3905
+        },
+        {
+          "w": "forte",
+          "s": 11.4712,
+          "e": 11.7975
+        },
+        {
+          "w": "e",
+          "s": 11.8379,
+          "e": 11.8993
+        },
+        {
+          "w": "raios",
+          "s": 11.9703,
+          "e": 12.2046
+        }
+      ]
+    },
+    {
+      "text": "lá fora, o computador",
+      "start": 12.2554,
+      "end": 13.6764,
+      "words": [
+        {
+          "w": "lá",
+          "s": 12.2554,
+          "e": 12.337
+        },
+        {
+          "w": "fora,",
+          "s": 12.4186,
+          "e": 12.8563
+        },
+        {
+          "w": "o",
+          "s": 13.0098,
+          "e": 13.0809
+        },
+        {
+          "w": "computador",
+          "s": 13.1317,
+          "e": 13.6309
+        }
+      ]
+    },
+    {
+      "text": "já está segurando o",
+      "start": 13.6914,
+      "end": 14.5422,
+      "words": [
+        {
+          "w": "já",
+          "s": 13.6914,
+          "e": 13.7528
+        },
+        {
+          "w": "está",
+          "s": 13.794,
+          "e": 13.9467
+        },
+        {
+          "w": "segurando",
+          "s": 14.0282,
+          "e": 14.4554
+        },
+        {
+          "w": "o",
+          "s": 14.4756,
+          "e": 14.4967
+        }
+      ]
+    },
+    {
+      "text": "avião nivelado.",
+      "start": 14.5572,
+      "end": 15.5851,
+      "words": [
+        {
+          "w": "avião",
+          "s": 14.5572,
+          "e": 14.8221
+        },
+        {
+          "w": "nivelado.",
+          "s": 14.8633,
+          "e": 15.5151
+        }
+      ]
+    },
+    {
+      "text": "Passo dois:",
+      "start": 15.7351,
+      "end": 16.6095,
+      "words": [
+        {
+          "w": "Passo",
+          "s": 15.7351,
+          "e": 16.0509
+        },
+        {
+          "w": "dois:",
+          "s": 16.1017,
+          "e": 16.5395
+        }
+      ]
+    },
+    {
+      "text": "coloque o fone, aperte",
+      "start": 16.8246,
+      "end": 18.2762,
+      "words": [
+        {
+          "w": "coloque",
+          "s": 16.8246,
+          "e": 17.1403
+        },
+        {
+          "w": "o",
+          "s": 17.171,
+          "e": 17.1912
+        },
+        {
+          "w": "fone,",
+          "s": 17.2421,
+          "e": 17.721
+        },
+        {
+          "w": "aperte",
+          "s": 17.9044,
+          "e": 18.271
+        }
+      ]
+    },
+    {
+      "text": "o botão P T",
+      "start": 18.2912,
+      "end": 19.156,
+      "words": [
+        {
+          "w": "o",
+          "s": 18.2912,
+          "e": 18.3114
+        },
+        {
+          "w": "botão",
+          "s": 18.3526,
+          "e": 18.6886
+        },
+        {
+          "w": "P",
+          "s": 18.7289,
+          "e": 18.8307
+        },
+        {
+          "w": "T",
+          "s": 19.014,
+          "e": 19.086
+        }
+      ]
+    },
+    {
+      "text": "T no manche e",
+      "start": 19.2386,
+      "end": 20.3131,
+      "words": [
+        {
+          "w": "T",
+          "s": 19.2386,
+          "e": 19.3202
+        },
+        {
+          "w": "no",
+          "s": 19.4517,
+          "e": 19.5333
+        },
+        {
+          "w": "manche",
+          "s": 19.5947,
+          "e": 20.0017
+        },
+        {
+          "w": "e",
+          "s": 20.1553,
+          "e": 20.2667
+        }
+      ]
+    },
+    {
+      "text": "fale Mayday, piloto",
+      "start": 20.3281,
+      "end": 22.0884,
+      "words": [
+        {
+          "w": "fale",
+          "s": 20.3281,
+          "e": 20.6535
+        },
+        {
+          "w": "Mayday,",
+          "s": 20.8368,
+          "e": 21.4377
+        },
+        {
+          "w": "piloto",
+          "s": 21.5912,
+          "e": 22.0184
+        }
+      ]
+    },
+    {
+      "text": "incapacitado. Se ninguém",
+      "start": 22.1202,
+      "end": 24.1113,
+      "words": [
+        {
+          "w": "incapacitado.",
+          "s": 22.1202,
+          "e": 23.0877
+        },
+        {
+          "w": "Se",
+          "s": 23.6991,
+          "e": 23.821
+        },
+        {
+          "w": "ninguém",
+          "s": 23.8517,
+          "e": 24.086
+        }
+      ]
+    },
+    {
+      "text": "responder, sintonize cento",
+      "start": 24.1263,
+      "end": 25.8122,
+      "words": [
+        {
+          "w": "responder,",
+          "s": 24.1263,
+          "e": 24.7579
+        },
+        {
+          "w": "sintonize",
+          "s": 24.9105,
+          "e": 25.4605
+        },
+        {
+          "w": "cento",
+          "s": 25.5017,
+          "e": 25.807
+        }
+      ]
+    },
+    {
+      "text": "e vinte e um",
+      "start": 25.8272,
+      "end": 26.342,
+      "words": [
+        {
+          "w": "e",
+          "s": 25.8272,
+          "e": 25.8482
+        },
+        {
+          "w": "vinte",
+          "s": 25.9088,
+          "e": 26.1228
+        },
+        {
+          "w": "e",
+          "s": 26.143,
+          "e": 26.1842
+        },
+        {
+          "w": "um",
+          "s": 26.2553,
+          "e": 26.3061
+        }
+      ]
+    },
+    {
+      "text": "ponto cinco.",
+      "start": 26.357,
+      "end": 27.1498,
+      "words": [
+        {
+          "w": "ponto",
+          "s": 26.357,
+          "e": 26.5807
+        },
+        {
+          "w": "cinco.",
+          "s": 26.6114,
+          "e": 27.0798
+        }
+      ]
+    },
+    {
+      "text": "A torre chama um",
+      "start": 27.2803,
+      "end": 27.9987,
+      "words": [
+        {
+          "w": "A",
+          "s": 27.2803,
+          "e": 27.3409
+        },
+        {
+          "w": "torre",
+          "s": 27.4224,
+          "e": 27.647
+        },
+        {
+          "w": "chama",
+          "s": 27.6874,
+          "e": 27.9014
+        },
+        {
+          "w": "um",
+          "s": 27.9321,
+          "e": 27.9724
+        }
+      ]
+    },
+    {
+      "text": "piloto experiente daquele",
+      "start": 28.0137,
+      "end": 29.1899,
+      "words": [
+        {
+          "w": "piloto",
+          "s": 28.0137,
+          "e": 28.3189
+        },
+        {
+          "w": "experiente",
+          "s": 28.3496,
+          "e": 28.8382
+        },
+        {
+          "w": "daquele",
+          "s": 28.8786,
+          "e": 29.1742
+        }
+      ]
+    },
+    {
+      "text": "modelo pro rádio e",
+      "start": 29.2049,
+      "end": 30.3408,
+      "words": [
+        {
+          "w": "modelo",
+          "s": 29.2049,
+          "e": 29.5303
+        },
+        {
+          "w": "pro",
+          "s": 29.5716,
+          "e": 29.6733
+        },
+        {
+          "w": "rádio",
+          "s": 29.7137,
+          "e": 30.0198
+        },
+        {
+          "w": "e",
+          "s": 30.2031,
+          "e": 30.3049
+        }
+      ]
+    },
+    {
+      "text": "pode pedir o código",
+      "start": 30.3558,
+      "end": 31.2881,
+      "words": [
+        {
+          "w": "pode",
+          "s": 30.3558,
+          "e": 30.5391
+        },
+        {
+          "w": "pedir",
+          "s": 30.5698,
+          "e": 30.7935
+        },
+        {
+          "w": "o",
+          "s": 30.8338,
+          "e": 30.8549
+        },
+        {
+          "w": "código",
+          "s": 30.9058,
+          "e": 31.2417
+        }
+      ]
+    },
+    {
+      "text": "sete sete zero zero",
+      "start": 31.3031,
+      "end": 32.4083,
+      "words": [
+        {
+          "w": "sete",
+          "s": 31.3031,
+          "e": 31.5882
+        },
+        {
+          "w": "sete",
+          "s": 31.6488,
+          "e": 31.8935
+        },
+        {
+          "w": "zero",
+          "s": 31.9338,
+          "e": 32.1277
+        },
+        {
+          "w": "zero",
+          "s": 32.1786,
+          "e": 32.3926
+        }
+      ]
+    },
+    {
+      "text": "no radar.",
+      "start": 32.4233,
+      "end": 33.0223,
+      "words": [
+        {
+          "w": "no",
+          "s": 32.4233,
+          "e": 32.4838
+        },
+        {
+          "w": "radar.",
+          "s": 32.5251,
+          "e": 32.9523
+        }
+      ]
+    },
+    {
+      "text": "Você não vai pousar",
+      "start": 33.9303,
+      "end": 34.8215,
+      "words": [
+        {
+          "w": "Você",
+          "s": 33.9303,
+          "e": 34.1444
+        },
+        {
+          "w": "não",
+          "s": 34.1953,
+          "e": 34.297
+        },
+        {
+          "w": "vai",
+          "s": 34.3374,
+          "e": 34.4602
+        },
+        {
+          "w": "pousar",
+          "s": 34.5005,
+          "e": 34.8058
+        }
+      ]
+    },
+    {
+      "text": "na mão.",
+      "start": 34.8365,
+      "end": 35.3165,
+      "words": [
+        {
+          "w": "na",
+          "s": 34.8365,
+          "e": 34.8874
+        },
+        {
+          "w": "mão.",
+          "s": 34.9286,
+          "e": 35.2233
+        }
+      ]
+    },
+    {
+      "text": "Botão por botão, a",
+      "start": 35.4433,
+      "end": 36.7836,
+      "words": [
+        {
+          "w": "Botão",
+          "s": 35.4433,
+          "e": 35.8205
+        },
+        {
+          "w": "por",
+          "s": 35.8512,
+          "e": 35.953
+        },
+        {
+          "w": "botão,",
+          "s": 35.9933,
+          "e": 36.4723
+        },
+        {
+          "w": "a",
+          "s": 36.6556,
+          "e": 36.717
+        }
+      ]
+    },
+    {
+      "text": "torre te guia pra",
+      "start": 36.7986,
+      "end": 37.6695,
+      "words": [
+        {
+          "w": "torre",
+          "s": 36.7986,
+          "e": 37.0626
+        },
+        {
+          "w": "te",
+          "s": 37.1135,
+          "e": 37.2161
+        },
+        {
+          "w": "guia",
+          "s": 37.2872,
+          "e": 37.5109
+        },
+        {
+          "w": "pra",
+          "s": 37.5521,
+          "e": 37.6538
+        }
+      ]
+    },
+    {
+      "text": "alinhar o sistema Autoland",
+      "start": 37.6845,
+      "end": 39.3124,
+      "words": [
+        {
+          "w": "alinhar",
+          "s": 37.6845,
+          "e": 37.9898
+        },
+        {
+          "w": "o",
+          "s": 38.0302,
+          "e": 38.0512
+        },
+        {
+          "w": "sistema",
+          "s": 38.0916,
+          "e": 38.5705
+        },
+        {
+          "w": "Autoland",
+          "s": 38.6723,
+          "e": 39.2424
+        }
+      ]
+    },
+    {
+      "text": "com a pista.",
+      "start": 39.5275,
+      "end": 40.2905,
+      "words": [
+        {
+          "w": "com",
+          "s": 39.5275,
+          "e": 39.6907
+        },
+        {
+          "w": "a",
+          "s": 39.7416,
+          "e": 39.7617
+        },
+        {
+          "w": "pista.",
+          "s": 39.803,
+          "e": 40.2205
+        }
+      ]
+    },
+    {
+      "text": "O próprio avião desce,",
+      "start": 40.4337,
+      "end": 41.7975,
+      "words": [
+        {
+          "w": "O",
+          "s": 40.4337,
+          "e": 40.4951
+        },
+        {
+          "w": "próprio",
+          "s": 40.5968,
+          "e": 40.8924
+        },
+        {
+          "w": "avião",
+          "s": 40.9231,
+          "e": 41.1872
+        },
+        {
+          "w": "desce,",
+          "s": 41.2389,
+          "e": 41.7275
+        }
+      ]
+    },
+    {
+      "text": "toca o chão e",
+      "start": 41.9416,
+      "end": 42.8529,
+      "words": [
+        {
+          "w": "toca",
+          "s": 41.9416,
+          "e": 42.2161
+        },
+        {
+          "w": "o",
+          "s": 42.2363,
+          "e": 42.2775
+        },
+        {
+          "w": "chão",
+          "s": 42.3179,
+          "e": 42.5933
+        },
+        {
+          "w": "e",
+          "s": 42.6951,
+          "e": 42.8275
+        }
+      ]
+    },
+    {
+      "text": "ativa os freios sozinho.",
+      "start": 42.8679,
+      "end": 44.2826,
+      "words": [
+        {
+          "w": "ativa",
+          "s": 42.8679,
+          "e": 43.1731
+        },
+        {
+          "w": "os",
+          "s": 43.1942,
+          "e": 43.2652
+        },
+        {
+          "w": "freios",
+          "s": 43.3363,
+          "e": 43.5907
+        },
+        {
+          "w": "sozinho.",
+          "s": 43.6214,
+          "e": 44.2126
+        }
+      ]
+    },
+    {
+      "text": "Você conseguiria manter a",
+      "start": 44.4326,
+      "end": 45.4465,
+      "words": [
+        {
+          "w": "Você",
+          "s": 44.4326,
+          "e": 44.637
+        },
+        {
+          "w": "conseguiria",
+          "s": 44.6975,
+          "e": 45.0844
+        },
+        {
+          "w": "manter",
+          "s": 45.1256,
+          "e": 45.3598
+        },
+        {
+          "w": "a",
+          "s": 45.4001,
+          "e": 45.4212
+        }
+      ]
+    },
+    {
+      "text": "calma nessa cabine?",
+      "start": 45.4615,
+      "end": 46.4991,
+      "words": [
+        {
+          "w": "calma",
+          "s": 45.4615,
+          "e": 45.6756
+        },
+        {
+          "w": "nessa",
+          "s": 45.7063,
+          "e": 45.8686
+        },
+        {
+          "w": "cabine?",
+          "s": 45.8993,
+          "e": 46.4291
+        }
+      ]
+    },
+    {
+      "text": "Comenta qual outro como",
+      "start": 46.8773,
+      "end": 48.0641,
+      "words": [
+        {
+          "w": "Comenta",
+          "s": 46.8773,
+          "e": 47.3458
+        },
+        {
+          "w": "qual",
+          "s": 47.3966,
+          "e": 47.5493
+        },
+        {
+          "w": "outro",
+          "s": 47.6001,
+          "e": 47.8449
+        },
+        {
+          "w": "como",
+          "s": 47.8756,
+          "e": 48.0379
+        }
+      ]
+    },
+    {
+      "text": "faz isso você quer",
+      "start": 48.0791,
+      "end": 48.8887,
+      "words": [
+        {
+          "w": "faz",
+          "s": 48.0791,
+          "e": 48.2826
+        },
+        {
+          "w": "isso",
+          "s": 48.3642,
+          "e": 48.5063
+        },
+        {
+          "w": "você",
+          "s": 48.537,
+          "e": 48.68
+        },
+        {
+          "w": "quer",
+          "s": 48.7405,
+          "e": 48.8528
+        }
+      ]
+    },
+    {
+      "text": "ver aqui.",
+      "start": 48.9037,
+      "end": 49.493,
+      "words": [
+        {
+          "w": "ver",
+          "s": 48.9037,
+          "e": 49.0361
+        },
+        {
+          "w": "aqui.",
+          "s": 49.0773,
+          "e": 49.423
+        }
+      ]
+    }
+  ]
+}

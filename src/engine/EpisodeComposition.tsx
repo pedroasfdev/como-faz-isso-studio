@@ -2,7 +2,7 @@ import React from 'react';
 import {AbsoluteFill, Audio, Easing, interpolate, staticFile, useCurrentFrame} from 'remotion';
 import type {Cue, EpisodeProps, PropPlacement} from '../types';
 import {Mascot} from '../assets/character/Mascot';
-import {StormCockpit} from '../assets/environments/StormCockpit';
+import {StormCockpit, StormCockpitForeground} from '../assets/environments/StormCockpit';
 import {BlueprintGrid} from '../assets/environments/BlueprintGrid';
 import {SkyRunway} from '../assets/environments/SkyRunway';
 import {RadioPTT} from '../assets/props/RadioPTT';
@@ -102,20 +102,30 @@ export function EpisodeComposition({timing, scenes, episode, silent}: EpisodePro
               />
             )}
 
-            {/* Props layer */}
-            {scene?.props?.map((prop, idx) => (
-              <RenderProp
-                key={`${prop.kind}-${idx}`}
-                prop={prop}
-                phase={prop.kind === 'runway-approach' ? interpolate(sceneTime, [0.2, Math.max(1.5, sceneDur - 0.6)], [0, 1], clamp) : timed(prop.cue)}
-                time={t}
-              />
-            ))}
+            {/* Non-cockpit Props layer (behind characters) */}
+            {scene?.environment !== 'storm-cockpit' &&
+              scene?.props?.map((prop, idx) => (
+                <RenderProp
+                  key={`${prop.kind}-${idx}`}
+                  prop={prop}
+                  phase={
+                    prop.kind === 'runway-approach'
+                      ? interpolate(sceneTime, [0.2, Math.max(1.5, sceneDur - 0.6)], [0, 1], clamp)
+                      : timed(prop.cue)
+                  }
+                  time={t}
+                />
+              ))}
 
             {/* Modular Characters layer */}
             {scene?.characters?.map((ch, idx) => {
-              const exprSwitch = ch.cueExpression ? timed({word: ch.cueExpression.word, fallback: ch.cueExpression.fallback}, 0.05) >= 0.5 : false;
-              const poseSwitch = ch.cuePose ? timed({word: ch.cuePose.word, fallback: ch.cuePose.fallback}, 0.05) >= 0.5 : false;
+              const exprSwitch = ch.cueExpression
+                ? timed({word: ch.cueExpression.word, fallback: ch.cueExpression.fallback}, 0.05) >= 0.5
+                : false;
+              const poseSwitch = ch.cuePose
+                ? timed({word: ch.cuePose.word, fallback: ch.cuePose.fallback}, 0.05) >= 0.5
+                : false;
+              const charScale = ch.scale ?? 1;
               return (
                 <React.Fragment key={idx}>
                   <Mascot
@@ -124,17 +134,39 @@ export function EpisodeComposition({timing, scenes, episode, silent}: EpisodePro
                     time={t}
                     x={ch.x}
                     y={ch.y}
-                    scale={ch.scale ?? 1}
+                    scale={charScale}
                     flipX={ch.flipX}
                     shirtColor={ch.shirtColor}
                     accessories={ch.accessories}
                   />
                   {ch.particles && ch.particles.length > 0 && (
-                    <CharacterParticles particles={ch.particles} x={ch.x} y={ch.y} time={t} />
+                    <CharacterParticles particles={ch.particles} x={ch.x} y={ch.y} scale={charScale} time={t} />
                   )}
                 </React.Fragment>
               );
             })}
+
+            {/* Storm cockpit dashboard foreground (characters sit behind console) */}
+            {scene?.environment === 'storm-cockpit' && (
+              <StormCockpitForeground
+                time={t}
+                sceneTime={sceneTime}
+                stormIntensity={scene.envOptions?.stormIntensity ?? 1}
+                lightningFrames={scene.envOptions?.lightningFrames}
+                horizonTilt={scene.envOptions?.horizonTilt ?? 0}
+              />
+            )}
+
+            {/* Cockpit Props layer (rendered cleanly on top of the console) */}
+            {scene?.environment === 'storm-cockpit' &&
+              scene?.props?.map((prop, idx) => (
+                <RenderProp
+                  key={`fg-${prop.kind}-${idx}`}
+                  prop={prop}
+                  phase={timed(prop.cue)}
+                  time={t}
+                />
+              ))}
 
             {/* Technical Callouts */}
             {scene?.callouts?.map((c, idx) => (
