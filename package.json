@@ -1,0 +1,26 @@
+{
+  "name": "como-faz-isso-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Motor Remotion + biblioteca modular de personagens, expressões, cenários e skill para shorts animados virais (Como faz isso)",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "episode": "node scripts/episode.mjs",
+    "render:short": "node scripts/render-short.mjs"
+  },
+  "dependencies": {
+    "@fontsource/barlow-condensed": "5.3.1",
+    "@fontsource/noto-sans": "5.3.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.542"
+  },
+  "devDependencies": {
+    "@remotion/bundler": "4.0.542",
+    "@remotion/cli": "4.0.542",
+    "@remotion/renderer": "4.0.542",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.9.0"
+  }
+}

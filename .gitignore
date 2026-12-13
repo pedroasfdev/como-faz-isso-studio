@@ -1,0 +1,17 @@
+# Dependências e ambientes
+node_modules/
+.venv/
+
+# Caches, renderizações e mídias geradas
+.cache/
+out/
+public/
+voice/
+
+# Segredos e arquivos locais
+.env
+.env.*
+*.log
+.DS_Store
+__pycache__/
+*.pyc

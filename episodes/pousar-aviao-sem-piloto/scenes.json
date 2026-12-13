@@ -1,0 +1,263 @@
+[
+  {
+    "id": "gancho",
+    "stepIndex": 0,
+    "environment": "storm-cockpit",
+    "envOptions": {
+      "stormIntensity": 1,
+      "lightningFrames": [0.45, 2.8, 5.1],
+      "horizonTilt": -6
+    },
+    "badge": "EMERGÊNCIA EM VOO",
+    "badgeTone": "red",
+    "headline": ["PILOTO DESMAIOU.", "E AGORA?"],
+    "accent": "red",
+    "camera": {
+      "fromScale": 1.0,
+      "toScale": 1.12,
+      "fromY": 0,
+      "toY": -35,
+      "shake": 5
+    },
+    "characters": [
+      {
+        "expression": "fainted",
+        "pose": "fainted_pilot",
+        "x": 270,
+        "y": 870,
+        "scale": 1.45,
+        "shirtColor": "#f8fafc",
+        "accessories": ["pilot_cap"]
+      },
+      {
+        "expression": "shocked",
+        "pose": "hands_up_panic",
+        "x": 760,
+        "y": 845,
+        "scale": 1.55,
+        "shirtColor": "#2f7cf6",
+        "particles": ["exclamation", "sweat"]
+      }
+    ],
+    "sfx": [
+      {"fallback": 0.08, "kind": "alarm"}
+    ],
+    "review": true
+  },
+  {
+    "id": "regra",
+    "stepIndex": 0,
+    "environment": "storm-cockpit",
+    "envOptions": {
+      "stormIntensity": 0.95,
+      "lightningFrames": [0.9, 3.6],
+      "horizonTilt": 0
+    },
+    "badge": "REGRA Nº 1",
+    "badgeTone": "yellow",
+    "headline": ["NÃO DESLIGUE O", "PILOTO AUTOMÁTICO"],
+    "accent": "yellow",
+    "camera": {
+      "fromScale": 1.02,
+      "toScale": 1.09,
+      "fromY": 0,
+      "toY": -40,
+      "shake": 2.5
+    },
+    "characters": [
+      {
+        "expression": "sweating",
+        "pose": "shrug",
+        "x": 760,
+        "y": 850,
+        "scale": 1.5,
+        "shirtColor": "#2f7cf6",
+        "cueExpression": {"word": "nivelado", "fallback": 0.65, "to": "determined"},
+        "cuePose": {"word": "nivelado", "fallback": 0.65, "to": "pointing_left"}
+      }
+    ],
+    "props": [
+      {
+        "kind": "warning-banner",
+        "x": 540,
+        "y": 1245,
+        "scale": 1,
+        "cue": {"word": "automático", "fallback": 0.25},
+        "data": {
+          "tone": "red",
+          "title": "NÃO PUXE O MANCHE!",
+          "subtitle": "O piloto automático já mantém o avião estável."
+        }
+      }
+    ],
+    "callouts": [
+      {
+        "label": "A/P ENGAGED",
+        "sublabel": "Estável na tempestade",
+        "x": 300,
+        "y": 760,
+        "targetX": 540,
+        "targetY": 980,
+        "tone": "lime",
+        "cue": {"word": "nivelado", "fallback": 0.65}
+      }
+    ],
+    "sfx": [
+      {"atWord": "automático", "fallback": 0.25, "kind": "check"}
+    ]
+  },
+  {
+    "id": "radio",
+    "stepIndex": 1,
+    "environment": "blueprint-grid",
+    "badge": "PASSO 2 · RÁDIO",
+    "badgeTone": "cyan",
+    "headline": ["APERTE O PTT E", "FALE MAYDAY"],
+    "accent": "cyan",
+    "camera": {
+      "fromScale": 0.96,
+      "toScale": 1.06,
+      "fromX": -15,
+      "toX": 15
+    },
+    "props": [
+      {
+        "kind": "radio-ptt",
+        "x": 540,
+        "y": 715,
+        "scale": 1.06,
+        "cue": {"word": "fone", "fallback": 0.15},
+        "data": {
+          "frequency": "121.5 MHz",
+          "label": "MAYDAY · PILOTO INCAPACITADO"
+        }
+      }
+    ],
+    "characters": [
+      {
+        "expression": "determined",
+        "pose": "holding_radio",
+        "x": 540,
+        "y": 1150,
+        "scale": 1.45,
+        "shirtColor": "#2f7cf6",
+        "accessories": ["headset"],
+        "particles": ["radio-waves"]
+      }
+    ],
+    "callouts": [
+      {
+        "label": "FREQUÊNCIA GUARD",
+        "sublabel": "Emergência internacional",
+        "x": 270,
+        "y": 980,
+        "targetX": 430,
+        "targetY": 725,
+        "tone": "yellow",
+        "cue": {"word": "cinco", "fallback": 0.72}
+      }
+    ],
+    "sfx": [
+      {"atWord": "mayday", "fallback": 0.45, "kind": "radio"}
+    ]
+  },
+  {
+    "id": "torre",
+    "stepIndex": 2,
+    "environment": "blueprint-grid",
+    "badge": "PASSO 3 · TORRE + RADAR",
+    "badgeTone": "yellow",
+    "headline": ["VOCÊ NÃO POUSA", "NA MÃO"],
+    "accent": "yellow",
+    "camera": {
+      "fromScale": 1.0,
+      "toScale": 1.08,
+      "fromY": 15,
+      "toY": -15
+    },
+    "props": [
+      {
+        "kind": "autopilot-panel",
+        "x": 540,
+        "y": 740,
+        "scale": 1.04,
+        "cue": {"word": "sete", "fallback": 0.38},
+        "data": {
+          "squawk": "7700",
+          "mode": "AUTOLAND"
+        }
+      }
+    ],
+    "characters": [
+      {
+        "expression": "curious",
+        "pose": "pressing_button",
+        "x": 250,
+        "y": 1145,
+        "scale": 1.4,
+        "shirtColor": "#2f7cf6",
+        "accessories": ["headset"],
+        "cueExpression": {"word": "mão", "fallback": 0.75, "to": "happy"}
+      }
+    ],
+    "callouts": [
+      {
+        "label": "SQUAWK 7700",
+        "sublabel": "Prioridade total no radar",
+        "x": 755,
+        "y": 1085,
+        "targetX": 335,
+        "targetY": 675,
+        "tone": "red",
+        "cue": {"word": "sete", "fallback": 0.42}
+      }
+    ],
+    "sfx": [
+      {"atWord": "sete", "fallback": 0.4, "kind": "click"},
+      {"atWord": "mão", "fallback": 0.78, "kind": "check"}
+    ]
+  },
+  {
+    "id": "pouso",
+    "stepIndex": 4,
+    "environment": "sky-runway",
+    "envOptions": {
+      "stormIntensity": 0.7,
+      "lightningFrames": [0.8]
+    },
+    "badge": "PASSO 4 · ILS AUTOLAND",
+    "badgeTone": "lime",
+    "headline": ["O AVIÃO POUSA", "SOZINHO"],
+    "accent": "lime",
+    "camera": {
+      "fromScale": 1.0,
+      "toScale": 1.07,
+      "fromY": 0,
+      "toY": -20
+    },
+    "props": [
+      {
+        "kind": "runway-approach",
+        "x": 540,
+        "y": 785,
+        "scale": 1.05
+      }
+    ],
+    "characters": [
+      {
+        "expression": "proud",
+        "pose": "eureka",
+        "x": 540,
+        "y": 1205,
+        "scale": 1.35,
+        "shirtColor": "#2f7cf6",
+        "accessories": ["headset"],
+        "particles": ["check"]
+      }
+    ],
+    "sfx": [
+      {"atWord": "chão", "fallback": 0.65, "kind": "touchdown"},
+      {"atWord": "sozinho", "fallback": 0.85, "kind": "check"}
+    ]
+  }
+]

@@ -1,0 +1,145 @@
+.cfi-root {
+  background: #070e20;
+  color: #ffffff;
+  font-family: StudioBody, sans-serif;
+  overflow: hidden;
+}
+.cfi-root * {
+  box-sizing: border-box;
+}
+.cfi-stage {
+  position: absolute;
+  inset: 0;
+  width: 1080px;
+  height: 1920px;
+  display: block;
+}
+.cfi-hud {
+  position: absolute;
+  top: 205px;
+  left: 72px;
+  right: 72px;
+  text-align: center;
+  pointer-events: none;
+}
+.cfi-badge {
+  display: inline-block;
+  padding: 10px 26px;
+  border-radius: 999px;
+  font: 800 26px/1 StudioBody, sans-serif;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+  box-shadow: 0 10px 24px #00000066;
+}
+.cfi-badge-red {
+  background: #dc2626;
+  color: #ffffff;
+  border: 3px solid #fecaca;
+}
+.cfi-badge-yellow {
+  background: #facc15;
+  color: #141824;
+  border: 3px solid #fef9c3;
+}
+.cfi-badge-cyan {
+  background: #0284c7;
+  color: #ffffff;
+  border: 3px solid #bae6fd;
+}
+.cfi-badge-lime {
+  background: #16a34a;
+  color: #ffffff;
+  border: 3px solid #bbf7d0;
+}
+.cfi-headline {
+  font: 96px/0.92 StudioTitle, sans-serif;
+  color: #ffffff;
+  text-transform: uppercase;
+  text-shadow: 0 8px 24px #000000cc, 0 3px 0 #090d16;
+}
+.cfi-headline em {
+  font-style: normal;
+}
+.cfi-captions {
+  position: absolute;
+  top: 1475px;
+  left: 64px;
+  right: 64px;
+  text-align: center;
+  pointer-events: none;
+}
+.cfi-caption-pill {
+  display: inline-block;
+  padding: 14px 28px 18px;
+  border-radius: 18px;
+  background: #090e1ce8;
+  border: 2px solid #ffffff22;
+  border-bottom: 5px solid var(--accent);
+  font: 62px/1.05 StudioTitle, sans-serif;
+  letter-spacing: 0.5px;
+  box-shadow: 0 14px 36px #00000099;
+}
+.cfi-word-active {
+  text-shadow: 0 0 18px currentColor;
+}
+.cfi-closing {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 80px;
+}
+.cfi-closing-card {
+  width: 100%;
+  background: #0b152ee8;
+  border: 4px solid #facc15;
+  border-radius: 40px;
+  padding: 68px 44px;
+  text-align: center;
+  box-shadow: 0 30px 70px #000000aa;
+}
+.cfi-closing-tag {
+  display: inline-block;
+  padding: 10px 24px;
+  border-radius: 999px;
+  background: #facc15;
+  color: #141824;
+  font: 800 26px/1 StudioBody, sans-serif;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 28px;
+}
+.cfi-closing-title {
+  font: 104px/0.94 StudioTitle, sans-serif;
+  color: #ffffff;
+  margin-bottom: 24px;
+}
+.cfi-closing-sub {
+  font: 700 38px/1.3 StudioBody, sans-serif;
+  color: #dbeafe;
+  margin-bottom: 44px;
+}
+.cfi-closing-qcards {
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+  margin-bottom: 44px;
+}
+.cfi-closing-qcards span {
+  width: 120px;
+  height: 140px;
+  border-radius: 22px;
+  background: #172554;
+  border: 3px solid #60a5fa;
+  display: grid;
+  place-items: center;
+  font: 84px/1 StudioTitle, sans-serif;
+  color: #facc15;
+}
+.cfi-closing-brand {
+  font: 800 32px/1 StudioBody, sans-serif;
+  letter-spacing: 3px;
+  color: #93c5fd;
+  text-transform: uppercase;
+}

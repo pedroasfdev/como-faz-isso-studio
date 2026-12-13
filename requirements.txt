@@ -1,0 +1,5 @@
+numpy>=2.3,<3
+scipy>=1.16,<2
+Pillow>=12,<13
+edge-tts==7.3.1
+faster-whisper==1.2.1

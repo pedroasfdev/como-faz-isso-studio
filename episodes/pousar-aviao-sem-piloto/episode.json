@@ -1,0 +1,13 @@
+{
+  "channelName": "COMO FAZ ISSO?",
+  "seriesTag": "SOBREVIVÊNCIA EXTREMA",
+  "steps": [
+    {"id": "regra", "icon": "alert", "label": "A/P"},
+    {"id": "radio", "icon": "radio", "label": "121.5"},
+    {"id": "radar", "icon": "radar", "label": "7700"},
+    {"id": "autopilot", "icon": "autopilot", "label": "ILS"},
+    {"id": "landing", "icon": "landing", "label": "Pouso"}
+  ],
+  "closingTitle": "Você conseguiria?",
+  "closingSubtitle": "Comenta o próximo “Como faz isso” que você quer ver aqui!"
+}

@@ -1,0 +1,103 @@
+{
+  "version": "1.0.0",
+  "purpose": "Catálogo mestre de assets reutilizáveis. SEMPRE consulte este arquivo antes de criar um novo personagem, expressão, pose, cenário ou prop para não gastar tokens recriando o que já existe.",
+  "character": {
+    "component": "src/assets/character/Mascot.tsx",
+    "expressions": [
+      "neutral",
+      "curious",
+      "shocked",
+      "thinking",
+      "happy",
+      "proud",
+      "worried",
+      "sweating",
+      "determined",
+      "skeptical",
+      "dizzy",
+      "smug",
+      "fainted"
+    ],
+    "poses": [
+      "idle",
+      "pointing_left",
+      "pointing_right",
+      "shrug",
+      "walking",
+      "running",
+      "holding_radio",
+      "hands_up_panic",
+      "pressing_button",
+      "eureka",
+      "seated_pilot",
+      "fainted_pilot"
+    ],
+    "accessories": [
+      "headset",
+      "pilot_cap",
+      "helmet",
+      "glasses",
+      "lifejacket"
+    ]
+  },
+  "environments": [
+    {
+      "id": "storm-cockpit",
+      "file": "src/assets/environments/StormCockpit.tsx",
+      "description": "Cabine de avião comercial com tempestade lá fora, nuvens densas, chuva diagonal forte, raios com flash dinâmico na iluminação e painel de instrumentos iluminado."
+    },
+    {
+      "id": "blueprint-grid",
+      "file": "src/assets/environments/BlueprintGrid.tsx",
+      "description": "Grade azul 2.5D em perspectiva (estilo We Explain Stuff) para zoom técnico, diagramas e explicações 'por dentro'."
+    },
+    {
+      "id": "sky-runway",
+      "file": "src/assets/environments/SkyRunway.tsx",
+      "description": "Aproximação de pista de aeroporto na chuva com luzes PAPI/pista brilhando, nuvens de tempestade e silhueta de aeronave."
+    }
+  ],
+  "props": [
+    {
+      "id": "radio-ptt",
+      "file": "src/assets/props/RadioPTT.tsx",
+      "description": "Manche/rádio com botão Push-to-Talk pulsante, display de frequência (ex: 121.5 MHz) e ondas de transmissão."
+    },
+    {
+      "id": "autopilot-panel",
+      "file": "src/assets/props/AutopilotPanel.tsx",
+      "description": "Painel MCP/FCU com botões AP, APP/AUTOLAND, transponder 7700 e seletores luminosos."
+    },
+    {
+      "id": "runway-approach",
+      "file": "src/assets/props/RunwayApproach.tsx",
+      "description": "Diagrama lateral de rampa ILS (glideslope) com avião descendo automaticamente até o toque na pista e acionamento de freios."
+    },
+    {
+      "id": "warning-banner",
+      "file": "src/assets/props/InfoBadge.tsx",
+      "description": "Card de alerta dramático ('NÃO DESLIGUE O PILOTO AUTOMÁTICO', etc.) com ícone e destaque."
+    },
+    {
+      "id": "step-card",
+      "file": "src/assets/props/InfoBadge.tsx",
+      "description": "Card compacto de instrução/dado técnico sincronizado com a fala."
+    }
+  ],
+  "engine": {
+    "camera": "src/engine/CameraRig.tsx (zoom spring, pan, screen-shake, lightning flash overlay)",
+    "stepTracker": "src/engine/StepTracker.tsx (barra gamificada no topo com checks verdes)",
+    "callouts": "src/engine/Callout.tsx (setas e círculos de foco técnicos)",
+    "particles": "src/engine/Particles.tsx (question, exclamation, sweat, radio-waves, sparks, check)",
+    "captions": "src/engine/ViralCaptions.tsx (legendas virais palavra a palavra)"
+  },
+  "sfx": [
+    "thunder",
+    "radio",
+    "click",
+    "check",
+    "whoosh",
+    "alarm",
+    "touchdown"
+  ]
+}

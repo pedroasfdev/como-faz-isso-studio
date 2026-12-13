@@ -1,0 +1,26 @@
+[
+  {
+    "id": "gancho",
+    "text": "Os dois pilotos desmaiaram no meio de uma tempestade e só sobrou você na cabine. Se puxar o manche agora, pode derrubar o avião."
+  },
+  {
+    "id": "regra",
+    "text": "Regra número um: não desligue o piloto automático. Mesmo com chuva forte e raios lá fora, o computador já está segurando o avião nivelado."
+  },
+  {
+    "id": "radio",
+    "text": "Passo dois: coloque o fone, aperte o botão P T T no manche e fale Mayday, piloto incapacitado. Se ninguém responder, sintonize cento e vinte e um ponto cinco."
+  },
+  {
+    "id": "torre",
+    "text": "A torre chama um piloto experiente daquele modelo pro rádio e pode pedir o código sete sete zero zero no radar. Você não vai pousar na mão."
+  },
+  {
+    "id": "pouso",
+    "text": "Botão por botão, a torre te guia pra alinhar o sistema Autoland com a pista. O próprio avião desce, toca o chão e ativa os freios sozinho."
+  },
+  {
+    "id": "encerramento",
+    "text": "Você conseguiria manter a calma nessa cabine? Comenta qual outro como faz isso você quer ver aqui."
+  }
+]

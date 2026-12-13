@@ -1,0 +1,18 @@
+{
+  "provider": "elevenlabs",
+  "voice_name": "Liam - Energetic, Social Media Creator",
+  "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+  "model_id": "eleven_multilingual_v2",
+  "output_format": "mp3_44100_128",
+  "tempo": 1.14,
+  "lead": 0.08,
+  "gap": 0.14,
+  "tail": 0.4,
+  "target_lufs": -14.0,
+  "voice_settings": {
+    "stability": 0.42,
+    "similarity_boost": 0.78,
+    "style": 0.18,
+    "use_speaker_boost": true
+  }
+}
