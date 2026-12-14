@@ -6,6 +6,7 @@ import {StormCockpit, StormCockpitForeground} from '../assets/environments/Storm
 import {ElevatorShaft, ElevatorShaftForeground} from '../assets/environments/ElevatorShaft';
 import {SinkingCar, SinkingCarForeground} from '../assets/environments/SinkingCar';
 import {SkyFreefall} from '../assets/environments/SkyFreefall';
+import {FrozenLake} from '../assets/environments/FrozenLake';
 import {BlueprintGrid} from '../assets/environments/BlueprintGrid';
 import {SkyRunway} from '../assets/environments/SkyRunway';
 import {RadioPTT} from '../assets/props/RadioPTT';
@@ -17,6 +18,7 @@ import {WindowBreakDiagram} from '../assets/props/WindowBreakDiagram';
 import {WaterPressureDiagram} from '../assets/props/WaterPressureDiagram';
 import {FreefallPosture} from '../assets/props/FreefallPosture';
 import {LandingZones} from '../assets/props/LandingZones';
+import {IcePressureDiagram} from '../assets/props/IcePressureDiagram';
 import {InfoBadge} from '../assets/props/InfoBadge';
 import {CameraRig} from './CameraRig';
 import {StepTracker} from './StepTracker';
@@ -65,6 +67,9 @@ function RenderProp({prop, phase, time}: {prop: PropPlacement; phase: number; ti
   }
   if (prop.kind === 'landing-zones') {
     return <LandingZones x={prop.x} y={prop.y} scale={prop.scale} phase={phase} />;
+  }
+  if (prop.kind === 'ice-pressure') {
+    return <IcePressureDiagram x={prop.x} y={prop.y} scale={prop.scale} phase={phase} time={time} />;
   }
   return <InfoBadge kind={prop.kind} x={prop.x} y={prop.y} scale={prop.scale} phase={phase} data={prop.data} />;
 }
@@ -144,6 +149,13 @@ export function EpisodeComposition({timing, scenes, episode, silent}: EpisodePro
             )}
             {scene?.environment === 'sky-freefall' && (
               <SkyFreefall
+                time={t}
+                sceneTime={sceneTime}
+                stormIntensity={scene.envOptions?.stormIntensity ?? 1}
+              />
+            )}
+            {scene?.environment === 'frozen-lake' && (
+              <FrozenLake
                 time={t}
                 sceneTime={sceneTime}
                 stormIntensity={scene.envOptions?.stormIntensity ?? 1}

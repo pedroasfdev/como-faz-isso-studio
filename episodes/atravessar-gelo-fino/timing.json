@@ -1,0 +1,1955 @@
+{
+  "duration": 45.5,
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "gancho",
+      "start": 0.0,
+      "end": 9.8853,
+      "text": "Se começar a rachar embaixo de você, ficar duro em pé só piora tudo. O segredo é abrir tudo e deslizar devagar. Calma, eu tô falando de atravessar gelo fino."
+    },
+    {
+      "id": "fisica",
+      "start": 9.8853,
+      "end": 18.3954,
+      "text": "Quando você fica em pé ou tenta correr, todo o seu peso se concentra em dois pontos pequenos. A pressão dispara e o gelo parte na hora."
+    },
+    {
+      "id": "postura",
+      "start": 18.3954,
+      "end": 26.6821,
+      "text": "Faça o oposto: deite de barriga no gelo, abra braços e pernas para espalhar o peso e deslize ou role devagar de volta por onde você veio."
+    },
+    {
+      "id": "queda",
+      "start": 26.6821,
+      "end": 37.5958,
+      "text": "E se o gelo quebrar, controle a respiração no choque térmico, apoie os braços na borda, chute as pernas na horizontal como se estivesse nadando para subir o peito e role para longe sem levantar."
+    },
+    {
+      "id": "encerramento",
+      "start": 37.5958,
+      "end": 45.5,
+      "text": "Manda esse vídeo pro seu amigo que ia abrir tudo e deslizar sem nem ter gelo por perto. E comenta qual outro como faz isso você quer ver aqui."
+    }
+  ],
+  "words": [
+    {
+      "w": "Se",
+      "s": 0.11,
+      "e": 0.2021,
+      "scene": "gancho"
+    },
+    {
+      "w": "começar",
+      "s": 0.2328,
+      "e": 0.5688,
+      "scene": "gancho"
+    },
+    {
+      "w": "a",
+      "s": 0.6091,
+      "e": 0.6302,
+      "scene": "gancho"
+    },
+    {
+      "w": "rachar",
+      "s": 0.6705,
+      "e": 0.9758,
+      "scene": "gancho"
+    },
+    {
+      "w": "embaixo",
+      "s": 1.017,
+      "e": 1.353,
+      "scene": "gancho"
+    },
+    {
+      "w": "de",
+      "s": 1.3837,
+      "e": 1.4346,
+      "scene": "gancho"
+    },
+    {
+      "w": "você,",
+      "s": 1.4749,
+      "e": 1.974,
+      "scene": "gancho"
+    },
+    {
+      "w": "ficar",
+      "s": 2.1267,
+      "e": 2.381,
+      "scene": "gancho"
+    },
+    {
+      "w": "duro",
+      "s": 2.4328,
+      "e": 2.5854,
+      "scene": "gancho"
+    },
+    {
+      "w": "em",
+      "s": 2.6056,
+      "e": 2.6565,
+      "scene": "gancho"
+    },
+    {
+      "w": "pé",
+      "s": 2.7074,
+      "e": 2.8503,
+      "scene": "gancho"
+    },
+    {
+      "w": "só",
+      "s": 2.9012,
+      "e": 2.9819,
+      "scene": "gancho"
+    },
+    {
+      "w": "piora",
+      "s": 3.0232,
+      "e": 3.2679,
+      "scene": "gancho"
+    },
+    {
+      "w": "tudo.",
+      "s": 3.3082,
+      "e": 3.6951,
+      "scene": "gancho"
+    },
+    {
+      "w": "O",
+      "s": 4.0819,
+      "e": 4.1539,
+      "scene": "gancho"
+    },
+    {
+      "w": "segredo",
+      "s": 4.2249,
+      "e": 4.6223,
+      "scene": "gancho"
+    },
+    {
+      "w": "é",
+      "s": 4.6828,
+      "e": 4.7337,
+      "scene": "gancho"
+    },
+    {
+      "w": "abrir",
+      "s": 4.7846,
+      "e": 5.0398,
+      "scene": "gancho"
+    },
+    {
+      "w": "tudo",
+      "s": 5.0907,
+      "e": 5.3653,
+      "scene": "gancho"
+    },
+    {
+      "w": "e",
+      "s": 5.4267,
+      "e": 5.4977,
+      "scene": "gancho"
+    },
+    {
+      "w": "deslizar",
+      "s": 5.5688,
+      "e": 6.0372,
+      "scene": "gancho"
+    },
+    {
+      "w": "devagar.",
+      "s": 6.0784,
+      "e": 6.5775,
+      "scene": "gancho"
+    },
+    {
+      "w": "Calma,",
+      "s": 7.2898,
+      "e": 7.7591,
+      "scene": "gancho"
+    },
+    {
+      "w": "eu",
+      "s": 7.8609,
+      "e": 7.9626,
+      "scene": "gancho"
+    },
+    {
+      "w": "tô",
+      "s": 8.003,
+      "e": 8.0644,
+      "scene": "gancho"
+    },
+    {
+      "w": "falando",
+      "s": 8.1249,
+      "e": 8.4205,
+      "scene": "gancho"
+    },
+    {
+      "w": "de",
+      "s": 8.4618,
+      "e": 8.5021,
+      "scene": "gancho"
+    },
+    {
+      "w": "atravessar",
+      "s": 8.5223,
+      "e": 9.0214,
+      "scene": "gancho"
+    },
+    {
+      "w": "gelo",
+      "s": 9.103,
+      "e": 9.2863,
+      "scene": "gancho"
+    },
+    {
+      "w": "fino.",
+      "s": 9.3477,
+      "e": 9.7653,
+      "scene": "gancho"
+    },
+    {
+      "w": "Quando",
+      "s": 9.9754,
+      "e": 10.1789,
+      "scene": "fisica"
+    },
+    {
+      "w": "você",
+      "s": 10.2202,
+      "e": 10.393,
+      "scene": "fisica"
+    },
+    {
+      "w": "fica",
+      "s": 10.4947,
+      "e": 10.7395,
+      "scene": "fisica"
+    },
+    {
+      "w": "em",
+      "s": 10.7596,
+      "e": 10.821,
+      "scene": "fisica"
+    },
+    {
+      "w": "pé",
+      "s": 10.8824,
+      "e": 11.0754,
+      "scene": "fisica"
+    },
+    {
+      "w": "ou",
+      "s": 11.1465,
+      "e": 11.2588,
+      "scene": "fisica"
+    },
+    {
+      "w": "tenta",
+      "s": 11.3202,
+      "e": 11.5745,
+      "scene": "fisica"
+    },
+    {
+      "w": "correr,",
+      "s": 11.6149,
+      "e": 12.0833,
+      "scene": "fisica"
+    },
+    {
+      "w": "todo",
+      "s": 12.2667,
+      "e": 12.5219,
+      "scene": "fisica"
+    },
+    {
+      "w": "o",
+      "s": 12.5623,
+      "e": 12.5824,
+      "scene": "fisica"
+    },
+    {
+      "w": "seu",
+      "s": 12.6333,
+      "e": 12.7456,
+      "scene": "fisica"
+    },
+    {
+      "w": "peso",
+      "s": 12.7965,
+      "e": 13.0412,
+      "scene": "fisica"
+    },
+    {
+      "w": "se",
+      "s": 13.0921,
+      "e": 13.1631,
+      "scene": "fisica"
+    },
+    {
+      "w": "concentra",
+      "s": 13.214,
+      "e": 13.7333,
+      "scene": "fisica"
+    },
+    {
+      "w": "em",
+      "s": 13.7842,
+      "e": 13.8658,
+      "scene": "fisica"
+    },
+    {
+      "w": "dois",
+      "s": 13.9377,
+      "e": 14.1719,
+      "scene": "fisica"
+    },
+    {
+      "w": "pontos",
+      "s": 14.243,
+      "e": 14.5281,
+      "scene": "fisica"
+    },
+    {
+      "w": "pequenos.",
+      "s": 14.5789,
+      "e": 15.1596,
+      "scene": "fisica"
+    },
+    {
+      "w": "A",
+      "s": 15.6886,
+      "e": 15.75,
+      "scene": "fisica"
+    },
+    {
+      "w": "pressão",
+      "s": 15.8114,
+      "e": 16.1167,
+      "scene": "fisica"
+    },
+    {
+      "w": "dispara",
+      "s": 16.1474,
+      "e": 16.6263,
+      "scene": "fisica"
+    },
+    {
+      "w": "e",
+      "s": 16.7789,
+      "e": 16.9114,
+      "scene": "fisica"
+    },
+    {
+      "w": "o",
+      "s": 16.9719,
+      "e": 17.0131,
+      "scene": "fisica"
+    },
+    {
+      "w": "gelo",
+      "s": 17.0737,
+      "e": 17.3184,
+      "scene": "fisica"
+    },
+    {
+      "w": "parte",
+      "s": 17.3798,
+      "e": 17.6851,
+      "scene": "fisica"
+    },
+    {
+      "w": "na",
+      "s": 17.7561,
+      "e": 17.8789,
+      "scene": "fisica"
+    },
+    {
+      "w": "hora.",
+      "s": 17.9298,
+      "e": 18.2754,
+      "scene": "fisica"
+    },
+    {
+      "w": "Faça",
+      "s": 18.4954,
+      "e": 18.7603,
+      "scene": "postura"
+    },
+    {
+      "w": "o",
+      "s": 18.8112,
+      "e": 18.8419,
+      "scene": "postura"
+    },
+    {
+      "w": "oposto:",
+      "s": 18.8831,
+      "e": 19.4533,
+      "scene": "postura"
+    },
+    {
+      "w": "deite",
+      "s": 19.6673,
+      "e": 19.891,
+      "scene": "postura"
+    },
+    {
+      "w": "de",
+      "s": 19.9217,
+      "e": 19.9621,
+      "scene": "postura"
+    },
+    {
+      "w": "barriga",
+      "s": 20.0033,
+      "e": 20.3287,
+      "scene": "postura"
+    },
+    {
+      "w": "no",
+      "s": 20.3594,
+      "e": 20.4305,
+      "scene": "postura"
+    },
+    {
+      "w": "gelo,",
+      "s": 20.4814,
+      "e": 20.8691,
+      "scene": "postura"
+    },
+    {
+      "w": "abra",
+      "s": 21.0217,
+      "e": 21.2454,
+      "scene": "postura"
+    },
+    {
+      "w": "braços",
+      "s": 21.2963,
+      "e": 21.6016,
+      "scene": "postura"
+    },
+    {
+      "w": "e",
+      "s": 21.663,
+      "e": 21.6831,
+      "scene": "postura"
+    },
+    {
+      "w": "pernas",
+      "s": 21.7445,
+      "e": 22.0709,
+      "scene": "postura"
+    },
+    {
+      "w": "para",
+      "s": 22.1217,
+      "e": 22.2638,
+      "scene": "postura"
+    },
+    {
+      "w": "espalhar",
+      "s": 22.3051,
+      "e": 22.641,
+      "scene": "postura"
+    },
+    {
+      "w": "o",
+      "s": 22.6814,
+      "e": 22.7016,
+      "scene": "postura"
+    },
+    {
+      "w": "peso",
+      "s": 22.763,
+      "e": 23.1296,
+      "scene": "postura"
+    },
+    {
+      "w": "e",
+      "s": 23.4147,
+      "e": 23.5673,
+      "scene": "postura"
+    },
+    {
+      "w": "deslize",
+      "s": 23.6287,
+      "e": 24.1787,
+      "scene": "postura"
+    },
+    {
+      "w": "ou",
+      "s": 24.2603,
+      "e": 24.3928,
+      "scene": "postura"
+    },
+    {
+      "w": "role",
+      "s": 24.4437,
+      "e": 24.6568,
+      "scene": "postura"
+    },
+    {
+      "w": "devagar",
+      "s": 24.698,
+      "e": 25.0542,
+      "scene": "postura"
+    },
+    {
+      "w": "de",
+      "s": 25.1051,
+      "e": 25.177,
+      "scene": "postura"
+    },
+    {
+      "w": "volta",
+      "s": 25.2375,
+      "e": 25.513,
+      "scene": "postura"
+    },
+    {
+      "w": "por",
+      "s": 25.5638,
+      "e": 25.7059,
+      "scene": "postura"
+    },
+    {
+      "w": "onde",
+      "s": 25.7673,
+      "e": 25.8998,
+      "scene": "postura"
+    },
+    {
+      "w": "você",
+      "s": 25.9402,
+      "e": 26.1235,
+      "scene": "postura"
+    },
+    {
+      "w": "veio.",
+      "s": 26.2252,
+      "e": 26.5621,
+      "scene": "postura"
+    },
+    {
+      "w": "E",
+      "s": 26.7723,
+      "e": 26.8538,
+      "scene": "queda"
+    },
+    {
+      "w": "se",
+      "s": 26.9556,
+      "e": 27.0266,
+      "scene": "queda"
+    },
+    {
+      "w": "o",
+      "s": 27.0784,
+      "e": 27.1082,
+      "scene": "queda"
+    },
+    {
+      "w": "gelo",
+      "s": 27.1495,
+      "e": 27.3837,
+      "scene": "queda"
+    },
+    {
+      "w": "quebrar,",
+      "s": 27.424,
+      "e": 27.903,
+      "scene": "queda"
+    },
+    {
+      "w": "controle",
+      "s": 28.0354,
+      "e": 28.4328,
+      "scene": "queda"
+    },
+    {
+      "w": "a",
+      "s": 28.453,
+      "e": 28.4731,
+      "scene": "queda"
+    },
+    {
+      "w": "respiração",
+      "s": 28.5144,
+      "e": 29.0538,
+      "scene": "queda"
+    },
+    {
+      "w": "no",
+      "s": 29.0845,
+      "e": 29.1451,
+      "scene": "queda"
+    },
+    {
+      "w": "choque",
+      "s": 29.1863,
+      "e": 29.4003,
+      "scene": "queda"
+    },
+    {
+      "w": "térmico,",
+      "s": 29.4512,
+      "e": 30.0012,
+      "scene": "queda"
+    },
+    {
+      "w": "apoie",
+      "s": 30.1845,
+      "e": 30.5407,
+      "scene": "queda"
+    },
+    {
+      "w": "os",
+      "s": 30.5609,
+      "e": 30.6424,
+      "scene": "queda"
+    },
+    {
+      "w": "braços",
+      "s": 30.6933,
+      "e": 30.9986,
+      "scene": "queda"
+    },
+    {
+      "w": "na",
+      "s": 31.0398,
+      "e": 31.1109,
+      "scene": "queda"
+    },
+    {
+      "w": "borda,",
+      "s": 31.1617,
+      "e": 31.61,
+      "scene": "queda"
+    },
+    {
+      "w": "chute",
+      "s": 31.7933,
+      "e": 32.0784,
+      "scene": "queda"
+    },
+    {
+      "w": "as",
+      "s": 32.0986,
+      "e": 32.1705,
+      "scene": "queda"
+    },
+    {
+      "w": "pernas",
+      "s": 32.231,
+      "e": 32.5573,
+      "scene": "queda"
+    },
+    {
+      "w": "na",
+      "s": 32.6082,
+      "e": 32.6793,
+      "scene": "queda"
+    },
+    {
+      "w": "horizontal",
+      "s": 32.7196,
+      "e": 33.3109,
+      "scene": "queda"
+    },
+    {
+      "w": "como",
+      "s": 33.4942,
+      "e": 33.6775,
+      "scene": "queda"
+    },
+    {
+      "w": "se",
+      "s": 33.7179,
+      "e": 33.7889,
+      "scene": "queda"
+    },
+    {
+      "w": "estivesse",
+      "s": 33.81,
+      "e": 34.2477,
+      "scene": "queda"
+    },
+    {
+      "w": "nadando",
+      "s": 34.2784,
+      "e": 34.6959,
+      "scene": "queda"
+    },
+    {
+      "w": "para",
+      "s": 34.7363,
+      "e": 34.8591,
+      "scene": "queda"
+    },
+    {
+      "w": "subir",
+      "s": 34.8995,
+      "e": 35.1337,
+      "scene": "queda"
+    },
+    {
+      "w": "o",
+      "s": 35.174,
+      "e": 35.1951,
+      "scene": "queda"
+    },
+    {
+      "w": "peito",
+      "s": 35.2459,
+      "e": 35.5819,
+      "scene": "queda"
+    },
+    {
+      "w": "e",
+      "s": 35.7959,
+      "e": 35.9284,
+      "scene": "queda"
+    },
+    {
+      "w": "role",
+      "s": 35.9889,
+      "e": 36.2135,
+      "scene": "queda"
+    },
+    {
+      "w": "para",
+      "s": 36.2433,
+      "e": 36.3863,
+      "scene": "queda"
+    },
+    {
+      "w": "longe",
+      "s": 36.4372,
+      "e": 36.7021,
+      "scene": "queda"
+    },
+    {
+      "w": "sem",
+      "s": 36.753,
+      "e": 36.8854,
+      "scene": "queda"
+    },
+    {
+      "w": "levantar.",
+      "s": 36.9258,
+      "e": 37.4758,
+      "scene": "queda"
+    },
+    {
+      "w": "Manda",
+      "s": 37.6958,
+      "e": 37.9405,
+      "scene": "encerramento"
+    },
+    {
+      "w": "esse",
+      "s": 37.9914,
+      "e": 38.1545,
+      "scene": "encerramento"
+    },
+    {
+      "w": "vídeo",
+      "s": 38.2159,
+      "e": 38.4195,
+      "scene": "encerramento"
+    },
+    {
+      "w": "pro",
+      "s": 38.4502,
+      "e": 38.5309,
+      "scene": "encerramento"
+    },
+    {
+      "w": "seu",
+      "s": 38.5721,
+      "e": 38.7045,
+      "scene": "encerramento"
+    },
+    {
+      "w": "amigo",
+      "s": 38.7449,
+      "e": 39.0607,
+      "scene": "encerramento"
+    },
+    {
+      "w": "que",
+      "s": 39.1019,
+      "e": 39.2037,
+      "scene": "encerramento"
+    },
+    {
+      "w": "ia",
+      "s": 39.2238,
+      "e": 39.3151,
+      "scene": "encerramento"
+    },
+    {
+      "w": "abrir",
+      "s": 39.3361,
+      "e": 39.5195,
+      "scene": "encerramento"
+    },
+    {
+      "w": "tudo",
+      "s": 39.5905,
+      "e": 39.9063,
+      "scene": "encerramento"
+    },
+    {
+      "w": "e",
+      "s": 40.0589,
+      "e": 40.1607,
+      "scene": "encerramento"
+    },
+    {
+      "w": "deslizar",
+      "s": 40.2116,
+      "e": 40.7414,
+      "scene": "encerramento"
+    },
+    {
+      "w": "sem",
+      "s": 40.8019,
+      "e": 40.9449,
+      "scene": "encerramento"
+    },
+    {
+      "w": "nem",
+      "s": 40.9958,
+      "e": 41.1282,
+      "scene": "encerramento"
+    },
+    {
+      "w": "ter",
+      "s": 41.1791,
+      "e": 41.301,
+      "scene": "encerramento"
+    },
+    {
+      "w": "gelo",
+      "s": 41.373,
+      "e": 41.5659,
+      "scene": "encerramento"
+    },
+    {
+      "w": "por",
+      "s": 41.6072,
+      "e": 41.7089,
+      "scene": "encerramento"
+    },
+    {
+      "w": "perto.",
+      "s": 41.7695,
+      "e": 42.1668,
+      "scene": "encerramento"
+    },
+    {
+      "w": "E",
+      "s": 42.3809,
+      "e": 42.4624,
+      "scene": "encerramento"
+    },
+    {
+      "w": "comenta",
+      "s": 42.5335,
+      "e": 42.9107,
+      "scene": "encerramento"
+    },
+    {
+      "w": "qual",
+      "s": 42.9616,
+      "e": 43.1247,
+      "scene": "encerramento"
+    },
+    {
+      "w": "outro",
+      "s": 43.1852,
+      "e": 43.4195,
+      "scene": "encerramento"
+    },
+    {
+      "w": "como",
+      "s": 43.4502,
+      "e": 43.6028,
+      "scene": "encerramento"
+    },
+    {
+      "w": "faz",
+      "s": 43.644,
+      "e": 43.8273,
+      "scene": "encerramento"
+    },
+    {
+      "w": "isso",
+      "s": 43.9089,
+      "e": 44.0712,
+      "scene": "encerramento"
+    },
+    {
+      "w": "você",
+      "s": 44.1124,
+      "e": 44.2852,
+      "scene": "encerramento"
+    },
+    {
+      "w": "quer",
+      "s": 44.3466,
+      "e": 44.458,
+      "scene": "encerramento"
+    },
+    {
+      "w": "ver",
+      "s": 44.5195,
+      "e": 44.6519,
+      "scene": "encerramento"
+    },
+    {
+      "w": "aqui.",
+      "s": 44.6923,
+      "e": 45.0186,
+      "scene": "encerramento"
+    }
+  ],
+  "captions": [
+    {
+      "text": "Se começar a rachar",
+      "start": 0.11,
+      "end": 1.002,
+      "words": [
+        {
+          "w": "Se",
+          "s": 0.11,
+          "e": 0.2021
+        },
+        {
+          "w": "começar",
+          "s": 0.2328,
+          "e": 0.5688
+        },
+        {
+          "w": "a",
+          "s": 0.6091,
+          "e": 0.6302
+        },
+        {
+          "w": "rachar",
+          "s": 0.6705,
+          "e": 0.9758
+        }
+      ]
+    },
+    {
+      "text": "embaixo de você, ficar",
+      "start": 1.017,
+      "end": 2.4178,
+      "words": [
+        {
+          "w": "embaixo",
+          "s": 1.017,
+          "e": 1.353
+        },
+        {
+          "w": "de",
+          "s": 1.3837,
+          "e": 1.4346
+        },
+        {
+          "w": "você,",
+          "s": 1.4749,
+          "e": 1.974
+        },
+        {
+          "w": "ficar",
+          "s": 2.1267,
+          "e": 2.381
+        }
+      ]
+    },
+    {
+      "text": "duro em pé só",
+      "start": 2.4328,
+      "end": 3.0082,
+      "words": [
+        {
+          "w": "duro",
+          "s": 2.4328,
+          "e": 2.5854
+        },
+        {
+          "w": "em",
+          "s": 2.6056,
+          "e": 2.6565
+        },
+        {
+          "w": "pé",
+          "s": 2.7074,
+          "e": 2.8503
+        },
+        {
+          "w": "só",
+          "s": 2.9012,
+          "e": 2.9819
+        }
+      ]
+    },
+    {
+      "text": "piora tudo.",
+      "start": 3.0232,
+      "end": 3.7651,
+      "words": [
+        {
+          "w": "piora",
+          "s": 3.0232,
+          "e": 3.2679
+        },
+        {
+          "w": "tudo.",
+          "s": 3.3082,
+          "e": 3.6951
+        }
+      ]
+    },
+    {
+      "text": "O segredo é abrir",
+      "start": 4.0819,
+      "end": 5.0757,
+      "words": [
+        {
+          "w": "O",
+          "s": 4.0819,
+          "e": 4.1539
+        },
+        {
+          "w": "segredo",
+          "s": 4.2249,
+          "e": 4.6223
+        },
+        {
+          "w": "é",
+          "s": 4.6828,
+          "e": 4.7337
+        },
+        {
+          "w": "abrir",
+          "s": 4.7846,
+          "e": 5.0398
+        }
+      ]
+    },
+    {
+      "text": "tudo e deslizar devagar.",
+      "start": 5.0907,
+      "end": 6.6475,
+      "words": [
+        {
+          "w": "tudo",
+          "s": 5.0907,
+          "e": 5.3653
+        },
+        {
+          "w": "e",
+          "s": 5.4267,
+          "e": 5.4977
+        },
+        {
+          "w": "deslizar",
+          "s": 5.5688,
+          "e": 6.0372
+        },
+        {
+          "w": "devagar.",
+          "s": 6.0784,
+          "e": 6.5775
+        }
+      ]
+    },
+    {
+      "text": "Calma, eu tô falando",
+      "start": 7.2898,
+      "end": 8.4468,
+      "words": [
+        {
+          "w": "Calma,",
+          "s": 7.2898,
+          "e": 7.7591
+        },
+        {
+          "w": "eu",
+          "s": 7.8609,
+          "e": 7.9626
+        },
+        {
+          "w": "tô",
+          "s": 8.003,
+          "e": 8.0644
+        },
+        {
+          "w": "falando",
+          "s": 8.1249,
+          "e": 8.4205
+        }
+      ]
+    },
+    {
+      "text": "de atravessar gelo fino.",
+      "start": 8.4618,
+      "end": 9.8353,
+      "words": [
+        {
+          "w": "de",
+          "s": 8.4618,
+          "e": 8.5021
+        },
+        {
+          "w": "atravessar",
+          "s": 8.5223,
+          "e": 9.0214
+        },
+        {
+          "w": "gelo",
+          "s": 9.103,
+          "e": 9.2863
+        },
+        {
+          "w": "fino.",
+          "s": 9.3477,
+          "e": 9.7653
+        }
+      ]
+    },
+    {
+      "text": "Quando você fica em",
+      "start": 9.9754,
+      "end": 10.8674,
+      "words": [
+        {
+          "w": "Quando",
+          "s": 9.9754,
+          "e": 10.1789
+        },
+        {
+          "w": "você",
+          "s": 10.2202,
+          "e": 10.393
+        },
+        {
+          "w": "fica",
+          "s": 10.4947,
+          "e": 10.7395
+        },
+        {
+          "w": "em",
+          "s": 10.7596,
+          "e": 10.821
+        }
+      ]
+    },
+    {
+      "text": "pé ou tenta correr,",
+      "start": 10.8824,
+      "end": 12.1533,
+      "words": [
+        {
+          "w": "pé",
+          "s": 10.8824,
+          "e": 11.0754
+        },
+        {
+          "w": "ou",
+          "s": 11.1465,
+          "e": 11.2588
+        },
+        {
+          "w": "tenta",
+          "s": 11.3202,
+          "e": 11.5745
+        },
+        {
+          "w": "correr,",
+          "s": 11.6149,
+          "e": 12.0833
+        }
+      ]
+    },
+    {
+      "text": "todo o seu peso",
+      "start": 12.2667,
+      "end": 13.0771,
+      "words": [
+        {
+          "w": "todo",
+          "s": 12.2667,
+          "e": 12.5219
+        },
+        {
+          "w": "o",
+          "s": 12.5623,
+          "e": 12.5824
+        },
+        {
+          "w": "seu",
+          "s": 12.6333,
+          "e": 12.7456
+        },
+        {
+          "w": "peso",
+          "s": 12.7965,
+          "e": 13.0412
+        }
+      ]
+    },
+    {
+      "text": "se concentra em dois",
+      "start": 13.0921,
+      "end": 14.228,
+      "words": [
+        {
+          "w": "se",
+          "s": 13.0921,
+          "e": 13.1631
+        },
+        {
+          "w": "concentra",
+          "s": 13.214,
+          "e": 13.7333
+        },
+        {
+          "w": "em",
+          "s": 13.7842,
+          "e": 13.8658
+        },
+        {
+          "w": "dois",
+          "s": 13.9377,
+          "e": 14.1719
+        }
+      ]
+    },
+    {
+      "text": "pontos pequenos.",
+      "start": 14.243,
+      "end": 15.2296,
+      "words": [
+        {
+          "w": "pontos",
+          "s": 14.243,
+          "e": 14.5281
+        },
+        {
+          "w": "pequenos.",
+          "s": 14.5789,
+          "e": 15.1596
+        }
+      ]
+    },
+    {
+      "text": "A pressão dispara e",
+      "start": 15.6886,
+      "end": 16.9569,
+      "words": [
+        {
+          "w": "A",
+          "s": 15.6886,
+          "e": 15.75
+        },
+        {
+          "w": "pressão",
+          "s": 15.8114,
+          "e": 16.1167
+        },
+        {
+          "w": "dispara",
+          "s": 16.1474,
+          "e": 16.6263
+        },
+        {
+          "w": "e",
+          "s": 16.7789,
+          "e": 16.9114
+        }
+      ]
+    },
+    {
+      "text": "o gelo parte na",
+      "start": 16.9719,
+      "end": 17.9148,
+      "words": [
+        {
+          "w": "o",
+          "s": 16.9719,
+          "e": 17.0131
+        },
+        {
+          "w": "gelo",
+          "s": 17.0737,
+          "e": 17.3184
+        },
+        {
+          "w": "parte",
+          "s": 17.3798,
+          "e": 17.6851
+        },
+        {
+          "w": "na",
+          "s": 17.7561,
+          "e": 17.8789
+        }
+      ]
+    },
+    {
+      "text": "hora.",
+      "start": 17.9298,
+      "end": 18.4098,
+      "words": [
+        {
+          "w": "hora.",
+          "s": 17.9298,
+          "e": 18.2754
+        }
+      ]
+    },
+    {
+      "text": "Faça o oposto:",
+      "start": 18.4954,
+      "end": 19.5233,
+      "words": [
+        {
+          "w": "Faça",
+          "s": 18.4954,
+          "e": 18.7603
+        },
+        {
+          "w": "o",
+          "s": 18.8112,
+          "e": 18.8419
+        },
+        {
+          "w": "oposto:",
+          "s": 18.8831,
+          "e": 19.4533
+        }
+      ]
+    },
+    {
+      "text": "deite de barriga no",
+      "start": 19.6673,
+      "end": 20.4664,
+      "words": [
+        {
+          "w": "deite",
+          "s": 19.6673,
+          "e": 19.891
+        },
+        {
+          "w": "de",
+          "s": 19.9217,
+          "e": 19.9621
+        },
+        {
+          "w": "barriga",
+          "s": 20.0033,
+          "e": 20.3287
+        },
+        {
+          "w": "no",
+          "s": 20.3594,
+          "e": 20.4305
+        }
+      ]
+    },
+    {
+      "text": "gelo, abra braços e",
+      "start": 20.4814,
+      "end": 21.7295,
+      "words": [
+        {
+          "w": "gelo,",
+          "s": 20.4814,
+          "e": 20.8691
+        },
+        {
+          "w": "abra",
+          "s": 21.0217,
+          "e": 21.2454
+        },
+        {
+          "w": "braços",
+          "s": 21.2963,
+          "e": 21.6016
+        },
+        {
+          "w": "e",
+          "s": 21.663,
+          "e": 21.6831
+        }
+      ]
+    },
+    {
+      "text": "pernas para espalhar o",
+      "start": 21.7445,
+      "end": 22.748,
+      "words": [
+        {
+          "w": "pernas",
+          "s": 21.7445,
+          "e": 22.0709
+        },
+        {
+          "w": "para",
+          "s": 22.1217,
+          "e": 22.2638
+        },
+        {
+          "w": "espalhar",
+          "s": 22.3051,
+          "e": 22.641
+        },
+        {
+          "w": "o",
+          "s": 22.6814,
+          "e": 22.7016
+        }
+      ]
+    },
+    {
+      "text": "peso e deslize ou",
+      "start": 22.763,
+      "end": 24.4287,
+      "words": [
+        {
+          "w": "peso",
+          "s": 22.763,
+          "e": 23.1296
+        },
+        {
+          "w": "e",
+          "s": 23.4147,
+          "e": 23.5673
+        },
+        {
+          "w": "deslize",
+          "s": 23.6287,
+          "e": 24.1787
+        },
+        {
+          "w": "ou",
+          "s": 24.2603,
+          "e": 24.3928
+        }
+      ]
+    },
+    {
+      "text": "role devagar de volta",
+      "start": 24.4437,
+      "end": 25.5488,
+      "words": [
+        {
+          "w": "role",
+          "s": 24.4437,
+          "e": 24.6568
+        },
+        {
+          "w": "devagar",
+          "s": 24.698,
+          "e": 25.0542
+        },
+        {
+          "w": "de",
+          "s": 25.1051,
+          "e": 25.177
+        },
+        {
+          "w": "volta",
+          "s": 25.2375,
+          "e": 25.513
+        }
+      ]
+    },
+    {
+      "text": "por onde você veio.",
+      "start": 25.5638,
+      "end": 26.6321,
+      "words": [
+        {
+          "w": "por",
+          "s": 25.5638,
+          "e": 25.7059
+        },
+        {
+          "w": "onde",
+          "s": 25.7673,
+          "e": 25.8998
+        },
+        {
+          "w": "você",
+          "s": 25.9402,
+          "e": 26.1235
+        },
+        {
+          "w": "veio.",
+          "s": 26.2252,
+          "e": 26.5621
+        }
+      ]
+    },
+    {
+      "text": "E se o gelo",
+      "start": 26.7723,
+      "end": 27.409,
+      "words": [
+        {
+          "w": "E",
+          "s": 26.7723,
+          "e": 26.8538
+        },
+        {
+          "w": "se",
+          "s": 26.9556,
+          "e": 27.0266
+        },
+        {
+          "w": "o",
+          "s": 27.0784,
+          "e": 27.1082
+        },
+        {
+          "w": "gelo",
+          "s": 27.1495,
+          "e": 27.3837
+        }
+      ]
+    },
+    {
+      "text": "quebrar, controle a",
+      "start": 27.424,
+      "end": 28.4994,
+      "words": [
+        {
+          "w": "quebrar,",
+          "s": 27.424,
+          "e": 27.903
+        },
+        {
+          "w": "controle",
+          "s": 28.0354,
+          "e": 28.4328
+        },
+        {
+          "w": "a",
+          "s": 28.453,
+          "e": 28.4731
+        }
+      ]
+    },
+    {
+      "text": "respiração no choque",
+      "start": 28.5144,
+      "end": 29.4362,
+      "words": [
+        {
+          "w": "respiração",
+          "s": 28.5144,
+          "e": 29.0538
+        },
+        {
+          "w": "no",
+          "s": 29.0845,
+          "e": 29.1451
+        },
+        {
+          "w": "choque",
+          "s": 29.1863,
+          "e": 29.4003
+        }
+      ]
+    },
+    {
+      "text": "térmico, apoie os braços",
+      "start": 29.4512,
+      "end": 31.0248,
+      "words": [
+        {
+          "w": "térmico,",
+          "s": 29.4512,
+          "e": 30.0012
+        },
+        {
+          "w": "apoie",
+          "s": 30.1845,
+          "e": 30.5407
+        },
+        {
+          "w": "os",
+          "s": 30.5609,
+          "e": 30.6424
+        },
+        {
+          "w": "braços",
+          "s": 30.6933,
+          "e": 30.9986
+        }
+      ]
+    },
+    {
+      "text": "na borda, chute as",
+      "start": 31.0398,
+      "end": 32.216,
+      "words": [
+        {
+          "w": "na",
+          "s": 31.0398,
+          "e": 31.1109
+        },
+        {
+          "w": "borda,",
+          "s": 31.1617,
+          "e": 31.61
+        },
+        {
+          "w": "chute",
+          "s": 31.7933,
+          "e": 32.0784
+        },
+        {
+          "w": "as",
+          "s": 32.0986,
+          "e": 32.1705
+        }
+      ]
+    },
+    {
+      "text": "pernas na horizontal como",
+      "start": 32.231,
+      "end": 33.7029,
+      "words": [
+        {
+          "w": "pernas",
+          "s": 32.231,
+          "e": 32.5573
+        },
+        {
+          "w": "na",
+          "s": 32.6082,
+          "e": 32.6793
+        },
+        {
+          "w": "horizontal",
+          "s": 32.7196,
+          "e": 33.3109
+        },
+        {
+          "w": "como",
+          "s": 33.4942,
+          "e": 33.6775
+        }
+      ]
+    },
+    {
+      "text": "se estivesse nadando para",
+      "start": 33.7179,
+      "end": 34.8845,
+      "words": [
+        {
+          "w": "se",
+          "s": 33.7179,
+          "e": 33.7889
+        },
+        {
+          "w": "estivesse",
+          "s": 33.81,
+          "e": 34.2477
+        },
+        {
+          "w": "nadando",
+          "s": 34.2784,
+          "e": 34.6959
+        },
+        {
+          "w": "para",
+          "s": 34.7363,
+          "e": 34.8591
+        }
+      ]
+    },
+    {
+      "text": "subir o peito e",
+      "start": 34.8995,
+      "end": 35.9739,
+      "words": [
+        {
+          "w": "subir",
+          "s": 34.8995,
+          "e": 35.1337
+        },
+        {
+          "w": "o",
+          "s": 35.174,
+          "e": 35.1951
+        },
+        {
+          "w": "peito",
+          "s": 35.2459,
+          "e": 35.5819
+        },
+        {
+          "w": "e",
+          "s": 35.7959,
+          "e": 35.9284
+        }
+      ]
+    },
+    {
+      "text": "role para longe sem",
+      "start": 35.9889,
+      "end": 36.9108,
+      "words": [
+        {
+          "w": "role",
+          "s": 35.9889,
+          "e": 36.2135
+        },
+        {
+          "w": "para",
+          "s": 36.2433,
+          "e": 36.3863
+        },
+        {
+          "w": "longe",
+          "s": 36.4372,
+          "e": 36.7021
+        },
+        {
+          "w": "sem",
+          "s": 36.753,
+          "e": 36.8854
+        }
+      ]
+    },
+    {
+      "text": "levantar.",
+      "start": 36.9258,
+      "end": 37.5458,
+      "words": [
+        {
+          "w": "levantar.",
+          "s": 36.9258,
+          "e": 37.4758
+        }
+      ]
+    },
+    {
+      "text": "Manda esse vídeo pro",
+      "start": 37.6958,
+      "end": 38.5571,
+      "words": [
+        {
+          "w": "Manda",
+          "s": 37.6958,
+          "e": 37.9405
+        },
+        {
+          "w": "esse",
+          "s": 37.9914,
+          "e": 38.1545
+        },
+        {
+          "w": "vídeo",
+          "s": 38.2159,
+          "e": 38.4195
+        },
+        {
+          "w": "pro",
+          "s": 38.4502,
+          "e": 38.5309
+        }
+      ]
+    },
+    {
+      "text": "seu amigo que ia",
+      "start": 38.5721,
+      "end": 39.3211,
+      "words": [
+        {
+          "w": "seu",
+          "s": 38.5721,
+          "e": 38.7045
+        },
+        {
+          "w": "amigo",
+          "s": 38.7449,
+          "e": 39.0607
+        },
+        {
+          "w": "que",
+          "s": 39.1019,
+          "e": 39.2037
+        },
+        {
+          "w": "ia",
+          "s": 39.2238,
+          "e": 39.3151
+        }
+      ]
+    },
+    {
+      "text": "abrir tudo e deslizar",
+      "start": 39.3361,
+      "end": 40.7869,
+      "words": [
+        {
+          "w": "abrir",
+          "s": 39.3361,
+          "e": 39.5195
+        },
+        {
+          "w": "tudo",
+          "s": 39.5905,
+          "e": 39.9063
+        },
+        {
+          "w": "e",
+          "s": 40.0589,
+          "e": 40.1607
+        },
+        {
+          "w": "deslizar",
+          "s": 40.2116,
+          "e": 40.7414
+        }
+      ]
+    },
+    {
+      "text": "sem nem ter gelo",
+      "start": 40.8019,
+      "end": 41.5922,
+      "words": [
+        {
+          "w": "sem",
+          "s": 40.8019,
+          "e": 40.9449
+        },
+        {
+          "w": "nem",
+          "s": 40.9958,
+          "e": 41.1282
+        },
+        {
+          "w": "ter",
+          "s": 41.1791,
+          "e": 41.301
+        },
+        {
+          "w": "gelo",
+          "s": 41.373,
+          "e": 41.5659
+        }
+      ]
+    },
+    {
+      "text": "por perto.",
+      "start": 41.6072,
+      "end": 42.2368,
+      "words": [
+        {
+          "w": "por",
+          "s": 41.6072,
+          "e": 41.7089
+        },
+        {
+          "w": "perto.",
+          "s": 41.7695,
+          "e": 42.1668
+        }
+      ]
+    },
+    {
+      "text": "E comenta qual outro",
+      "start": 42.3809,
+      "end": 43.4352,
+      "words": [
+        {
+          "w": "E",
+          "s": 42.3809,
+          "e": 42.4624
+        },
+        {
+          "w": "comenta",
+          "s": 42.5335,
+          "e": 42.9107
+        },
+        {
+          "w": "qual",
+          "s": 42.9616,
+          "e": 43.1247
+        },
+        {
+          "w": "outro",
+          "s": 43.1852,
+          "e": 43.4195
+        }
+      ]
+    },
+    {
+      "text": "como faz isso você",
+      "start": 43.4502,
+      "end": 44.3316,
+      "words": [
+        {
+          "w": "como",
+          "s": 43.4502,
+          "e": 43.6028
+        },
+        {
+          "w": "faz",
+          "s": 43.644,
+          "e": 43.8273
+        },
+        {
+          "w": "isso",
+          "s": 43.9089,
+          "e": 44.0712
+        },
+        {
+          "w": "você",
+          "s": 44.1124,
+          "e": 44.2852
+        }
+      ]
+    },
+    {
+      "text": "quer ver aqui.",
+      "start": 44.3466,
+      "end": 45.0886,
+      "words": [
+        {
+          "w": "quer",
+          "s": 44.3466,
+          "e": 44.458
+        },
+        {
+          "w": "ver",
+          "s": 44.5195,
+          "e": 44.6519
+        },
+        {
+          "w": "aqui.",
+          "s": 44.6923,
+          "e": 45.0186
+        }
+      ]
+    }
+  ]
+}

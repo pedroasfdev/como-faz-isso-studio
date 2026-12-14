@@ -29,7 +29,7 @@ export type PoseId =
 
 export type AccessoryId = 'headset' | 'pilot_cap' | 'helmet' | 'glasses' | 'lifejacket';
 
-export type EnvironmentId = 'storm-cockpit' | 'blueprint-grid' | 'sky-runway' | 'elevator-shaft' | 'sinking-car' | 'sky-freefall';
+export type EnvironmentId = 'storm-cockpit' | 'blueprint-grid' | 'sky-runway' | 'elevator-shaft' | 'sinking-car' | 'sky-freefall' | 'frozen-lake';
 
 export type PropId =
   | 'radio-ptt'
@@ -41,6 +41,7 @@ export type PropId =
   | 'water-pressure'
   | 'freefall-posture'
   | 'landing-zones'
+  | 'ice-pressure'
   | 'warning-banner'
   | 'step-card';
 
@@ -118,7 +119,7 @@ export type SceneSpec = {
 
 export type StepIconSpec = {
   id: string;
-  icon: 'alert' | 'radio' | 'radar' | 'autopilot' | 'landing' | 'shield' | 'brake' | 'floor' | 'cable' | 'water' | 'window' | 'parachute';
+  icon: 'alert' | 'radio' | 'radar' | 'autopilot' | 'landing' | 'shield' | 'brake' | 'floor' | 'cable' | 'water' | 'window' | 'parachute' | 'ice';
   label: string;
 };
 

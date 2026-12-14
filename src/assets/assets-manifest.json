@@ -70,6 +70,11 @@
       "id": "sky-freefall",
       "file": "src/assets/environments/SkyFreefall.tsx",
       "description": "Queda livre a 4.000m com nuvens e linhas de vento subindo em alta velocidade, horizonte da Terra e altímetro digital caindo."
+    },
+    {
+      "id": "frozen-lake",
+      "file": "src/assets/environments/FrozenLake.tsx",
+      "description": "Lago congelado sob montanhas nevadas com trincas brancas se abrindo no gelo sob os pés do mascote e neve caindo."
     }
   ],
   "props": [
@@ -117,6 +122,11 @@
       "id": "landing-zones",
       "file": "src/assets/props/LandingZones.tsx",
       "description": "Guia de alvos de pouso sem paraquedas ❌ Água (vira concreto) vs ✅ Neve / Árvores / Pântano."
+    },
+    {
+      "id": "ice-pressure",
+      "file": "src/assets/props/IcePressureDiagram.tsx",
+      "description": "Comparativo físico de gelo fino ❌ Em pé/correndo (peso em 2 pontos) vs ✅ Deitado aberto deslizando."
     },
     {
       "id": "warning-banner",

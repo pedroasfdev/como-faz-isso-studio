@@ -1,0 +1,12 @@
+{
+  "channelName": "COMO FAZ ISSO?",
+  "seriesTag": "SOBREVIVÊNCIA EXTREMA",
+  "closingTitle": "Manda pro amigo!",
+  "closingSubtitle": "Manda pro seu amigo que ia abrir tudo e deslizar 😂 e comenta o próximo!",
+  "steps": [
+    {"id": "gancho", "icon": "ice", "label": "Rachar"},
+    {"id": "fisica", "icon": "alert", "label": "Pressão"},
+    {"id": "postura", "icon": "floor", "label": "Deslizar"},
+    {"id": "queda", "icon": "water", "label": "Resgate"}
+  ]
+}

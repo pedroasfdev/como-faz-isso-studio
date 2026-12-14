@@ -388,7 +388,7 @@ def build_soundscape(duration: float, timing_scenes: list[dict], timing_words: l
             shaft_mask[a:b] = level * 0.022
         elif env_name == 'sinking-car':
             water_mask[a:b] = level * 0.020
-        elif env_name == 'sky-freefall':
+        elif env_name in ('sky-freefall', 'frozen-lake'):
             wind_mask[a:b] = level * 0.014
     bed[:, 0] += rain_raw * rain_mask + shaft_raw * shaft_mask + water_raw * water_mask + wind_raw * wind_mask
     bed[:, 1] += (

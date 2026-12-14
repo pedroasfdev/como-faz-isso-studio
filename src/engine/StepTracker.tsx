@@ -98,6 +98,15 @@ function MiniIcon({icon, color}: {icon: StepIconSpec['icon']; color: string}) {
       </g>
     );
   }
+  if (icon === 'ice') {
+    return (
+      <g stroke={color} strokeWidth={3} fill="none" strokeLinecap="round">
+        <line x1={0} y1={-15} x2={0} y2={15} />
+        <line x1={-13} y1={-8} x2={13} y2={8} />
+        <line x1={-13} y1={8} x2={13} y2={-8} />
+      </g>
+    );
+  }
   // landing
   return (
     <g stroke={color} strokeWidth={3.2} fill="none" strokeLinecap="round">
