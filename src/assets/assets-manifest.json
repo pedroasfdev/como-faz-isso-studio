@@ -44,7 +44,7 @@
     {
       "id": "storm-cockpit",
       "file": "src/assets/environments/StormCockpit.tsx",
-      "description": "Cabine de avião comercial com tempestade lá fora, nuvens densas, chuva diagonal forte, raios com flash dinâmico na iluminação e painel de instrumentos iluminado."
+      "description": "Cabine de avião comercial dividida em fundo (StormCockpit: tempestade, nuvens, chuva diagonal, raios, para-brisa) e primeiro plano (StormCockpitForeground: painel de instrumentos iluminado + flash ambiente de raio) para personagens ficarem atrás do console."
     },
     {
       "id": "blueprint-grid",
@@ -76,7 +76,7 @@
     {
       "id": "warning-banner",
       "file": "src/assets/props/InfoBadge.tsx",
-      "description": "Card de alerta dramático ('NÃO DESLIGUE O PILOTO AUTOMÁTICO', etc.) com ícone e destaque."
+      "description": "Card de alerta dramático largo (840px, sem corte de texto) com ícone e destaque."
     },
     {
       "id": "step-card",
@@ -85,10 +85,10 @@
     }
   ],
   "engine": {
-    "camera": "src/engine/CameraRig.tsx (zoom spring, pan, screen-shake, lightning flash overlay)",
+    "camera": "src/engine/CameraRig.tsx (zoom spring, pan, screen-shake)",
     "stepTracker": "src/engine/StepTracker.tsx (barra gamificada no topo com checks verdes)",
     "callouts": "src/engine/Callout.tsx (setas e círculos de foco técnicos)",
-    "particles": "src/engine/Particles.tsx (question, exclamation, sweat, radio-waves, sparks, check)",
+    "particles": "src/engine/Particles.tsx (question, exclamation, sweat, radio-waves, check — escalados automaticamente pelo scale do Mascot)",
     "captions": "src/engine/ViralCaptions.tsx (legendas virais palavra a palavra)"
   },
   "sfx": [
