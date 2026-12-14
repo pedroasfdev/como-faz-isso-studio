@@ -1,0 +1,205 @@
+[
+  {
+    "id": "gancho",
+    "stepIndex": 0,
+    "environment": "sky-freefall",
+    "envOptions": {
+      "stormIntensity": 1
+    },
+    "badge": "EMERGÊNCIA · 4.000 METROS",
+    "badgeTone": "red",
+    "headline": ["PARAQUEDAS FALHOU.", "E AGORA?"],
+    "accent": "red",
+    "camera": {
+      "fromScale": 1.0,
+      "toScale": 1.12,
+      "fromY": 0,
+      "toY": -25,
+      "shake": 5.5
+    },
+    "characters": [
+      {
+        "expression": "shocked",
+        "pose": "hands_up_panic",
+        "x": 470,
+        "y": 1035,
+        "scale": 1.5,
+        "shirtColor": "#2f7cf6",
+        "accessories": ["helmet"],
+        "particles": ["exclamation", "sweat"]
+      }
+    ],
+    "sfx": [
+      {"fallback": 0.06, "kind": "alarm"}
+    ],
+    "review": true
+  },
+  {
+    "id": "reserva",
+    "stepIndex": 1,
+    "environment": "sky-freefall",
+    "envOptions": {
+      "stormIntensity": 0.9
+    },
+    "badge": "PASSO 1 · RESERVA + AAD",
+    "badgeTone": "yellow",
+    "headline": ["LIBERE O PRINCIPAL", "E PUXE O RESERVA"],
+    "accent": "yellow",
+    "camera": {
+      "fromScale": 1.02,
+      "toScale": 1.09,
+      "fromY": 0,
+      "toY": -20,
+      "shake": 3.5
+    },
+    "props": [
+      {
+        "kind": "step-card",
+        "x": 540,
+        "y": 760,
+        "scale": 0.96,
+        "data": {
+          "tone": "yellow",
+          "title": "DISPARADOR AUTOMÁTICO (AAD)",
+          "subtitle": "Abre o reserva sozinho se a altitude ficar crítica."
+        }
+      }
+    ],
+    "characters": [
+      {
+        "expression": "determined",
+        "pose": "pressing_button",
+        "x": 490,
+        "y": 1135,
+        "scale": 1.4,
+        "shirtColor": "#2f7cf6",
+        "accessories": ["helmet"],
+        "cueExpression": {"word": "automatico", "fallback": 0.72, "to": "happy"}
+      }
+    ],
+    "sfx": [
+      {"atWord": "reserva", "fallback": 0.45, "kind": "click"},
+      {"atWord": "automatico", "fallback": 0.78, "kind": "check"}
+    ]
+  },
+  {
+    "id": "estrela",
+    "stepIndex": 2,
+    "environment": "blueprint-grid",
+    "badge": "PASSO 2 · AERODINÂMICA",
+    "badgeTone": "lime",
+    "headline": ["ABRA O CORPO EM", "POSIÇÃO ESTRELA"],
+    "accent": "lime",
+    "camera": {
+      "fromScale": 1.0,
+      "toScale": 1.06,
+      "fromY": 10,
+      "toY": -12
+    },
+    "props": [
+      {
+        "kind": "freefall-posture",
+        "x": 540,
+        "y": 755,
+        "scale": 1.0
+      }
+    ],
+    "characters": [
+      {
+        "expression": "determined",
+        "pose": "eureka",
+        "x": 540,
+        "y": 1190,
+        "scale": 1.3,
+        "shirtColor": "#2f7cf6",
+        "accessories": ["helmet"],
+        "particles": ["check"]
+      }
+    ],
+    "sfx": [
+      {"atWord": "estrela", "fallback": 0.32, "kind": "check"}
+    ]
+  },
+  {
+    "id": "alvo",
+    "stepIndex": 3,
+    "environment": "blueprint-grid",
+    "badge": "PASSO 3 · ONDE CAIR",
+    "badgeTone": "red",
+    "headline": ["FUJA DA ÁGUA.", "MIRE NA NEVE"],
+    "accent": "red",
+    "camera": {
+      "fromScale": 0.98,
+      "toScale": 1.07,
+      "fromX": -12,
+      "toX": 12
+    },
+    "props": [
+      {
+        "kind": "landing-zones",
+        "x": 540,
+        "y": 745,
+        "scale": 0.98
+      }
+    ],
+    "characters": [
+      {
+        "expression": "worried",
+        "pose": "pointing_left",
+        "x": 540,
+        "y": 1190,
+        "scale": 1.32,
+        "shirtColor": "#2f7cf6",
+        "accessories": ["helmet"],
+        "cueExpression": {"word": "neve", "fallback": 0.62, "to": "determined"},
+        "cuePose": {"word": "neve", "fallback": 0.62, "to": "eureka"}
+      }
+    ],
+    "sfx": [
+      {"atWord": "concreto", "fallback": 0.42, "kind": "touchdown"}
+    ]
+  },
+  {
+    "id": "impacto",
+    "stepIndex": 4,
+    "environment": "blueprint-grid",
+    "badge": "PASSO 4 · TÉCNICA PLF",
+    "badgeTone": "cyan",
+    "headline": ["CAIA DE PÉS E", "ROLE DE LADO"],
+    "accent": "cyan",
+    "camera": {
+      "fromScale": 1.0,
+      "toScale": 1.07,
+      "fromY": 10,
+      "toY": -15
+    },
+    "props": [
+      {
+        "kind": "step-card",
+        "x": 540,
+        "y": 730,
+        "scale": 1.0,
+        "data": {
+          "tone": "cyan",
+          "title": "PERNAS JUNTAS · ROLE NO IMPACTO",
+          "subtitle": "Desvia a energia para longe da cabeça e da coluna."
+        }
+      }
+    ],
+    "characters": [
+      {
+        "expression": "proud",
+        "pose": "eureka",
+        "x": 540,
+        "y": 1140,
+        "scale": 1.4,
+        "shirtColor": "#2f7cf6",
+        "accessories": ["helmet"],
+        "particles": ["check"]
+      }
+    ],
+    "sfx": [
+      {"atWord": "sobreviventes", "fallback": 0.82, "kind": "check"}
+    ]
+  }
+]

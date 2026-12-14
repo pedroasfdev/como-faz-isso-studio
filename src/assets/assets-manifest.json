@@ -60,6 +60,16 @@
       "id": "elevator-shaft",
       "file": "src/assets/environments/ElevatorShaft.tsx",
       "description": "Cabine de elevador em queda livre no poço com display digital despencando andares, faíscas metálicas, luz vermelha de emergência piscando e painel SOS."
+    },
+    {
+      "id": "sinking-car",
+      "file": "src/assets/environments/SinkingCar.tsx",
+      "description": "Interior de carro afundando na água dividido em fundo (SinkingCar: nível da água subindo no para-brisa + bolhas) e primeiro plano (SinkingCarForeground: painel, volante e cronômetro da janela elétrica)."
+    },
+    {
+      "id": "sky-freefall",
+      "file": "src/assets/environments/SkyFreefall.tsx",
+      "description": "Queda livre a 4.000m com nuvens e linhas de vento subindo em alta velocidade, horizonte da Terra e altímetro digital caindo."
     }
   ],
   "props": [
@@ -87,6 +97,26 @@
       "id": "survival-posture",
       "file": "src/assets/props/SurvivalPosture.tsx",
       "description": "Comparativo visual ❌ Em pé/Pulando vs ✅ Deitado reto de costas no chão protegendo cabeça e distribuindo o impacto."
+    },
+    {
+      "id": "window-break",
+      "file": "src/assets/props/WindowBreakDiagram.tsx",
+      "description": "Comparativo visual ❌ Para-brisa laminado vs ✅ Vidro lateral temperado atingido na quina."
+    },
+    {
+      "id": "water-pressure",
+      "file": "src/assets/props/WaterPressureDiagram.tsx",
+      "description": "Diagrama técnico mostrando a pressão hidrostática externa (>300 kg) travando a porta do carro."
+    },
+    {
+      "id": "freefall-posture",
+      "file": "src/assets/props/FreefallPosture.tsx",
+      "description": "Comparativo aerodinâmico de queda livre ❌ Encolhido (~290 km/h) vs ✅ Posição Estrela/X (~190 km/h)."
+    },
+    {
+      "id": "landing-zones",
+      "file": "src/assets/props/LandingZones.tsx",
+      "description": "Guia de alvos de pouso sem paraquedas ❌ Água (vira concreto) vs ✅ Neve / Árvores / Pântano."
     },
     {
       "id": "warning-banner",

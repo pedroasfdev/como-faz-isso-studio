@@ -4,6 +4,8 @@ import type {Cue, EpisodeProps, PropPlacement} from '../types';
 import {Mascot} from '../assets/character/Mascot';
 import {StormCockpit, StormCockpitForeground} from '../assets/environments/StormCockpit';
 import {ElevatorShaft, ElevatorShaftForeground} from '../assets/environments/ElevatorShaft';
+import {SinkingCar, SinkingCarForeground} from '../assets/environments/SinkingCar';
+import {SkyFreefall} from '../assets/environments/SkyFreefall';
 import {BlueprintGrid} from '../assets/environments/BlueprintGrid';
 import {SkyRunway} from '../assets/environments/SkyRunway';
 import {RadioPTT} from '../assets/props/RadioPTT';
@@ -11,6 +13,10 @@ import {AutopilotPanel} from '../assets/props/AutopilotPanel';
 import {RunwayApproach} from '../assets/props/RunwayApproach';
 import {ElevatorBrakeDiagram} from '../assets/props/ElevatorBrakeDiagram';
 import {SurvivalPosture} from '../assets/props/SurvivalPosture';
+import {WindowBreakDiagram} from '../assets/props/WindowBreakDiagram';
+import {WaterPressureDiagram} from '../assets/props/WaterPressureDiagram';
+import {FreefallPosture} from '../assets/props/FreefallPosture';
+import {LandingZones} from '../assets/props/LandingZones';
 import {InfoBadge} from '../assets/props/InfoBadge';
 import {CameraRig} from './CameraRig';
 import {StepTracker} from './StepTracker';
@@ -47,6 +53,18 @@ function RenderProp({prop, phase, time}: {prop: PropPlacement; phase: number; ti
   }
   if (prop.kind === 'survival-posture') {
     return <SurvivalPosture x={prop.x} y={prop.y} scale={prop.scale} phase={phase} time={time} />;
+  }
+  if (prop.kind === 'window-break') {
+    return <WindowBreakDiagram x={prop.x} y={prop.y} scale={prop.scale} phase={phase} time={time} />;
+  }
+  if (prop.kind === 'water-pressure') {
+    return <WaterPressureDiagram x={prop.x} y={prop.y} scale={prop.scale} phase={phase} time={time} />;
+  }
+  if (prop.kind === 'freefall-posture') {
+    return <FreefallPosture x={prop.x} y={prop.y} scale={prop.scale} phase={phase} time={time} />;
+  }
+  if (prop.kind === 'landing-zones') {
+    return <LandingZones x={prop.x} y={prop.y} scale={prop.scale} phase={phase} />;
   }
   return <InfoBadge kind={prop.kind} x={prop.x} y={prop.y} scale={prop.scale} phase={phase} data={prop.data} />;
 }
@@ -117,9 +135,24 @@ export function EpisodeComposition({timing, scenes, episode, silent}: EpisodePro
                 stormIntensity={scene.envOptions?.stormIntensity ?? 1}
               />
             )}
+            {scene?.environment === 'sinking-car' && (
+              <SinkingCar
+                time={t}
+                sceneTime={sceneTime}
+                stormIntensity={scene.envOptions?.stormIntensity ?? 1}
+              />
+            )}
+            {scene?.environment === 'sky-freefall' && (
+              <SkyFreefall
+                time={t}
+                sceneTime={sceneTime}
+                stormIntensity={scene.envOptions?.stormIntensity ?? 1}
+              />
+            )}
 
-            {/* Non-cockpit Props layer (behind characters) */}
+            {/* Non-console Props layer (behind characters) */}
             {scene?.environment !== 'storm-cockpit' &&
+              scene?.environment !== 'sinking-car' &&
               scene?.props?.map((prop, idx) => (
                 <RenderProp
                   key={`${prop.kind}-${idx}`}
@@ -173,6 +206,15 @@ export function EpisodeComposition({timing, scenes, episode, silent}: EpisodePro
               />
             )}
 
+            {/* Sinking car dashboard foreground (characters sit behind steering wheel & dash) */}
+            {scene?.environment === 'sinking-car' && (
+              <SinkingCarForeground
+                time={t}
+                sceneTime={sceneTime}
+                stormIntensity={scene.envOptions?.stormIntensity ?? 1}
+              />
+            )}
+
             {/* Elevator emergency red light wash over characters */}
             {scene?.environment === 'elevator-shaft' && (
               <ElevatorShaftForeground
@@ -181,8 +223,8 @@ export function EpisodeComposition({timing, scenes, episode, silent}: EpisodePro
               />
             )}
 
-            {/* Cockpit Props layer (rendered cleanly on top of the console) */}
-            {scene?.environment === 'storm-cockpit' &&
+            {/* Foreground Console Props layer (rendered cleanly on top of cockpit/car console) */}
+            {(scene?.environment === 'storm-cockpit' || scene?.environment === 'sinking-car') &&
               scene?.props?.map((prop, idx) => (
                 <RenderProp
                   key={`fg-${prop.kind}-${idx}`}

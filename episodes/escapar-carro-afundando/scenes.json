@@ -1,0 +1,214 @@
+[
+  {
+    "id": "gancho",
+    "stepIndex": 0,
+    "environment": "sinking-car",
+    "envOptions": {
+      "stormIntensity": 1
+    },
+    "badge": "EMERGÊNCIA · SUBMERSÃO",
+    "badgeTone": "red",
+    "headline": ["CARRO AFUNDANDO.", "COMO SAIR?"],
+    "accent": "red",
+    "camera": {
+      "fromScale": 1.0,
+      "toScale": 1.1,
+      "fromY": 0,
+      "toY": -25,
+      "shake": 4.5
+    },
+    "characters": [
+      {
+        "expression": "shocked",
+        "pose": "hands_up_panic",
+        "x": 310,
+        "y": 845,
+        "scale": 1.48,
+        "shirtColor": "#2f7cf6",
+        "particles": ["exclamation", "sweat"]
+      }
+    ],
+    "sfx": [
+      {"fallback": 0.08, "kind": "alarm"}
+    ],
+    "review": true
+  },
+  {
+    "id": "pressao",
+    "stepIndex": 1,
+    "environment": "blueprint-grid",
+    "badge": "ERRO FATAL",
+    "badgeTone": "red",
+    "headline": ["NÃO TENTE ABRIR", "A PORTA"],
+    "accent": "red",
+    "camera": {
+      "fromScale": 0.98,
+      "toScale": 1.07,
+      "fromX": -12,
+      "toX": 12
+    },
+    "props": [
+      {
+        "kind": "water-pressure",
+        "x": 540,
+        "y": 745,
+        "scale": 0.98
+      }
+    ],
+    "characters": [
+      {
+        "expression": "worried",
+        "pose": "shrug",
+        "x": 255,
+        "y": 1175,
+        "scale": 1.35,
+        "shirtColor": "#2f7cf6",
+        "cueExpression": {"word": "encher", "fallback": 0.72, "to": "determined"},
+        "cuePose": {"word": "encher", "fallback": 0.72, "to": "pointing_right"}
+      }
+    ],
+    "callouts": [
+      {
+        "label": "REGRA SWOC",
+        "sublabel": "Cinto · Vidro · Sair",
+        "x": 740,
+        "y": 1135,
+        "targetX": 540,
+        "targetY": 920,
+        "tone": "yellow",
+        "cue": {"word": "macaneta", "fallback": 0.62}
+      }
+    ],
+    "sfx": [
+      {"atWord": "trava", "fallback": 0.45, "kind": "click"}
+    ]
+  },
+  {
+    "id": "janela",
+    "stepIndex": 2,
+    "environment": "sinking-car",
+    "envOptions": {
+      "stormIntensity": 0.95
+    },
+    "badge": "PASSO 1 · 60 SEGUNDOS",
+    "badgeTone": "yellow",
+    "headline": ["SOLTE O CINTO E", "ABAIXE O VIDRO"],
+    "accent": "yellow",
+    "camera": {
+      "fromScale": 1.02,
+      "toScale": 1.09,
+      "fromY": 0,
+      "toY": -30,
+      "shake": 2.5
+    },
+    "characters": [
+      {
+        "expression": "sweating",
+        "pose": "pressing_button",
+        "x": 310,
+        "y": 845,
+        "scale": 1.48,
+        "shirtColor": "#2f7cf6",
+        "cueExpression": {"word": "vidro", "fallback": 0.58, "to": "determined"}
+      }
+    ],
+    "props": [
+      {
+        "kind": "step-card",
+        "x": 540,
+        "y": 1270,
+        "scale": 0.96,
+        "cue": {"word": "cinto", "fallback": 0.32},
+        "data": {
+          "tone": "yellow",
+          "title": "CINTO PRIMEIRO · VIDRO DEPOIS",
+          "subtitle": "Vidros elétricos costumam funcionar por até 60 segundos."
+        }
+      }
+    ],
+    "sfx": [
+      {"atWord": "cinto", "fallback": 0.35, "kind": "click"},
+      {"atWord": "vidro", "fallback": 0.62, "kind": "check"}
+    ]
+  },
+  {
+    "id": "vidro",
+    "stepIndex": 3,
+    "environment": "blueprint-grid",
+    "badge": "PASSO 2 · SE TRAVAR",
+    "badgeTone": "lime",
+    "headline": ["QUEBRE A QUINA DO", "VIDRO LATERAL"],
+    "accent": "lime",
+    "camera": {
+      "fromScale": 1.0,
+      "toScale": 1.06,
+      "fromY": 10,
+      "toY": -12
+    },
+    "props": [
+      {
+        "kind": "window-break",
+        "x": 540,
+        "y": 755,
+        "scale": 1.0
+      }
+    ],
+    "characters": [
+      {
+        "expression": "determined",
+        "pose": "eureka",
+        "x": 540,
+        "y": 1190,
+        "scale": 1.3,
+        "shirtColor": "#2f7cf6",
+        "particles": ["check"]
+      }
+    ],
+    "sfx": [
+      {"atWord": "quina", "fallback": 0.55, "kind": "touchdown"}
+    ]
+  },
+  {
+    "id": "saida",
+    "stepIndex": 4,
+    "environment": "blueprint-grid",
+    "badge": "PASSO 3 · SUPERFÍCIE",
+    "badgeTone": "cyan",
+    "headline": ["SAIA PELA JANELA E", "SIGA AS BOLHAS"],
+    "accent": "cyan",
+    "camera": {
+      "fromScale": 1.0,
+      "toScale": 1.07,
+      "fromX": 12,
+      "toX": -12
+    },
+    "props": [
+      {
+        "kind": "step-card",
+        "x": 540,
+        "y": 730,
+        "scale": 1.0,
+        "data": {
+          "tone": "cyan",
+          "title": "CRIANÇAS PRIMEIRO · SIGA AS BOLHAS",
+          "subtitle": "Na água turva, as bolhas sempre apontam para cima."
+        }
+      }
+    ],
+    "characters": [
+      {
+        "expression": "proud",
+        "pose": "eureka",
+        "x": 540,
+        "y": 1135,
+        "scale": 1.42,
+        "shirtColor": "#2f7cf6",
+        "accessories": ["lifejacket"],
+        "particles": ["check"]
+      }
+    ],
+    "sfx": [
+      {"atWord": "superficie", "fallback": 0.82, "kind": "check"}
+    ]
+  }
+]

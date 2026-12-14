@@ -73,6 +73,31 @@ function MiniIcon({icon, color}: {icon: StepIconSpec['icon']; color: string}) {
       </g>
     );
   }
+  if (icon === 'water') {
+    return (
+      <g stroke={color} strokeWidth={3.2} fill="none" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M0 -15 C9 -4 13 3 13 8 C13 14 7 18 0 18 C-7 18 -13 14 -13 8 C-13 3 -9 -4 0 -15 Z" />
+      </g>
+    );
+  }
+  if (icon === 'window') {
+    return (
+      <g stroke={color} strokeWidth={3} fill="none" strokeLinecap="round" strokeLinejoin="round">
+        <rect x={-14} y={-12} width={28} height={24} rx={4} />
+        <path d="M-12 10 L-2 0 L6 4 L12 -8" />
+      </g>
+    );
+  }
+  if (icon === 'parachute') {
+    return (
+      <g stroke={color} strokeWidth={3} fill="none" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M-16 0 A16 14 0 0 1 16 0 Z" />
+        <line x1={-12} y1={0} x2={0} y2={14} />
+        <line x1={12} y1={0} x2={0} y2={14} />
+        <line x1={0} y1={0} x2={0} y2={14} />
+      </g>
+    );
+  }
   // landing
   return (
     <g stroke={color} strokeWidth={3.2} fill="none" strokeLinecap="round">

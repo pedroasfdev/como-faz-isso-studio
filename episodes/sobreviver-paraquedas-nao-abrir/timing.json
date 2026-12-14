@@ -1,0 +1,2157 @@
+{
+  "duration": 55.9,
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "gancho",
+      "start": 0.0,
+      "end": 7.787,
+      "text": "Você saltou a quatro mil metros e o paraquedas principal não abriu. Antes de entrar em pânico, você tem cerca de sessenta segundos para agir."
+    },
+    {
+      "id": "reserva",
+      "start": 7.787,
+      "end": 18.0693,
+      "text": "Primeiro, solte o principal se ele embolou e puxe imediatamente o punho do paraquedas reserva. Quase todo equipamento moderno também tem um disparador automático de altitude."
+    },
+    {
+      "id": "estrela",
+      "start": 18.0693,
+      "end": 29.8084,
+      "text": "Se nem o reserva abrir, abra braços e pernas em formato de estrela. Essa posição cria o máximo de arrasto no ar e derruba a velocidade de quase trezentos para cento e noventa quilômetros por hora."
+    },
+    {
+      "id": "alvo",
+      "start": 29.8084,
+      "end": 40.4063,
+      "text": "E nunca mire na água. A essa velocidade a água se comporta como concreto. Direcione a queda para neve profunda em encosta, copas de árvores densas ou pântanos."
+    },
+    {
+      "id": "impacto",
+      "start": 40.4063,
+      "end": 49.7921,
+      "text": "No último instante, junte as pernas, dobre os joelhos e gire de lado para rolar o impacto longe da cabeça e da coluna. Já houve sobreviventes reais assim."
+    },
+    {
+      "id": "encerramento",
+      "start": 49.7921,
+      "end": 55.9,
+      "text": "Você teria coragem de saltar de paraquedas depois dessa? Comenta qual outro como faz isso você quer ver aqui."
+    }
+  ],
+  "words": [
+    {
+      "w": "Você",
+      "s": 0.11,
+      "e": 0.2933,
+      "scene": "gancho"
+    },
+    {
+      "w": "saltou",
+      "s": 0.3547,
+      "e": 0.6705,
+      "scene": "gancho"
+    },
+    {
+      "w": "a",
+      "s": 0.7109,
+      "e": 0.7416,
+      "scene": "gancho"
+    },
+    {
+      "w": "quatro",
+      "s": 0.8135,
+      "e": 1.0881,
+      "scene": "gancho"
+    },
+    {
+      "w": "mil",
+      "s": 1.1188,
+      "e": 1.231,
+      "scene": "gancho"
+    },
+    {
+      "w": "metros",
+      "s": 1.2714,
+      "e": 1.6381,
+      "scene": "gancho"
+    },
+    {
+      "w": "e",
+      "s": 1.7398,
+      "e": 1.8416,
+      "scene": "gancho"
+    },
+    {
+      "w": "o",
+      "s": 1.8828,
+      "e": 1.903,
+      "scene": "gancho"
+    },
+    {
+      "w": "paraquedas",
+      "s": 1.9433,
+      "e": 2.3302,
+      "scene": "gancho"
+    },
+    {
+      "w": "principal",
+      "s": 2.381,
+      "e": 2.7986,
+      "scene": "gancho"
+    },
+    {
+      "w": "não",
+      "s": 2.86,
+      "e": 2.9925,
+      "scene": "gancho"
+    },
+    {
+      "w": "abriu.",
+      "s": 3.0337,
+      "e": 3.4302,
+      "scene": "gancho"
+    },
+    {
+      "w": "Antes",
+      "s": 3.96,
+      "e": 4.2758,
+      "scene": "gancho"
+    },
+    {
+      "w": "de",
+      "s": 4.3065,
+      "e": 4.3468,
+      "scene": "gancho"
+    },
+    {
+      "w": "entrar",
+      "s": 4.367,
+      "e": 4.5916,
+      "scene": "gancho"
+    },
+    {
+      "w": "em",
+      "s": 4.6319,
+      "e": 4.6732,
+      "scene": "gancho"
+    },
+    {
+      "w": "pânico,",
+      "s": 4.724,
+      "e": 5.1819,
+      "scene": "gancho"
+    },
+    {
+      "w": "você",
+      "s": 5.3346,
+      "e": 5.4977,
+      "scene": "gancho"
+    },
+    {
+      "w": "tem",
+      "s": 5.5486,
+      "e": 5.6407,
+      "scene": "gancho"
+    },
+    {
+      "w": "cerca",
+      "s": 5.6916,
+      "e": 5.9153,
+      "scene": "gancho"
+    },
+    {
+      "w": "de",
+      "s": 5.9661,
+      "e": 6.0372,
+      "scene": "gancho"
+    },
+    {
+      "w": "sessenta",
+      "s": 6.0986,
+      "e": 6.5977,
+      "scene": "gancho"
+    },
+    {
+      "w": "segundos",
+      "s": 6.6486,
+      "e": 7.0661,
+      "scene": "gancho"
+    },
+    {
+      "w": "para",
+      "s": 7.117,
+      "e": 7.2696,
+      "scene": "gancho"
+    },
+    {
+      "w": "agir.",
+      "s": 7.2898,
+      "e": 7.667,
+      "scene": "gancho"
+    },
+    {
+      "w": "Primeiro,",
+      "s": 7.887,
+      "e": 8.4274,
+      "scene": "reserva"
+    },
+    {
+      "w": "solte",
+      "s": 8.6712,
+      "e": 9.0282,
+      "scene": "reserva"
+    },
+    {
+      "w": "o",
+      "s": 9.0589,
+      "e": 9.0791,
+      "scene": "reserva"
+    },
+    {
+      "w": "principal",
+      "s": 9.1098,
+      "e": 9.6388,
+      "scene": "reserva"
+    },
+    {
+      "w": "se",
+      "s": 9.7204,
+      "e": 9.8221,
+      "scene": "reserva"
+    },
+    {
+      "w": "ele",
+      "s": 9.8528,
+      "e": 9.9344,
+      "scene": "reserva"
+    },
+    {
+      "w": "embolou",
+      "s": 9.9546,
+      "e": 10.3826,
+      "scene": "reserva"
+    },
+    {
+      "w": "e",
+      "s": 10.4844,
+      "e": 10.5861,
+      "scene": "reserva"
+    },
+    {
+      "w": "puxe",
+      "s": 10.637,
+      "e": 10.9423,
+      "scene": "reserva"
+    },
+    {
+      "w": "imediatamente",
+      "s": 11.0037,
+      "e": 11.6353,
+      "scene": "reserva"
+    },
+    {
+      "w": "o",
+      "s": 11.666,
+      "e": 11.6861,
+      "scene": "reserva"
+    },
+    {
+      "w": "punho",
+      "s": 11.7572,
+      "e": 12.0221,
+      "scene": "reserva"
+    },
+    {
+      "w": "do",
+      "s": 12.0528,
+      "e": 12.1037,
+      "scene": "reserva"
+    },
+    {
+      "w": "paraquedas",
+      "s": 12.144,
+      "e": 12.5616,
+      "scene": "reserva"
+    },
+    {
+      "w": "reserva.",
+      "s": 12.6028,
+      "e": 13.1019,
+      "scene": "reserva"
+    },
+    {
+      "w": "Quase",
+      "s": 13.7125,
+      "e": 14.0282,
+      "scene": "reserva"
+    },
+    {
+      "w": "todo",
+      "s": 14.0896,
+      "e": 14.344,
+      "scene": "reserva"
+    },
+    {
+      "w": "equipamento",
+      "s": 14.3642,
+      "e": 14.8028,
+      "scene": "reserva"
+    },
+    {
+      "w": "moderno",
+      "s": 14.8432,
+      "e": 15.2502,
+      "scene": "reserva"
+    },
+    {
+      "w": "também",
+      "s": 15.2914,
+      "e": 15.5765,
+      "scene": "reserva"
+    },
+    {
+      "w": "tem",
+      "s": 15.6274,
+      "e": 15.8002,
+      "scene": "reserva"
+    },
+    {
+      "w": "um",
+      "s": 15.8721,
+      "e": 15.9125,
+      "scene": "reserva"
+    },
+    {
+      "w": "disparador",
+      "s": 15.9537,
+      "e": 16.473,
+      "scene": "reserva"
+    },
+    {
+      "w": "automático",
+      "s": 16.5133,
+      "e": 17.0739,
+      "scene": "reserva"
+    },
+    {
+      "w": "de",
+      "s": 17.1344,
+      "e": 17.2063,
+      "scene": "reserva"
+    },
+    {
+      "w": "altitude.",
+      "s": 17.2572,
+      "e": 17.9493,
+      "scene": "reserva"
+    },
+    {
+      "w": "Se",
+      "s": 18.1595,
+      "e": 18.2919,
+      "scene": "estrela"
+    },
+    {
+      "w": "nem",
+      "s": 18.3428,
+      "e": 18.4656,
+      "scene": "estrela"
+    },
+    {
+      "w": "o",
+      "s": 18.5165,
+      "e": 18.5367,
+      "scene": "estrela"
+    },
+    {
+      "w": "reserva",
+      "s": 18.577,
+      "e": 18.9542,
+      "scene": "estrela"
+    },
+    {
+      "w": "abrir,",
+      "s": 18.9744,
+      "e": 19.4024,
+      "scene": "estrela"
+    },
+    {
+      "w": "abra",
+      "s": 19.6875,
+      "e": 19.9217,
+      "scene": "estrela"
+    },
+    {
+      "w": "braços",
+      "s": 19.9726,
+      "e": 20.3393,
+      "scene": "estrela"
+    },
+    {
+      "w": "e",
+      "s": 20.3902,
+      "e": 20.4103,
+      "scene": "estrela"
+    },
+    {
+      "w": "pernas",
+      "s": 20.4717,
+      "e": 20.8682,
+      "scene": "estrela"
+    },
+    {
+      "w": "em",
+      "s": 20.9498,
+      "e": 21.0419,
+      "scene": "estrela"
+    },
+    {
+      "w": "formato",
+      "s": 21.1033,
+      "e": 21.5103,
+      "scene": "estrela"
+    },
+    {
+      "w": "de",
+      "s": 21.5507,
+      "e": 21.6226,
+      "scene": "estrela"
+    },
+    {
+      "w": "estrela.",
+      "s": 21.6428,
+      "e": 22.1621,
+      "scene": "estrela"
+    },
+    {
+      "w": "Essa",
+      "s": 22.8753,
+      "e": 23.0884,
+      "scene": "estrela"
+    },
+    {
+      "w": "posição",
+      "s": 23.1393,
+      "e": 23.5674,
+      "scene": "estrela"
+    },
+    {
+      "w": "cria",
+      "s": 23.6086,
+      "e": 23.8217,
+      "scene": "estrela"
+    },
+    {
+      "w": "o",
+      "s": 23.863,
+      "e": 23.8937,
+      "scene": "estrela"
+    },
+    {
+      "w": "máximo",
+      "s": 23.9753,
+      "e": 24.3717,
+      "scene": "estrela"
+    },
+    {
+      "w": "de",
+      "s": 24.4226,
+      "e": 24.4946,
+      "scene": "estrela"
+    },
+    {
+      "w": "arrasto",
+      "s": 24.5454,
+      "e": 24.963,
+      "scene": "estrela"
+    },
+    {
+      "w": "no",
+      "s": 25.0139,
+      "e": 25.0954,
+      "scene": "estrela"
+    },
+    {
+      "w": "ar",
+      "s": 25.156,
+      "e": 25.2788,
+      "scene": "estrela"
+    },
+    {
+      "w": "e",
+      "s": 25.5639,
+      "e": 25.6656,
+      "scene": "estrela"
+    },
+    {
+      "w": "derruba",
+      "s": 25.7165,
+      "e": 26.063,
+      "scene": "estrela"
+    },
+    {
+      "w": "a",
+      "s": 26.1139,
+      "e": 26.1437,
+      "scene": "estrela"
+    },
+    {
+      "w": "velocidade",
+      "s": 26.1946,
+      "e": 26.7551,
+      "scene": "estrela"
+    },
+    {
+      "w": "de",
+      "s": 26.7954,
+      "e": 26.8674,
+      "scene": "estrela"
+    },
+    {
+      "w": "quase",
+      "s": 26.9384,
+      "e": 27.2033,
+      "scene": "estrela"
+    },
+    {
+      "w": "trezentos",
+      "s": 27.2437,
+      "e": 27.7024,
+      "scene": "estrela"
+    },
+    {
+      "w": "para",
+      "s": 27.7428,
+      "e": 27.8858,
+      "scene": "estrela"
+    },
+    {
+      "w": "cento",
+      "s": 27.9261,
+      "e": 28.1296,
+      "scene": "estrela"
+    },
+    {
+      "w": "e",
+      "s": 28.1507,
+      "e": 28.1709,
+      "scene": "estrela"
+    },
+    {
+      "w": "noventa",
+      "s": 28.2016,
+      "e": 28.6288,
+      "scene": "estrela"
+    },
+    {
+      "w": "quilômetros",
+      "s": 28.67,
+      "e": 29.1279,
+      "scene": "estrela"
+    },
+    {
+      "w": "por",
+      "s": 29.1788,
+      "e": 29.3217,
+      "scene": "estrela"
+    },
+    {
+      "w": "hora.",
+      "s": 29.3726,
+      "e": 29.6884,
+      "scene": "estrela"
+    },
+    {
+      "w": "E",
+      "s": 29.8889,
+      "e": 29.9696,
+      "scene": "alvo"
+    },
+    {
+      "w": "nunca",
+      "s": 30.0723,
+      "e": 30.3872,
+      "scene": "alvo"
+    },
+    {
+      "w": "mire",
+      "s": 30.4389,
+      "e": 30.6118,
+      "scene": "alvo"
+    },
+    {
+      "w": "na",
+      "s": 30.6521,
+      "e": 30.7337,
+      "scene": "alvo"
+    },
+    {
+      "w": "água.",
+      "s": 30.7846,
+      "e": 31.1819,
+      "scene": "alvo"
+    },
+    {
+      "w": "A",
+      "s": 31.7933,
+      "e": 31.8951,
+      "scene": "alvo"
+    },
+    {
+      "w": "essa",
+      "s": 31.9968,
+      "e": 32.16,
+      "scene": "alvo"
+    },
+    {
+      "w": "velocidade",
+      "s": 32.1898,
+      "e": 32.903,
+      "scene": "alvo"
+    },
+    {
+      "w": "a",
+      "s": 33.0863,
+      "e": 33.2188,
+      "scene": "alvo"
+    },
+    {
+      "w": "água",
+      "s": 33.26,
+      "e": 33.4942,
+      "scene": "alvo"
+    },
+    {
+      "w": "se",
+      "s": 33.5346,
+      "e": 33.6161,
+      "scene": "alvo"
+    },
+    {
+      "w": "comporta",
+      "s": 33.6565,
+      "e": 34.0846,
+      "scene": "alvo"
+    },
+    {
+      "w": "como",
+      "s": 34.1249,
+      "e": 34.2986,
+      "scene": "alvo"
+    },
+    {
+      "w": "concreto.",
+      "s": 34.3389,
+      "e": 34.9705,
+      "scene": "alvo"
+    },
+    {
+      "w": "Direcione",
+      "s": 35.2556,
+      "e": 35.7442,
+      "scene": "alvo"
+    },
+    {
+      "w": "a",
+      "s": 35.7749,
+      "e": 35.7951,
+      "scene": "alvo"
+    },
+    {
+      "w": "queda",
+      "s": 35.8565,
+      "e": 36.0705,
+      "scene": "alvo"
+    },
+    {
+      "w": "para",
+      "s": 36.1109,
+      "e": 36.2539,
+      "scene": "alvo"
+    },
+    {
+      "w": "neve",
+      "s": 36.2942,
+      "e": 36.4881,
+      "scene": "alvo"
+    },
+    {
+      "w": "profunda",
+      "s": 36.5284,
+      "e": 36.9565,
+      "scene": "alvo"
+    },
+    {
+      "w": "em",
+      "s": 37.0074,
+      "e": 37.0889,
+      "scene": "alvo"
+    },
+    {
+      "w": "encosta,",
+      "s": 37.1503,
+      "e": 37.7714,
+      "scene": "alvo"
+    },
+    {
+      "w": "copas",
+      "s": 37.9854,
+      "e": 38.3723,
+      "scene": "alvo"
+    },
+    {
+      "w": "de",
+      "s": 38.4328,
+      "e": 38.4942,
+      "scene": "alvo"
+    },
+    {
+      "w": "árvores",
+      "s": 38.5653,
+      "e": 38.8714,
+      "scene": "alvo"
+    },
+    {
+      "w": "densas",
+      "s": 38.9425,
+      "e": 39.3495,
+      "scene": "alvo"
+    },
+    {
+      "w": "ou",
+      "s": 39.4512,
+      "e": 39.5837,
+      "scene": "alvo"
+    },
+    {
+      "w": "pântanos.",
+      "s": 39.6346,
+      "e": 40.2863,
+      "scene": "alvo"
+    },
+    {
+      "w": "No",
+      "s": 40.5063,
+      "e": 40.6388,
+      "scene": "impacto"
+    },
+    {
+      "w": "último",
+      "s": 40.6896,
+      "e": 40.9546,
+      "scene": "impacto"
+    },
+    {
+      "w": "instante,",
+      "s": 40.9747,
+      "e": 41.637,
+      "scene": "impacto"
+    },
+    {
+      "w": "junte",
+      "s": 41.8203,
+      "e": 42.0958,
+      "scene": "impacto"
+    },
+    {
+      "w": "as",
+      "s": 42.1256,
+      "e": 42.187,
+      "scene": "impacto"
+    },
+    {
+      "w": "pernas,",
+      "s": 42.2581,
+      "e": 42.7677,
+      "scene": "impacto"
+    },
+    {
+      "w": "dobre",
+      "s": 43.0116,
+      "e": 43.3177,
+      "scene": "impacto"
+    },
+    {
+      "w": "os",
+      "s": 43.3379,
+      "e": 43.3782,
+      "scene": "impacto"
+    },
+    {
+      "w": "joelhos",
+      "s": 43.4089,
+      "e": 43.8475,
+      "scene": "impacto"
+    },
+    {
+      "w": "e",
+      "s": 44.03,
+      "e": 44.1423,
+      "scene": "impacto"
+    },
+    {
+      "w": "gire",
+      "s": 44.1932,
+      "e": 44.387,
+      "scene": "impacto"
+    },
+    {
+      "w": "de",
+      "s": 44.4379,
+      "e": 44.4993,
+      "scene": "impacto"
+    },
+    {
+      "w": "lado",
+      "s": 44.5703,
+      "e": 44.7844,
+      "scene": "impacto"
+    },
+    {
+      "w": "para",
+      "s": 44.8247,
+      "e": 44.9572,
+      "scene": "impacto"
+    },
+    {
+      "w": "rolar",
+      "s": 44.9975,
+      "e": 45.2835,
+      "scene": "impacto"
+    },
+    {
+      "w": "o",
+      "s": 45.3037,
+      "e": 45.3344,
+      "scene": "impacto"
+    },
+    {
+      "w": "impacto",
+      "s": 45.3642,
+      "e": 45.7309,
+      "scene": "impacto"
+    },
+    {
+      "w": "longe",
+      "s": 45.8028,
+      "e": 46.0572,
+      "scene": "impacto"
+    },
+    {
+      "w": "da",
+      "s": 46.0975,
+      "e": 46.1589,
+      "scene": "impacto"
+    },
+    {
+      "w": "cabeça",
+      "s": 46.1993,
+      "e": 46.6475,
+      "scene": "impacto"
+    },
+    {
+      "w": "e",
+      "s": 46.6888,
+      "e": 46.7291,
+      "scene": "impacto"
+    },
+    {
+      "w": "da",
+      "s": 46.7598,
+      "e": 46.8212,
+      "scene": "impacto"
+    },
+    {
+      "w": "coluna.",
+      "s": 46.8721,
+      "e": 47.3607,
+      "scene": "impacto"
+    },
+    {
+      "w": "Já",
+      "s": 47.7475,
+      "e": 47.9107,
+      "scene": "impacto"
+    },
+    {
+      "w": "houve",
+      "s": 47.9721,
+      "e": 48.1958,
+      "scene": "impacto"
+    },
+    {
+      "w": "sobreviventes",
+      "s": 48.2361,
+      "e": 48.837,
+      "scene": "impacto"
+    },
+    {
+      "w": "reais",
+      "s": 48.9089,
+      "e": 49.2546,
+      "scene": "impacto"
+    },
+    {
+      "w": "assim.",
+      "s": 49.3054,
+      "e": 49.6721,
+      "scene": "impacto"
+    },
+    {
+      "w": "Você",
+      "s": 49.8921,
+      "e": 50.0754,
+      "scene": "encerramento"
+    },
+    {
+      "w": "teria",
+      "s": 50.1263,
+      "e": 50.2895,
+      "scene": "encerramento"
+    },
+    {
+      "w": "coragem",
+      "s": 50.3403,
+      "e": 50.6667,
+      "scene": "encerramento"
+    },
+    {
+      "w": "de",
+      "s": 50.6974,
+      "e": 50.7482,
+      "scene": "encerramento"
+    },
+    {
+      "w": "saltar",
+      "s": 50.7886,
+      "e": 51.064,
+      "scene": "encerramento"
+    },
+    {
+      "w": "de",
+      "s": 51.1044,
+      "e": 51.1658,
+      "scene": "encerramento"
+    },
+    {
+      "w": "paraquedas",
+      "s": 51.2167,
+      "e": 51.7456,
+      "scene": "encerramento"
+    },
+    {
+      "w": "depois",
+      "s": 51.7868,
+      "e": 52.0921,
+      "scene": "encerramento"
+    },
+    {
+      "w": "dessa?",
+      "s": 52.143,
+      "e": 52.5912,
+      "scene": "encerramento"
+    },
+    {
+      "w": "Comenta",
+      "s": 52.8053,
+      "e": 53.1921,
+      "scene": "encerramento"
+    },
+    {
+      "w": "qual",
+      "s": 53.2333,
+      "e": 53.4158,
+      "scene": "encerramento"
+    },
+    {
+      "w": "outro",
+      "s": 53.457,
+      "e": 53.7219,
+      "scene": "encerramento"
+    },
+    {
+      "w": "como",
+      "s": 53.7421,
+      "e": 53.9254,
+      "scene": "encerramento"
+    },
+    {
+      "w": "faz",
+      "s": 53.9658,
+      "e": 54.1702,
+      "scene": "encerramento"
+    },
+    {
+      "w": "isso",
+      "s": 54.2719,
+      "e": 54.4342,
+      "scene": "encerramento"
+    },
+    {
+      "w": "você",
+      "s": 54.4649,
+      "e": 54.6281,
+      "scene": "encerramento"
+    },
+    {
+      "w": "quer",
+      "s": 54.6991,
+      "e": 54.8219,
+      "scene": "encerramento"
+    },
+    {
+      "w": "ver",
+      "s": 54.8825,
+      "e": 55.0053,
+      "scene": "encerramento"
+    },
+    {
+      "w": "aqui.",
+      "s": 55.0561,
+      "e": 55.4325,
+      "scene": "encerramento"
+    }
+  ],
+  "captions": [
+    {
+      "text": "Você saltou a quatro",
+      "start": 0.11,
+      "end": 1.1038,
+      "words": [
+        {
+          "w": "Você",
+          "s": 0.11,
+          "e": 0.2933
+        },
+        {
+          "w": "saltou",
+          "s": 0.3547,
+          "e": 0.6705
+        },
+        {
+          "w": "a",
+          "s": 0.7109,
+          "e": 0.7416
+        },
+        {
+          "w": "quatro",
+          "s": 0.8135,
+          "e": 1.0881
+        }
+      ]
+    },
+    {
+      "text": "mil metros e o",
+      "start": 1.1188,
+      "end": 1.9283,
+      "words": [
+        {
+          "w": "mil",
+          "s": 1.1188,
+          "e": 1.231
+        },
+        {
+          "w": "metros",
+          "s": 1.2714,
+          "e": 1.6381
+        },
+        {
+          "w": "e",
+          "s": 1.7398,
+          "e": 1.8416
+        },
+        {
+          "w": "o",
+          "s": 1.8828,
+          "e": 1.903
+        }
+      ]
+    },
+    {
+      "text": "paraquedas principal não",
+      "start": 1.9433,
+      "end": 3.0187,
+      "words": [
+        {
+          "w": "paraquedas",
+          "s": 1.9433,
+          "e": 2.3302
+        },
+        {
+          "w": "principal",
+          "s": 2.381,
+          "e": 2.7986
+        },
+        {
+          "w": "não",
+          "s": 2.86,
+          "e": 2.9925
+        }
+      ]
+    },
+    {
+      "text": "abriu. Antes de entrar",
+      "start": 3.0337,
+      "end": 4.6169,
+      "words": [
+        {
+          "w": "abriu.",
+          "s": 3.0337,
+          "e": 3.4302
+        },
+        {
+          "w": "Antes",
+          "s": 3.96,
+          "e": 4.2758
+        },
+        {
+          "w": "de",
+          "s": 4.3065,
+          "e": 4.3468
+        },
+        {
+          "w": "entrar",
+          "s": 4.367,
+          "e": 4.5916
+        }
+      ]
+    },
+    {
+      "text": "em pânico, você tem",
+      "start": 4.6319,
+      "end": 5.6766,
+      "words": [
+        {
+          "w": "em",
+          "s": 4.6319,
+          "e": 4.6732
+        },
+        {
+          "w": "pânico,",
+          "s": 4.724,
+          "e": 5.1819
+        },
+        {
+          "w": "você",
+          "s": 5.3346,
+          "e": 5.4977
+        },
+        {
+          "w": "tem",
+          "s": 5.5486,
+          "e": 5.6407
+        }
+      ]
+    },
+    {
+      "text": "cerca de sessenta segundos",
+      "start": 5.6916,
+      "end": 7.102,
+      "words": [
+        {
+          "w": "cerca",
+          "s": 5.6916,
+          "e": 5.9153
+        },
+        {
+          "w": "de",
+          "s": 5.9661,
+          "e": 6.0372
+        },
+        {
+          "w": "sessenta",
+          "s": 6.0986,
+          "e": 6.5977
+        },
+        {
+          "w": "segundos",
+          "s": 6.6486,
+          "e": 7.0661
+        }
+      ]
+    },
+    {
+      "text": "para agir.",
+      "start": 7.117,
+      "end": 7.737,
+      "words": [
+        {
+          "w": "para",
+          "s": 7.117,
+          "e": 7.2696
+        },
+        {
+          "w": "agir.",
+          "s": 7.2898,
+          "e": 7.667
+        }
+      ]
+    },
+    {
+      "text": "Primeiro, solte o",
+      "start": 7.887,
+      "end": 9.0948,
+      "words": [
+        {
+          "w": "Primeiro,",
+          "s": 7.887,
+          "e": 8.4274
+        },
+        {
+          "w": "solte",
+          "s": 8.6712,
+          "e": 9.0282
+        },
+        {
+          "w": "o",
+          "s": 9.0589,
+          "e": 9.0791
+        }
+      ]
+    },
+    {
+      "text": "principal se ele embolou",
+      "start": 9.1098,
+      "end": 10.4526,
+      "words": [
+        {
+          "w": "principal",
+          "s": 9.1098,
+          "e": 9.6388
+        },
+        {
+          "w": "se",
+          "s": 9.7204,
+          "e": 9.8221
+        },
+        {
+          "w": "ele",
+          "s": 9.8528,
+          "e": 9.9344
+        },
+        {
+          "w": "embolou",
+          "s": 9.9546,
+          "e": 10.3826
+        }
+      ]
+    },
+    {
+      "text": "e puxe imediatamente o",
+      "start": 10.4844,
+      "end": 11.7422,
+      "words": [
+        {
+          "w": "e",
+          "s": 10.4844,
+          "e": 10.5861
+        },
+        {
+          "w": "puxe",
+          "s": 10.637,
+          "e": 10.9423
+        },
+        {
+          "w": "imediatamente",
+          "s": 11.0037,
+          "e": 11.6353
+        },
+        {
+          "w": "o",
+          "s": 11.666,
+          "e": 11.6861
+        }
+      ]
+    },
+    {
+      "text": "punho do paraquedas",
+      "start": 11.7572,
+      "end": 12.5878,
+      "words": [
+        {
+          "w": "punho",
+          "s": 11.7572,
+          "e": 12.0221
+        },
+        {
+          "w": "do",
+          "s": 12.0528,
+          "e": 12.1037
+        },
+        {
+          "w": "paraquedas",
+          "s": 12.144,
+          "e": 12.5616
+        }
+      ]
+    },
+    {
+      "text": "reserva. Quase todo",
+      "start": 12.6028,
+      "end": 14.3492,
+      "words": [
+        {
+          "w": "reserva.",
+          "s": 12.6028,
+          "e": 13.1019
+        },
+        {
+          "w": "Quase",
+          "s": 13.7125,
+          "e": 14.0282
+        },
+        {
+          "w": "todo",
+          "s": 14.0896,
+          "e": 14.344
+        }
+      ]
+    },
+    {
+      "text": "equipamento moderno também",
+      "start": 14.3642,
+      "end": 15.6124,
+      "words": [
+        {
+          "w": "equipamento",
+          "s": 14.3642,
+          "e": 14.8028
+        },
+        {
+          "w": "moderno",
+          "s": 14.8432,
+          "e": 15.2502
+        },
+        {
+          "w": "também",
+          "s": 15.2914,
+          "e": 15.5765
+        }
+      ]
+    },
+    {
+      "text": "tem um disparador",
+      "start": 15.6274,
+      "end": 16.4983,
+      "words": [
+        {
+          "w": "tem",
+          "s": 15.6274,
+          "e": 15.8002
+        },
+        {
+          "w": "um",
+          "s": 15.8721,
+          "e": 15.9125
+        },
+        {
+          "w": "disparador",
+          "s": 15.9537,
+          "e": 16.473
+        }
+      ]
+    },
+    {
+      "text": "automático de altitude.",
+      "start": 16.5133,
+      "end": 18.0193,
+      "words": [
+        {
+          "w": "automático",
+          "s": 16.5133,
+          "e": 17.0739
+        },
+        {
+          "w": "de",
+          "s": 17.1344,
+          "e": 17.2063
+        },
+        {
+          "w": "altitude.",
+          "s": 17.2572,
+          "e": 17.9493
+        }
+      ]
+    },
+    {
+      "text": "Se nem o reserva",
+      "start": 18.1595,
+      "end": 18.9594,
+      "words": [
+        {
+          "w": "Se",
+          "s": 18.1595,
+          "e": 18.2919
+        },
+        {
+          "w": "nem",
+          "s": 18.3428,
+          "e": 18.4656
+        },
+        {
+          "w": "o",
+          "s": 18.5165,
+          "e": 18.5367
+        },
+        {
+          "w": "reserva",
+          "s": 18.577,
+          "e": 18.9542
+        }
+      ]
+    },
+    {
+      "text": "abrir, abra braços e",
+      "start": 18.9744,
+      "end": 20.4567,
+      "words": [
+        {
+          "w": "abrir,",
+          "s": 18.9744,
+          "e": 19.4024
+        },
+        {
+          "w": "abra",
+          "s": 19.6875,
+          "e": 19.9217
+        },
+        {
+          "w": "braços",
+          "s": 19.9726,
+          "e": 20.3393
+        },
+        {
+          "w": "e",
+          "s": 20.3902,
+          "e": 20.4103
+        }
+      ]
+    },
+    {
+      "text": "pernas em formato de",
+      "start": 20.4717,
+      "end": 21.6278,
+      "words": [
+        {
+          "w": "pernas",
+          "s": 20.4717,
+          "e": 20.8682
+        },
+        {
+          "w": "em",
+          "s": 20.9498,
+          "e": 21.0419
+        },
+        {
+          "w": "formato",
+          "s": 21.1033,
+          "e": 21.5103
+        },
+        {
+          "w": "de",
+          "s": 21.5507,
+          "e": 21.6226
+        }
+      ]
+    },
+    {
+      "text": "estrela. Essa posição cria",
+      "start": 21.6428,
+      "end": 23.848,
+      "words": [
+        {
+          "w": "estrela.",
+          "s": 21.6428,
+          "e": 22.1621
+        },
+        {
+          "w": "Essa",
+          "s": 22.8753,
+          "e": 23.0884
+        },
+        {
+          "w": "posição",
+          "s": 23.1393,
+          "e": 23.5674
+        },
+        {
+          "w": "cria",
+          "s": 23.6086,
+          "e": 23.8217
+        }
+      ]
+    },
+    {
+      "text": "o máximo de arrasto",
+      "start": 23.863,
+      "end": 24.9989,
+      "words": [
+        {
+          "w": "o",
+          "s": 23.863,
+          "e": 23.8937
+        },
+        {
+          "w": "máximo",
+          "s": 23.9753,
+          "e": 24.3717
+        },
+        {
+          "w": "de",
+          "s": 24.4226,
+          "e": 24.4946
+        },
+        {
+          "w": "arrasto",
+          "s": 24.5454,
+          "e": 24.963
+        }
+      ]
+    },
+    {
+      "text": "no ar e derruba",
+      "start": 25.0139,
+      "end": 26.0989,
+      "words": [
+        {
+          "w": "no",
+          "s": 25.0139,
+          "e": 25.0954
+        },
+        {
+          "w": "ar",
+          "s": 25.156,
+          "e": 25.2788
+        },
+        {
+          "w": "e",
+          "s": 25.5639,
+          "e": 25.6656
+        },
+        {
+          "w": "derruba",
+          "s": 25.7165,
+          "e": 26.063
+        }
+      ]
+    },
+    {
+      "text": "a velocidade de quase",
+      "start": 26.1139,
+      "end": 27.2287,
+      "words": [
+        {
+          "w": "a",
+          "s": 26.1139,
+          "e": 26.1437
+        },
+        {
+          "w": "velocidade",
+          "s": 26.1946,
+          "e": 26.7551
+        },
+        {
+          "w": "de",
+          "s": 26.7954,
+          "e": 26.8674
+        },
+        {
+          "w": "quase",
+          "s": 26.9384,
+          "e": 27.2033
+        }
+      ]
+    },
+    {
+      "text": "trezentos para cento e",
+      "start": 27.2437,
+      "end": 28.1866,
+      "words": [
+        {
+          "w": "trezentos",
+          "s": 27.2437,
+          "e": 27.7024
+        },
+        {
+          "w": "para",
+          "s": 27.7428,
+          "e": 27.8858
+        },
+        {
+          "w": "cento",
+          "s": 27.9261,
+          "e": 28.1296
+        },
+        {
+          "w": "e",
+          "s": 28.1507,
+          "e": 28.1709
+        }
+      ]
+    },
+    {
+      "text": "noventa quilômetros por",
+      "start": 28.2016,
+      "end": 29.3576,
+      "words": [
+        {
+          "w": "noventa",
+          "s": 28.2016,
+          "e": 28.6288
+        },
+        {
+          "w": "quilômetros",
+          "s": 28.67,
+          "e": 29.1279
+        },
+        {
+          "w": "por",
+          "s": 29.1788,
+          "e": 29.3217
+        }
+      ]
+    },
+    {
+      "text": "hora.",
+      "start": 29.3726,
+      "end": 29.8526,
+      "words": [
+        {
+          "w": "hora.",
+          "s": 29.3726,
+          "e": 29.6884
+        }
+      ]
+    },
+    {
+      "text": "E nunca mire na",
+      "start": 29.8889,
+      "end": 30.7696,
+      "words": [
+        {
+          "w": "E",
+          "s": 29.8889,
+          "e": 29.9696
+        },
+        {
+          "w": "nunca",
+          "s": 30.0723,
+          "e": 30.3872
+        },
+        {
+          "w": "mire",
+          "s": 30.4389,
+          "e": 30.6118
+        },
+        {
+          "w": "na",
+          "s": 30.6521,
+          "e": 30.7337
+        }
+      ]
+    },
+    {
+      "text": "água. A essa velocidade",
+      "start": 30.7846,
+      "end": 32.973,
+      "words": [
+        {
+          "w": "água.",
+          "s": 30.7846,
+          "e": 31.1819
+        },
+        {
+          "w": "A",
+          "s": 31.7933,
+          "e": 31.8951
+        },
+        {
+          "w": "essa",
+          "s": 31.9968,
+          "e": 32.16
+        },
+        {
+          "w": "velocidade",
+          "s": 32.1898,
+          "e": 32.903
+        }
+      ]
+    },
+    {
+      "text": "a água se comporta",
+      "start": 33.0863,
+      "end": 34.1099,
+      "words": [
+        {
+          "w": "a",
+          "s": 33.0863,
+          "e": 33.2188
+        },
+        {
+          "w": "água",
+          "s": 33.26,
+          "e": 33.4942
+        },
+        {
+          "w": "se",
+          "s": 33.5346,
+          "e": 33.6161
+        },
+        {
+          "w": "comporta",
+          "s": 33.6565,
+          "e": 34.0846
+        }
+      ]
+    },
+    {
+      "text": "como concreto.",
+      "start": 34.1249,
+      "end": 35.0405,
+      "words": [
+        {
+          "w": "como",
+          "s": 34.1249,
+          "e": 34.2986
+        },
+        {
+          "w": "concreto.",
+          "s": 34.3389,
+          "e": 34.9705
+        }
+      ]
+    },
+    {
+      "text": "Direcione a queda para",
+      "start": 35.2556,
+      "end": 36.2792,
+      "words": [
+        {
+          "w": "Direcione",
+          "s": 35.2556,
+          "e": 35.7442
+        },
+        {
+          "w": "a",
+          "s": 35.7749,
+          "e": 35.7951
+        },
+        {
+          "w": "queda",
+          "s": 35.8565,
+          "e": 36.0705
+        },
+        {
+          "w": "para",
+          "s": 36.1109,
+          "e": 36.2539
+        }
+      ]
+    },
+    {
+      "text": "neve profunda em encosta,",
+      "start": 36.2942,
+      "end": 37.8414,
+      "words": [
+        {
+          "w": "neve",
+          "s": 36.2942,
+          "e": 36.4881
+        },
+        {
+          "w": "profunda",
+          "s": 36.5284,
+          "e": 36.9565
+        },
+        {
+          "w": "em",
+          "s": 37.0074,
+          "e": 37.0889
+        },
+        {
+          "w": "encosta,",
+          "s": 37.1503,
+          "e": 37.7714
+        }
+      ]
+    },
+    {
+      "text": "copas de árvores densas",
+      "start": 37.9854,
+      "end": 39.4195,
+      "words": [
+        {
+          "w": "copas",
+          "s": 37.9854,
+          "e": 38.3723
+        },
+        {
+          "w": "de",
+          "s": 38.4328,
+          "e": 38.4942
+        },
+        {
+          "w": "árvores",
+          "s": 38.5653,
+          "e": 38.8714
+        },
+        {
+          "w": "densas",
+          "s": 38.9425,
+          "e": 39.3495
+        }
+      ]
+    },
+    {
+      "text": "ou pântanos.",
+      "start": 39.4512,
+      "end": 40.3563,
+      "words": [
+        {
+          "w": "ou",
+          "s": 39.4512,
+          "e": 39.5837
+        },
+        {
+          "w": "pântanos.",
+          "s": 39.6346,
+          "e": 40.2863
+        }
+      ]
+    },
+    {
+      "text": "No último instante, junte",
+      "start": 40.5063,
+      "end": 42.1106,
+      "words": [
+        {
+          "w": "No",
+          "s": 40.5063,
+          "e": 40.6388
+        },
+        {
+          "w": "último",
+          "s": 40.6896,
+          "e": 40.9546
+        },
+        {
+          "w": "instante,",
+          "s": 40.9747,
+          "e": 41.637
+        },
+        {
+          "w": "junte",
+          "s": 41.8203,
+          "e": 42.0958
+        }
+      ]
+    },
+    {
+      "text": "as pernas, dobre os",
+      "start": 42.1256,
+      "end": 43.3939,
+      "words": [
+        {
+          "w": "as",
+          "s": 42.1256,
+          "e": 42.187
+        },
+        {
+          "w": "pernas,",
+          "s": 42.2581,
+          "e": 42.7677
+        },
+        {
+          "w": "dobre",
+          "s": 43.0116,
+          "e": 43.3177
+        },
+        {
+          "w": "os",
+          "s": 43.3379,
+          "e": 43.3782
+        }
+      ]
+    },
+    {
+      "text": "joelhos e gire de",
+      "start": 43.4089,
+      "end": 44.5553,
+      "words": [
+        {
+          "w": "joelhos",
+          "s": 43.4089,
+          "e": 43.8475
+        },
+        {
+          "w": "e",
+          "s": 44.03,
+          "e": 44.1423
+        },
+        {
+          "w": "gire",
+          "s": 44.1932,
+          "e": 44.387
+        },
+        {
+          "w": "de",
+          "s": 44.4379,
+          "e": 44.4993
+        }
+      ]
+    },
+    {
+      "text": "lado para rolar o",
+      "start": 44.5703,
+      "end": 45.3492,
+      "words": [
+        {
+          "w": "lado",
+          "s": 44.5703,
+          "e": 44.7844
+        },
+        {
+          "w": "para",
+          "s": 44.8247,
+          "e": 44.9572
+        },
+        {
+          "w": "rolar",
+          "s": 44.9975,
+          "e": 45.2835
+        },
+        {
+          "w": "o",
+          "s": 45.3037,
+          "e": 45.3344
+        }
+      ]
+    },
+    {
+      "text": "impacto longe da cabeça",
+      "start": 45.3642,
+      "end": 46.6738,
+      "words": [
+        {
+          "w": "impacto",
+          "s": 45.3642,
+          "e": 45.7309
+        },
+        {
+          "w": "longe",
+          "s": 45.8028,
+          "e": 46.0572
+        },
+        {
+          "w": "da",
+          "s": 46.0975,
+          "e": 46.1589
+        },
+        {
+          "w": "cabeça",
+          "s": 46.1993,
+          "e": 46.6475
+        }
+      ]
+    },
+    {
+      "text": "e da coluna.",
+      "start": 46.6888,
+      "end": 47.4307,
+      "words": [
+        {
+          "w": "e",
+          "s": 46.6888,
+          "e": 46.7291
+        },
+        {
+          "w": "da",
+          "s": 46.7598,
+          "e": 46.8212
+        },
+        {
+          "w": "coluna.",
+          "s": 46.8721,
+          "e": 47.3607
+        }
+      ]
+    },
+    {
+      "text": "Já houve sobreviventes",
+      "start": 47.7475,
+      "end": 48.8939,
+      "words": [
+        {
+          "w": "Já",
+          "s": 47.7475,
+          "e": 47.9107
+        },
+        {
+          "w": "houve",
+          "s": 47.9721,
+          "e": 48.1958
+        },
+        {
+          "w": "sobreviventes",
+          "s": 48.2361,
+          "e": 48.837
+        }
+      ]
+    },
+    {
+      "text": "reais assim.",
+      "start": 48.9089,
+      "end": 49.7421,
+      "words": [
+        {
+          "w": "reais",
+          "s": 48.9089,
+          "e": 49.2546
+        },
+        {
+          "w": "assim.",
+          "s": 49.3054,
+          "e": 49.6721
+        }
+      ]
+    },
+    {
+      "text": "Você teria coragem de",
+      "start": 49.8921,
+      "end": 50.7736,
+      "words": [
+        {
+          "w": "Você",
+          "s": 49.8921,
+          "e": 50.0754
+        },
+        {
+          "w": "teria",
+          "s": 50.1263,
+          "e": 50.2895
+        },
+        {
+          "w": "coragem",
+          "s": 50.3403,
+          "e": 50.6667
+        },
+        {
+          "w": "de",
+          "s": 50.6974,
+          "e": 50.7482
+        }
+      ]
+    },
+    {
+      "text": "saltar de paraquedas",
+      "start": 50.7886,
+      "end": 51.7718,
+      "words": [
+        {
+          "w": "saltar",
+          "s": 50.7886,
+          "e": 51.064
+        },
+        {
+          "w": "de",
+          "s": 51.1044,
+          "e": 51.1658
+        },
+        {
+          "w": "paraquedas",
+          "s": 51.2167,
+          "e": 51.7456
+        }
+      ]
+    },
+    {
+      "text": "depois dessa?",
+      "start": 51.7868,
+      "end": 52.6612,
+      "words": [
+        {
+          "w": "depois",
+          "s": 51.7868,
+          "e": 52.0921
+        },
+        {
+          "w": "dessa?",
+          "s": 52.143,
+          "e": 52.5912
+        }
+      ]
+    },
+    {
+      "text": "Comenta qual outro como",
+      "start": 52.8053,
+      "end": 53.9508,
+      "words": [
+        {
+          "w": "Comenta",
+          "s": 52.8053,
+          "e": 53.1921
+        },
+        {
+          "w": "qual",
+          "s": 53.2333,
+          "e": 53.4158
+        },
+        {
+          "w": "outro",
+          "s": 53.457,
+          "e": 53.7219
+        },
+        {
+          "w": "como",
+          "s": 53.7421,
+          "e": 53.9254
+        }
+      ]
+    },
+    {
+      "text": "faz isso você quer",
+      "start": 53.9658,
+      "end": 54.8675,
+      "words": [
+        {
+          "w": "faz",
+          "s": 53.9658,
+          "e": 54.1702
+        },
+        {
+          "w": "isso",
+          "s": 54.2719,
+          "e": 54.4342
+        },
+        {
+          "w": "você",
+          "s": 54.4649,
+          "e": 54.6281
+        },
+        {
+          "w": "quer",
+          "s": 54.6991,
+          "e": 54.8219
+        }
+      ]
+    },
+    {
+      "text": "ver aqui.",
+      "start": 54.8825,
+      "end": 55.5025,
+      "words": [
+        {
+          "w": "ver",
+          "s": 54.8825,
+          "e": 55.0053
+        },
+        {
+          "w": "aqui.",
+          "s": 55.0561,
+          "e": 55.4325
+        }
+      ]
+    }
+  ]
+}

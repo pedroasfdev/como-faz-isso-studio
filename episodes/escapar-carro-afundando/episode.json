@@ -1,0 +1,13 @@
+{
+  "channelName": "COMO FAZ ISSO?",
+  "seriesTag": "SOBREVIVÊNCIA EXTREMA",
+  "closingTitle": "Você saberia sair?",
+  "closingSubtitle": "Comenta o próximo “Como faz isso” que você quer ver aqui!",
+  "steps": [
+    {"id": "gancho", "icon": "water", "label": "Água"},
+    {"id": "pressao", "icon": "alert", "label": "Porta"},
+    {"id": "janela", "icon": "window", "label": "Janela"},
+    {"id": "vidro", "icon": "shield", "label": "Quina"},
+    {"id": "saida", "icon": "landing", "label": "Sair"}
+  ]
+}

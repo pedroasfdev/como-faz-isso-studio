@@ -1,0 +1,13 @@
+{
+  "channelName": "COMO FAZ ISSO?",
+  "seriesTag": "SOBREVIVÊNCIA EXTREMA",
+  "closingTitle": "Você saltaria?",
+  "closingSubtitle": "Comenta o próximo “Como faz isso” que você quer ver aqui!",
+  "steps": [
+    {"id": "gancho", "icon": "parachute", "label": "Falha"},
+    {"id": "reserva", "icon": "alert", "label": "Reserva"},
+    {"id": "estrela", "icon": "shield", "label": "Estrela"},
+    {"id": "alvo", "icon": "radar", "label": "Alvo"},
+    {"id": "impacto", "icon": "landing", "label": "Pouso"}
+  ]
+}

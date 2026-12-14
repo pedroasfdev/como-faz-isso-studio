@@ -1,0 +1,1990 @@
+{
+  "duration": 48.06666666666667,
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "gancho",
+      "start": 0.0,
+      "end": 7.6853,
+      "text": "Seu carro caiu no rio e começou a afundar. A maioria tenta abrir a porta ou espera encher de água, mas esses segundos custam a vida."
+    },
+    {
+      "id": "pressao",
+      "start": 7.6853,
+      "end": 15.7982,
+      "text": "Assim que a água sobe, a pressão externa passa de trezentos quilos e trava a porta. Esqueça a maçaneta e nunca espere o carro encher."
+    },
+    {
+      "id": "janela",
+      "start": 15.7982,
+      "end": 24.9709,
+      "text": "Você tem cerca de sessenta segundos antes da parte elétrica falhar. Solte o cinto imediatamente e abaixe o vidro lateral antes que a água chegue na janela."
+    },
+    {
+      "id": "vidro",
+      "start": 24.9709,
+      "end": 35.0496,
+      "text": "Se o vidro travar, não perca tempo no para-brisa, porque ele é laminado. Acerte a quina do vidro lateral com um quebra-vidro ou a ponta de ferro do encosto de cabeça."
+    },
+    {
+      "id": "saida",
+      "start": 35.0496,
+      "end": 42.9695,
+      "text": "Na hora de sair, empurre as crianças primeiro, nade para fora pela janela e siga sempre as bolhas de ar para achar a superfície."
+    },
+    {
+      "id": "encerramento",
+      "start": 42.9695,
+      "end": 48.06666666666667,
+      "text": "Você sabia que o para-brisa não quebra? Comenta qual outro como faz isso você quer ver aqui."
+    }
+  ],
+  "words": [
+    {
+      "w": "Seu",
+      "s": 0.11,
+      "e": 0.2425,
+      "scene": "gancho"
+    },
+    {
+      "w": "carro",
+      "s": 0.2828,
+      "e": 0.4872,
+      "scene": "gancho"
+    },
+    {
+      "w": "caiu",
+      "s": 0.5275,
+      "e": 0.7214,
+      "scene": "gancho"
+    },
+    {
+      "w": "no",
+      "s": 0.7723,
+      "e": 0.8232,
+      "scene": "gancho"
+    },
+    {
+      "w": "rio",
+      "s": 0.874,
+      "e": 1.0468,
+      "scene": "gancho"
+    },
+    {
+      "w": "e",
+      "s": 1.0881,
+      "e": 1.1179,
+      "scene": "gancho"
+    },
+    {
+      "w": "começou",
+      "s": 1.1591,
+      "e": 1.5258,
+      "scene": "gancho"
+    },
+    {
+      "w": "a",
+      "s": 1.5767,
+      "e": 1.5968,
+      "scene": "gancho"
+    },
+    {
+      "w": "afundar.",
+      "s": 1.6275,
+      "e": 2.1775,
+      "scene": "gancho"
+    },
+    {
+      "w": "A",
+      "s": 2.6258,
+      "e": 2.6863,
+      "scene": "gancho"
+    },
+    {
+      "w": "maioria",
+      "s": 2.7582,
+      "e": 3.1039,
+      "scene": "gancho"
+    },
+    {
+      "w": "tenta",
+      "s": 3.1451,
+      "e": 3.3486,
+      "scene": "gancho"
+    },
+    {
+      "w": "abrir",
+      "s": 3.3688,
+      "e": 3.5828,
+      "scene": "gancho"
+    },
+    {
+      "w": "a",
+      "s": 3.6232,
+      "e": 3.6442,
+      "scene": "gancho"
+    },
+    {
+      "w": "porta",
+      "s": 3.6951,
+      "e": 4.0416,
+      "scene": "gancho"
+    },
+    {
+      "w": "ou",
+      "s": 4.0925,
+      "e": 4.1837,
+      "scene": "gancho"
+    },
+    {
+      "w": "espera",
+      "s": 4.224,
+      "e": 4.4995,
+      "scene": "gancho"
+    },
+    {
+      "w": "encher",
+      "s": 4.5197,
+      "e": 4.8249,
+      "scene": "gancho"
+    },
+    {
+      "w": "de",
+      "s": 4.8863,
+      "e": 4.9574,
+      "scene": "gancho"
+    },
+    {
+      "w": "água,",
+      "s": 5.0188,
+      "e": 5.4056,
+      "scene": "gancho"
+    },
+    {
+      "w": "mas",
+      "s": 5.6197,
+      "e": 5.803,
+      "scene": "gancho"
+    },
+    {
+      "w": "esses",
+      "s": 5.9047,
+      "e": 6.0986,
+      "scene": "gancho"
+    },
+    {
+      "w": "segundos",
+      "s": 6.1188,
+      "e": 6.5565,
+      "scene": "gancho"
+    },
+    {
+      "w": "custam",
+      "s": 6.6275,
+      "e": 6.9539,
+      "scene": "gancho"
+    },
+    {
+      "w": "a",
+      "s": 7.0354,
+      "e": 7.0556,
+      "scene": "gancho"
+    },
+    {
+      "w": "vida.",
+      "s": 7.117,
+      "e": 7.5653,
+      "scene": "gancho"
+    },
+    {
+      "w": "Assim",
+      "s": 7.7853,
+      "e": 8.0712,
+      "scene": "pressao"
+    },
+    {
+      "w": "que",
+      "s": 8.1221,
+      "e": 8.2028,
+      "scene": "pressao"
+    },
+    {
+      "w": "a",
+      "s": 8.244,
+      "e": 8.2747,
+      "scene": "pressao"
+    },
+    {
+      "w": "água",
+      "s": 8.2949,
+      "e": 8.5493,
+      "scene": "pressao"
+    },
+    {
+      "w": "sobe,",
+      "s": 8.6002,
+      "e": 9.0282,
+      "scene": "pressao"
+    },
+    {
+      "w": "a",
+      "s": 9.1809,
+      "e": 9.2212,
+      "scene": "pressao"
+    },
+    {
+      "w": "pressão",
+      "s": 9.2721,
+      "e": 9.5475,
+      "scene": "pressao"
+    },
+    {
+      "w": "externa",
+      "s": 9.5879,
+      "e": 9.9853,
+      "scene": "pressao"
+    },
+    {
+      "w": "passa",
+      "s": 10.0265,
+      "e": 10.2397,
+      "scene": "pressao"
+    },
+    {
+      "w": "de",
+      "s": 10.2809,
+      "e": 10.3318,
+      "scene": "pressao"
+    },
+    {
+      "w": "trezentos",
+      "s": 10.3826,
+      "e": 10.9528,
+      "scene": "pressao"
+    },
+    {
+      "w": "quilos",
+      "s": 11.0142,
+      "e": 11.2791,
+      "scene": "pressao"
+    },
+    {
+      "w": "e",
+      "s": 11.3397,
+      "e": 11.3607,
+      "scene": "pressao"
+    },
+    {
+      "w": "trava",
+      "s": 11.4011,
+      "e": 11.7168,
+      "scene": "pressao"
+    },
+    {
+      "w": "a",
+      "s": 11.7475,
+      "e": 11.7677,
+      "scene": "pressao"
+    },
+    {
+      "w": "porta.",
+      "s": 11.8081,
+      "e": 12.2467,
+      "scene": "pressao"
+    },
+    {
+      "w": "Esqueça",
+      "s": 12.959,
+      "e": 13.387,
+      "scene": "pressao"
+    },
+    {
+      "w": "a",
+      "s": 13.4072,
+      "e": 13.4274,
+      "scene": "pressao"
+    },
+    {
+      "w": "maçaneta",
+      "s": 13.4686,
+      "e": 14.0282,
+      "scene": "pressao"
+    },
+    {
+      "w": "e",
+      "s": 14.1098,
+      "e": 14.2221,
+      "scene": "pressao"
+    },
+    {
+      "w": "nunca",
+      "s": 14.3239,
+      "e": 14.609,
+      "scene": "pressao"
+    },
+    {
+      "w": "espere",
+      "s": 14.6291,
+      "e": 14.9046,
+      "scene": "pressao"
+    },
+    {
+      "w": "o",
+      "s": 14.9247,
+      "e": 14.9449,
+      "scene": "pressao"
+    },
+    {
+      "w": "carro",
+      "s": 14.9861,
+      "e": 15.1993,
+      "scene": "pressao"
+    },
+    {
+      "w": "encher.",
+      "s": 15.23,
+      "e": 15.6783,
+      "scene": "pressao"
+    },
+    {
+      "w": "Você",
+      "s": 15.8982,
+      "e": 16.1228,
+      "scene": "janela"
+    },
+    {
+      "w": "tem",
+      "s": 16.1737,
+      "e": 16.286,
+      "scene": "janela"
+    },
+    {
+      "w": "cerca",
+      "s": 16.3465,
+      "e": 16.6219,
+      "scene": "janela"
+    },
+    {
+      "w": "de",
+      "s": 16.6623,
+      "e": 16.7237,
+      "scene": "janela"
+    },
+    {
+      "w": "sessenta",
+      "s": 16.7851,
+      "e": 17.243,
+      "scene": "janela"
+    },
+    {
+      "w": "segundos",
+      "s": 17.2833,
+      "e": 17.7316,
+      "scene": "janela"
+    },
+    {
+      "w": "antes",
+      "s": 17.8132,
+      "e": 18.0272,
+      "scene": "janela"
+    },
+    {
+      "w": "da",
+      "s": 18.0579,
+      "e": 18.1184,
+      "scene": "janela"
+    },
+    {
+      "w": "parte",
+      "s": 18.1693,
+      "e": 18.3939,
+      "scene": "janela"
+    },
+    {
+      "w": "elétrica",
+      "s": 18.414,
+      "e": 18.75,
+      "scene": "janela"
+    },
+    {
+      "w": "falhar.",
+      "s": 18.7912,
+      "e": 19.2597,
+      "scene": "janela"
+    },
+    {
+      "w": "Solte",
+      "s": 19.7886,
+      "e": 20.1763,
+      "scene": "janela"
+    },
+    {
+      "w": "o",
+      "s": 20.2167,
+      "e": 20.2474,
+      "scene": "janela"
+    },
+    {
+      "w": "cinto",
+      "s": 20.2781,
+      "e": 20.5833,
+      "scene": "janela"
+    },
+    {
+      "w": "imediatamente",
+      "s": 20.6447,
+      "e": 21.4588,
+      "scene": "janela"
+    },
+    {
+      "w": "e",
+      "s": 21.6421,
+      "e": 21.7746,
+      "scene": "janela"
+    },
+    {
+      "w": "abaixe",
+      "s": 21.8254,
+      "e": 22.2228,
+      "scene": "janela"
+    },
+    {
+      "w": "o",
+      "s": 22.264,
+      "e": 22.2842,
+      "scene": "janela"
+    },
+    {
+      "w": "vidro",
+      "s": 22.3456,
+      "e": 22.6,
+      "scene": "janela"
+    },
+    {
+      "w": "lateral",
+      "s": 22.6509,
+      "e": 23.0991,
+      "scene": "janela"
+    },
+    {
+      "w": "antes",
+      "s": 23.2009,
+      "e": 23.5368,
+      "scene": "janela"
+    },
+    {
+      "w": "que",
+      "s": 23.5877,
+      "e": 23.6693,
+      "scene": "janela"
+    },
+    {
+      "w": "a",
+      "s": 23.7097,
+      "e": 23.7509,
+      "scene": "janela"
+    },
+    {
+      "w": "água",
+      "s": 23.7816,
+      "e": 23.9851,
+      "scene": "janela"
+    },
+    {
+      "w": "chegue",
+      "s": 24.0158,
+      "e": 24.25,
+      "scene": "janela"
+    },
+    {
+      "w": "na",
+      "s": 24.2798,
+      "e": 24.3412,
+      "scene": "janela"
+    },
+    {
+      "w": "janela.",
+      "s": 24.3921,
+      "e": 24.8509,
+      "scene": "janela"
+    },
+    {
+      "w": "Se",
+      "s": 25.0709,
+      "e": 25.2139,
+      "scene": "vidro"
+    },
+    {
+      "w": "o",
+      "s": 25.2647,
+      "e": 25.2849,
+      "scene": "vidro"
+    },
+    {
+      "w": "vidro",
+      "s": 25.3358,
+      "e": 25.57,
+      "scene": "vidro"
+    },
+    {
+      "w": "travar,",
+      "s": 25.6112,
+      "e": 26.2016,
+      "scene": "vidro"
+    },
+    {
+      "w": "não",
+      "s": 26.3542,
+      "e": 26.4972,
+      "scene": "vidro"
+    },
+    {
+      "w": "perca",
+      "s": 26.5375,
+      "e": 26.7621,
+      "scene": "vidro"
+    },
+    {
+      "w": "tempo",
+      "s": 26.813,
+      "e": 27.0472,
+      "scene": "vidro"
+    },
+    {
+      "w": "no",
+      "s": 27.0779,
+      "e": 27.1384,
+      "scene": "vidro"
+    },
+    {
+      "w": "para-brisa,",
+      "s": 27.1796,
+      "e": 27.7805,
+      "scene": "vidro"
+    },
+    {
+      "w": "porque",
+      "s": 27.9332,
+      "e": 28.2288,
+      "scene": "vidro"
+    },
+    {
+      "w": "ele",
+      "s": 28.2796,
+      "e": 28.463,
+      "scene": "vidro"
+    },
+    {
+      "w": "é",
+      "s": 28.5235,
+      "e": 28.5946,
+      "scene": "vidro"
+    },
+    {
+      "w": "laminado.",
+      "s": 28.656,
+      "e": 29.277,
+      "scene": "vidro"
+    },
+    {
+      "w": "Acerte",
+      "s": 29.8884,
+      "e": 30.306,
+      "scene": "vidro"
+    },
+    {
+      "w": "a",
+      "s": 30.3261,
+      "e": 30.3463,
+      "scene": "vidro"
+    },
+    {
+      "w": "quina",
+      "s": 30.4077,
+      "e": 30.6112,
+      "scene": "vidro"
+    },
+    {
+      "w": "do",
+      "s": 30.6525,
+      "e": 30.713,
+      "scene": "vidro"
+    },
+    {
+      "w": "vidro",
+      "s": 30.7946,
+      "e": 31.0288,
+      "scene": "vidro"
+    },
+    {
+      "w": "lateral",
+      "s": 31.0796,
+      "e": 31.477,
+      "scene": "vidro"
+    },
+    {
+      "w": "com",
+      "s": 31.5384,
+      "e": 31.6603,
+      "scene": "vidro"
+    },
+    {
+      "w": "um",
+      "s": 31.7621,
+      "e": 31.8332,
+      "scene": "vidro"
+    },
+    {
+      "w": "quebra-vidro",
+      "s": 31.8849,
+      "e": 32.4954,
+      "scene": "vidro"
+    },
+    {
+      "w": "ou",
+      "s": 32.7095,
+      "e": 32.8621,
+      "scene": "vidro"
+    },
+    {
+      "w": "a",
+      "s": 32.9332,
+      "e": 32.9542,
+      "scene": "vidro"
+    },
+    {
+      "w": "ponta",
+      "s": 33.0253,
+      "e": 33.2998,
+      "scene": "vidro"
+    },
+    {
+      "w": "de",
+      "s": 33.341,
+      "e": 33.4016,
+      "scene": "vidro"
+    },
+    {
+      "w": "ferro",
+      "s": 33.463,
+      "e": 33.7279,
+      "scene": "vidro"
+    },
+    {
+      "w": "do",
+      "s": 33.7682,
+      "e": 33.8402,
+      "scene": "vidro"
+    },
+    {
+      "w": "encosto",
+      "s": 33.8805,
+      "e": 34.2577,
+      "scene": "vidro"
+    },
+    {
+      "w": "de",
+      "s": 34.2981,
+      "e": 34.3489,
+      "scene": "vidro"
+    },
+    {
+      "w": "cabeça.",
+      "s": 34.3902,
+      "e": 34.9296,
+      "scene": "vidro"
+    },
+    {
+      "w": "Na",
+      "s": 35.1398,
+      "e": 35.2521,
+      "scene": "saida"
+    },
+    {
+      "w": "hora",
+      "s": 35.2828,
+      "e": 35.4354,
+      "scene": "saida"
+    },
+    {
+      "w": "de",
+      "s": 35.4758,
+      "e": 35.5372,
+      "scene": "saida"
+    },
+    {
+      "w": "sair,",
+      "s": 35.5986,
+      "e": 36.0977,
+      "scene": "saida"
+    },
+    {
+      "w": "empurre",
+      "s": 36.3828,
+      "e": 36.7898,
+      "scene": "saida"
+    },
+    {
+      "w": "as",
+      "s": 36.81,
+      "e": 36.8609,
+      "scene": "saida"
+    },
+    {
+      "w": "crianças",
+      "s": 36.8916,
+      "e": 37.2381,
+      "scene": "saida"
+    },
+    {
+      "w": "primeiro,",
+      "s": 37.2784,
+      "e": 37.7775,
+      "scene": "saida"
+    },
+    {
+      "w": "nade",
+      "s": 38.0626,
+      "e": 38.3477,
+      "scene": "saida"
+    },
+    {
+      "w": "para",
+      "s": 38.3889,
+      "e": 38.5214,
+      "scene": "saida"
+    },
+    {
+      "w": "fora",
+      "s": 38.5723,
+      "e": 38.7451,
+      "scene": "saida"
+    },
+    {
+      "w": "pela",
+      "s": 38.7758,
+      "e": 38.9188,
+      "scene": "saida"
+    },
+    {
+      "w": "janela",
+      "s": 38.9696,
+      "e": 39.3872,
+      "scene": "saida"
+    },
+    {
+      "w": "e",
+      "s": 39.6003,
+      "e": 39.7539,
+      "scene": "saida"
+    },
+    {
+      "w": "siga",
+      "s": 39.8346,
+      "e": 40.1196,
+      "scene": "saida"
+    },
+    {
+      "w": "sempre",
+      "s": 40.2223,
+      "e": 40.5784,
+      "scene": "saida"
+    },
+    {
+      "w": "as",
+      "s": 40.5986,
+      "e": 40.66,
+      "scene": "saida"
+    },
+    {
+      "w": "bolhas",
+      "s": 40.7416,
+      "e": 41.0267,
+      "scene": "saida"
+    },
+    {
+      "w": "de",
+      "s": 41.0775,
+      "e": 41.1688,
+      "scene": "saida"
+    },
+    {
+      "w": "ar",
+      "s": 41.1995,
+      "e": 41.3626,
+      "scene": "saida"
+    },
+    {
+      "w": "para",
+      "s": 41.546,
+      "e": 41.7495,
+      "scene": "saida"
+    },
+    {
+      "w": "achar",
+      "s": 41.7696,
+      "e": 42.0144,
+      "scene": "saida"
+    },
+    {
+      "w": "a",
+      "s": 42.0451,
+      "e": 42.0653,
+      "scene": "saida"
+    },
+    {
+      "w": "superfície.",
+      "s": 42.096,
+      "e": 42.8495,
+      "scene": "saida"
+    },
+    {
+      "w": "Você",
+      "s": 43.0695,
+      "e": 43.2633,
+      "scene": "encerramento"
+    },
+    {
+      "w": "sabia",
+      "s": 43.3142,
+      "e": 43.5177,
+      "scene": "encerramento"
+    },
+    {
+      "w": "que",
+      "s": 43.5484,
+      "e": 43.6098,
+      "scene": "encerramento"
+    },
+    {
+      "w": "o",
+      "s": 43.63,
+      "e": 43.6502,
+      "scene": "encerramento"
+    },
+    {
+      "w": "para-brisa",
+      "s": 43.6704,
+      "e": 44.0274,
+      "scene": "encerramento"
+    },
+    {
+      "w": "não",
+      "s": 44.0581,
+      "e": 44.1388,
+      "scene": "encerramento"
+    },
+    {
+      "w": "quebra?",
+      "s": 44.18,
+      "e": 44.6081,
+      "scene": "encerramento"
+    },
+    {
+      "w": "Comenta",
+      "s": 45.0554,
+      "e": 45.4221,
+      "scene": "encerramento"
+    },
+    {
+      "w": "qual",
+      "s": 45.4528,
+      "e": 45.6265,
+      "scene": "encerramento"
+    },
+    {
+      "w": "outro",
+      "s": 45.6668,
+      "e": 45.9318,
+      "scene": "encerramento"
+    },
+    {
+      "w": "como",
+      "s": 45.9721,
+      "e": 46.166,
+      "scene": "encerramento"
+    },
+    {
+      "w": "faz",
+      "s": 46.2063,
+      "e": 46.4002,
+      "scene": "encerramento"
+    },
+    {
+      "w": "isso",
+      "s": 46.5019,
+      "e": 46.6747,
+      "scene": "encerramento"
+    },
+    {
+      "w": "você",
+      "s": 46.716,
+      "e": 46.8888,
+      "scene": "encerramento"
+    },
+    {
+      "w": "quer",
+      "s": 46.9502,
+      "e": 47.0519,
+      "scene": "encerramento"
+    },
+    {
+      "w": "ver",
+      "s": 47.1133,
+      "e": 47.2353,
+      "scene": "encerramento"
+    },
+    {
+      "w": "aqui.",
+      "s": 47.2861,
+      "e": 47.6116,
+      "scene": "encerramento"
+    }
+  ],
+  "captions": [
+    {
+      "text": "Seu carro caiu no",
+      "start": 0.11,
+      "end": 0.859,
+      "words": [
+        {
+          "w": "Seu",
+          "s": 0.11,
+          "e": 0.2425
+        },
+        {
+          "w": "carro",
+          "s": 0.2828,
+          "e": 0.4872
+        },
+        {
+          "w": "caiu",
+          "s": 0.5275,
+          "e": 0.7214
+        },
+        {
+          "w": "no",
+          "s": 0.7723,
+          "e": 0.8232
+        }
+      ]
+    },
+    {
+      "text": "rio e começou a",
+      "start": 0.874,
+      "end": 1.6125,
+      "words": [
+        {
+          "w": "rio",
+          "s": 0.874,
+          "e": 1.0468
+        },
+        {
+          "w": "e",
+          "s": 1.0881,
+          "e": 1.1179
+        },
+        {
+          "w": "começou",
+          "s": 1.1591,
+          "e": 1.5258
+        },
+        {
+          "w": "a",
+          "s": 1.5767,
+          "e": 1.5968
+        }
+      ]
+    },
+    {
+      "text": "afundar. A maioria tenta",
+      "start": 1.6275,
+      "end": 3.3538,
+      "words": [
+        {
+          "w": "afundar.",
+          "s": 1.6275,
+          "e": 2.1775
+        },
+        {
+          "w": "A",
+          "s": 2.6258,
+          "e": 2.6863
+        },
+        {
+          "w": "maioria",
+          "s": 2.7582,
+          "e": 3.1039
+        },
+        {
+          "w": "tenta",
+          "s": 3.1451,
+          "e": 3.3486
+        }
+      ]
+    },
+    {
+      "text": "abrir a porta ou",
+      "start": 3.3688,
+      "end": 4.209,
+      "words": [
+        {
+          "w": "abrir",
+          "s": 3.3688,
+          "e": 3.5828
+        },
+        {
+          "w": "a",
+          "s": 3.6232,
+          "e": 3.6442
+        },
+        {
+          "w": "porta",
+          "s": 3.6951,
+          "e": 4.0416
+        },
+        {
+          "w": "ou",
+          "s": 4.0925,
+          "e": 4.1837
+        }
+      ]
+    },
+    {
+      "text": "espera encher de água,",
+      "start": 4.224,
+      "end": 5.4756,
+      "words": [
+        {
+          "w": "espera",
+          "s": 4.224,
+          "e": 4.4995
+        },
+        {
+          "w": "encher",
+          "s": 4.5197,
+          "e": 4.8249
+        },
+        {
+          "w": "de",
+          "s": 4.8863,
+          "e": 4.9574
+        },
+        {
+          "w": "água,",
+          "s": 5.0188,
+          "e": 5.4056
+        }
+      ]
+    },
+    {
+      "text": "mas esses segundos custam",
+      "start": 5.6197,
+      "end": 7.0204,
+      "words": [
+        {
+          "w": "mas",
+          "s": 5.6197,
+          "e": 5.803
+        },
+        {
+          "w": "esses",
+          "s": 5.9047,
+          "e": 6.0986
+        },
+        {
+          "w": "segundos",
+          "s": 6.1188,
+          "e": 6.5565
+        },
+        {
+          "w": "custam",
+          "s": 6.6275,
+          "e": 6.9539
+        }
+      ]
+    },
+    {
+      "text": "a vida.",
+      "start": 7.0354,
+      "end": 7.6353,
+      "words": [
+        {
+          "w": "a",
+          "s": 7.0354,
+          "e": 7.0556
+        },
+        {
+          "w": "vida.",
+          "s": 7.117,
+          "e": 7.5653
+        }
+      ]
+    },
+    {
+      "text": "Assim que a água",
+      "start": 7.7853,
+      "end": 8.5852,
+      "words": [
+        {
+          "w": "Assim",
+          "s": 7.7853,
+          "e": 8.0712
+        },
+        {
+          "w": "que",
+          "s": 8.1221,
+          "e": 8.2028
+        },
+        {
+          "w": "a",
+          "s": 8.244,
+          "e": 8.2747
+        },
+        {
+          "w": "água",
+          "s": 8.2949,
+          "e": 8.5493
+        }
+      ]
+    },
+    {
+      "text": "sobe, a pressão externa",
+      "start": 8.6002,
+      "end": 10.0115,
+      "words": [
+        {
+          "w": "sobe,",
+          "s": 8.6002,
+          "e": 9.0282
+        },
+        {
+          "w": "a",
+          "s": 9.1809,
+          "e": 9.2212
+        },
+        {
+          "w": "pressão",
+          "s": 9.2721,
+          "e": 9.5475
+        },
+        {
+          "w": "externa",
+          "s": 9.5879,
+          "e": 9.9853
+        }
+      ]
+    },
+    {
+      "text": "passa de trezentos quilos",
+      "start": 10.0265,
+      "end": 11.3247,
+      "words": [
+        {
+          "w": "passa",
+          "s": 10.0265,
+          "e": 10.2397
+        },
+        {
+          "w": "de",
+          "s": 10.2809,
+          "e": 10.3318
+        },
+        {
+          "w": "trezentos",
+          "s": 10.3826,
+          "e": 10.9528
+        },
+        {
+          "w": "quilos",
+          "s": 11.0142,
+          "e": 11.2791
+        }
+      ]
+    },
+    {
+      "text": "e trava a porta.",
+      "start": 11.3397,
+      "end": 12.3167,
+      "words": [
+        {
+          "w": "e",
+          "s": 11.3397,
+          "e": 11.3607
+        },
+        {
+          "w": "trava",
+          "s": 11.4011,
+          "e": 11.7168
+        },
+        {
+          "w": "a",
+          "s": 11.7475,
+          "e": 11.7677
+        },
+        {
+          "w": "porta.",
+          "s": 11.8081,
+          "e": 12.2467
+        }
+      ]
+    },
+    {
+      "text": "Esqueça a maçaneta e",
+      "start": 12.959,
+      "end": 14.2921,
+      "words": [
+        {
+          "w": "Esqueça",
+          "s": 12.959,
+          "e": 13.387
+        },
+        {
+          "w": "a",
+          "s": 13.4072,
+          "e": 13.4274
+        },
+        {
+          "w": "maçaneta",
+          "s": 13.4686,
+          "e": 14.0282
+        },
+        {
+          "w": "e",
+          "s": 14.1098,
+          "e": 14.2221
+        }
+      ]
+    },
+    {
+      "text": "nunca espere o carro",
+      "start": 14.3239,
+      "end": 15.215,
+      "words": [
+        {
+          "w": "nunca",
+          "s": 14.3239,
+          "e": 14.609
+        },
+        {
+          "w": "espere",
+          "s": 14.6291,
+          "e": 14.9046
+        },
+        {
+          "w": "o",
+          "s": 14.9247,
+          "e": 14.9449
+        },
+        {
+          "w": "carro",
+          "s": 14.9861,
+          "e": 15.1993
+        }
+      ]
+    },
+    {
+      "text": "encher.",
+      "start": 15.23,
+      "end": 15.7483,
+      "words": [
+        {
+          "w": "encher.",
+          "s": 15.23,
+          "e": 15.6783
+        }
+      ]
+    },
+    {
+      "text": "Você tem cerca de",
+      "start": 15.8982,
+      "end": 16.7701,
+      "words": [
+        {
+          "w": "Você",
+          "s": 15.8982,
+          "e": 16.1228
+        },
+        {
+          "w": "tem",
+          "s": 16.1737,
+          "e": 16.286
+        },
+        {
+          "w": "cerca",
+          "s": 16.3465,
+          "e": 16.6219
+        },
+        {
+          "w": "de",
+          "s": 16.6623,
+          "e": 16.7237
+        }
+      ]
+    },
+    {
+      "text": "sessenta segundos antes da",
+      "start": 16.7851,
+      "end": 18.1543,
+      "words": [
+        {
+          "w": "sessenta",
+          "s": 16.7851,
+          "e": 17.243
+        },
+        {
+          "w": "segundos",
+          "s": 17.2833,
+          "e": 17.7316
+        },
+        {
+          "w": "antes",
+          "s": 17.8132,
+          "e": 18.0272
+        },
+        {
+          "w": "da",
+          "s": 18.0579,
+          "e": 18.1184
+        }
+      ]
+    },
+    {
+      "text": "parte elétrica falhar.",
+      "start": 18.1693,
+      "end": 19.3297,
+      "words": [
+        {
+          "w": "parte",
+          "s": 18.1693,
+          "e": 18.3939
+        },
+        {
+          "w": "elétrica",
+          "s": 18.414,
+          "e": 18.75
+        },
+        {
+          "w": "falhar.",
+          "s": 18.7912,
+          "e": 19.2597
+        }
+      ]
+    },
+    {
+      "text": "Solte o cinto",
+      "start": 19.7886,
+      "end": 20.6297,
+      "words": [
+        {
+          "w": "Solte",
+          "s": 19.7886,
+          "e": 20.1763
+        },
+        {
+          "w": "o",
+          "s": 20.2167,
+          "e": 20.2474
+        },
+        {
+          "w": "cinto",
+          "s": 20.2781,
+          "e": 20.5833
+        }
+      ]
+    },
+    {
+      "text": "imediatamente e abaixe o",
+      "start": 20.6447,
+      "end": 22.3306,
+      "words": [
+        {
+          "w": "imediatamente",
+          "s": 20.6447,
+          "e": 21.4588
+        },
+        {
+          "w": "e",
+          "s": 21.6421,
+          "e": 21.7746
+        },
+        {
+          "w": "abaixe",
+          "s": 21.8254,
+          "e": 22.2228
+        },
+        {
+          "w": "o",
+          "s": 22.264,
+          "e": 22.2842
+        }
+      ]
+    },
+    {
+      "text": "vidro lateral antes que",
+      "start": 22.3456,
+      "end": 23.6947,
+      "words": [
+        {
+          "w": "vidro",
+          "s": 22.3456,
+          "e": 22.6
+        },
+        {
+          "w": "lateral",
+          "s": 22.6509,
+          "e": 23.0991
+        },
+        {
+          "w": "antes",
+          "s": 23.2009,
+          "e": 23.5368
+        },
+        {
+          "w": "que",
+          "s": 23.5877,
+          "e": 23.6693
+        }
+      ]
+    },
+    {
+      "text": "a água chegue na",
+      "start": 23.7097,
+      "end": 24.3771,
+      "words": [
+        {
+          "w": "a",
+          "s": 23.7097,
+          "e": 23.7509
+        },
+        {
+          "w": "água",
+          "s": 23.7816,
+          "e": 23.9851
+        },
+        {
+          "w": "chegue",
+          "s": 24.0158,
+          "e": 24.25
+        },
+        {
+          "w": "na",
+          "s": 24.2798,
+          "e": 24.3412
+        }
+      ]
+    },
+    {
+      "text": "janela.",
+      "start": 24.3921,
+      "end": 24.9209,
+      "words": [
+        {
+          "w": "janela.",
+          "s": 24.3921,
+          "e": 24.8509
+        }
+      ]
+    },
+    {
+      "text": "Se o vidro travar,",
+      "start": 25.0709,
+      "end": 26.2716,
+      "words": [
+        {
+          "w": "Se",
+          "s": 25.0709,
+          "e": 25.2139
+        },
+        {
+          "w": "o",
+          "s": 25.2647,
+          "e": 25.2849
+        },
+        {
+          "w": "vidro",
+          "s": 25.3358,
+          "e": 25.57
+        },
+        {
+          "w": "travar,",
+          "s": 25.6112,
+          "e": 26.2016
+        }
+      ]
+    },
+    {
+      "text": "não perca tempo no",
+      "start": 26.3542,
+      "end": 27.1646,
+      "words": [
+        {
+          "w": "não",
+          "s": 26.3542,
+          "e": 26.4972
+        },
+        {
+          "w": "perca",
+          "s": 26.5375,
+          "e": 26.7621
+        },
+        {
+          "w": "tempo",
+          "s": 26.813,
+          "e": 27.0472
+        },
+        {
+          "w": "no",
+          "s": 27.0779,
+          "e": 27.1384
+        }
+      ]
+    },
+    {
+      "text": "para-brisa, porque ele é",
+      "start": 27.1796,
+      "end": 28.641,
+      "words": [
+        {
+          "w": "para-brisa,",
+          "s": 27.1796,
+          "e": 27.7805
+        },
+        {
+          "w": "porque",
+          "s": 27.9332,
+          "e": 28.2288
+        },
+        {
+          "w": "ele",
+          "s": 28.2796,
+          "e": 28.463
+        },
+        {
+          "w": "é",
+          "s": 28.5235,
+          "e": 28.5946
+        }
+      ]
+    },
+    {
+      "text": "laminado. Acerte a quina",
+      "start": 28.656,
+      "end": 30.6375,
+      "words": [
+        {
+          "w": "laminado.",
+          "s": 28.656,
+          "e": 29.277
+        },
+        {
+          "w": "Acerte",
+          "s": 29.8884,
+          "e": 30.306
+        },
+        {
+          "w": "a",
+          "s": 30.3261,
+          "e": 30.3463
+        },
+        {
+          "w": "quina",
+          "s": 30.4077,
+          "e": 30.6112
+        }
+      ]
+    },
+    {
+      "text": "do vidro lateral com",
+      "start": 30.6525,
+      "end": 31.7303,
+      "words": [
+        {
+          "w": "do",
+          "s": 30.6525,
+          "e": 30.713
+        },
+        {
+          "w": "vidro",
+          "s": 30.7946,
+          "e": 31.0288
+        },
+        {
+          "w": "lateral",
+          "s": 31.0796,
+          "e": 31.477
+        },
+        {
+          "w": "com",
+          "s": 31.5384,
+          "e": 31.6603
+        }
+      ]
+    },
+    {
+      "text": "um quebra-vidro ou a",
+      "start": 31.7621,
+      "end": 33.0103,
+      "words": [
+        {
+          "w": "um",
+          "s": 31.7621,
+          "e": 31.8332
+        },
+        {
+          "w": "quebra-vidro",
+          "s": 31.8849,
+          "e": 32.4954
+        },
+        {
+          "w": "ou",
+          "s": 32.7095,
+          "e": 32.8621
+        },
+        {
+          "w": "a",
+          "s": 32.9332,
+          "e": 32.9542
+        }
+      ]
+    },
+    {
+      "text": "ponta de ferro do",
+      "start": 33.0253,
+      "end": 33.8655,
+      "words": [
+        {
+          "w": "ponta",
+          "s": 33.0253,
+          "e": 33.2998
+        },
+        {
+          "w": "de",
+          "s": 33.341,
+          "e": 33.4016
+        },
+        {
+          "w": "ferro",
+          "s": 33.463,
+          "e": 33.7279
+        },
+        {
+          "w": "do",
+          "s": 33.7682,
+          "e": 33.8402
+        }
+      ]
+    },
+    {
+      "text": "encosto de cabeça.",
+      "start": 33.8805,
+      "end": 34.9996,
+      "words": [
+        {
+          "w": "encosto",
+          "s": 33.8805,
+          "e": 34.2577
+        },
+        {
+          "w": "de",
+          "s": 34.2981,
+          "e": 34.3489
+        },
+        {
+          "w": "cabeça.",
+          "s": 34.3902,
+          "e": 34.9296
+        }
+      ]
+    },
+    {
+      "text": "Na hora de sair,",
+      "start": 35.1398,
+      "end": 36.1677,
+      "words": [
+        {
+          "w": "Na",
+          "s": 35.1398,
+          "e": 35.2521
+        },
+        {
+          "w": "hora",
+          "s": 35.2828,
+          "e": 35.4354
+        },
+        {
+          "w": "de",
+          "s": 35.4758,
+          "e": 35.5372
+        },
+        {
+          "w": "sair,",
+          "s": 35.5986,
+          "e": 36.0977
+        }
+      ]
+    },
+    {
+      "text": "empurre as crianças",
+      "start": 36.3828,
+      "end": 37.2634,
+      "words": [
+        {
+          "w": "empurre",
+          "s": 36.3828,
+          "e": 36.7898
+        },
+        {
+          "w": "as",
+          "s": 36.81,
+          "e": 36.8609
+        },
+        {
+          "w": "crianças",
+          "s": 36.8916,
+          "e": 37.2381
+        }
+      ]
+    },
+    {
+      "text": "primeiro, nade para fora",
+      "start": 37.2784,
+      "end": 38.7608,
+      "words": [
+        {
+          "w": "primeiro,",
+          "s": 37.2784,
+          "e": 37.7775
+        },
+        {
+          "w": "nade",
+          "s": 38.0626,
+          "e": 38.3477
+        },
+        {
+          "w": "para",
+          "s": 38.3889,
+          "e": 38.5214
+        },
+        {
+          "w": "fora",
+          "s": 38.5723,
+          "e": 38.7451
+        }
+      ]
+    },
+    {
+      "text": "pela janela e siga",
+      "start": 38.7758,
+      "end": 40.1896,
+      "words": [
+        {
+          "w": "pela",
+          "s": 38.7758,
+          "e": 38.9188
+        },
+        {
+          "w": "janela",
+          "s": 38.9696,
+          "e": 39.3872
+        },
+        {
+          "w": "e",
+          "s": 39.6003,
+          "e": 39.7539
+        },
+        {
+          "w": "siga",
+          "s": 39.8346,
+          "e": 40.1196
+        }
+      ]
+    },
+    {
+      "text": "sempre as bolhas de",
+      "start": 40.2223,
+      "end": 41.1845,
+      "words": [
+        {
+          "w": "sempre",
+          "s": 40.2223,
+          "e": 40.5784
+        },
+        {
+          "w": "as",
+          "s": 40.5986,
+          "e": 40.66
+        },
+        {
+          "w": "bolhas",
+          "s": 40.7416,
+          "e": 41.0267
+        },
+        {
+          "w": "de",
+          "s": 41.0775,
+          "e": 41.1688
+        }
+      ]
+    },
+    {
+      "text": "ar para achar a",
+      "start": 41.1995,
+      "end": 42.081,
+      "words": [
+        {
+          "w": "ar",
+          "s": 41.1995,
+          "e": 41.3626
+        },
+        {
+          "w": "para",
+          "s": 41.546,
+          "e": 41.7495
+        },
+        {
+          "w": "achar",
+          "s": 41.7696,
+          "e": 42.0144
+        },
+        {
+          "w": "a",
+          "s": 42.0451,
+          "e": 42.0653
+        }
+      ]
+    },
+    {
+      "text": "superfície.",
+      "start": 42.096,
+      "end": 42.9195,
+      "words": [
+        {
+          "w": "superfície.",
+          "s": 42.096,
+          "e": 42.8495
+        }
+      ]
+    },
+    {
+      "text": "Você sabia que o",
+      "start": 43.0695,
+      "end": 43.6554,
+      "words": [
+        {
+          "w": "Você",
+          "s": 43.0695,
+          "e": 43.2633
+        },
+        {
+          "w": "sabia",
+          "s": 43.3142,
+          "e": 43.5177
+        },
+        {
+          "w": "que",
+          "s": 43.5484,
+          "e": 43.6098
+        },
+        {
+          "w": "o",
+          "s": 43.63,
+          "e": 43.6502
+        }
+      ]
+    },
+    {
+      "text": "para-brisa não quebra?",
+      "start": 43.6704,
+      "end": 44.6781,
+      "words": [
+        {
+          "w": "para-brisa",
+          "s": 43.6704,
+          "e": 44.0274
+        },
+        {
+          "w": "não",
+          "s": 44.0581,
+          "e": 44.1388
+        },
+        {
+          "w": "quebra?",
+          "s": 44.18,
+          "e": 44.6081
+        }
+      ]
+    },
+    {
+      "text": "Comenta qual outro como",
+      "start": 45.0554,
+      "end": 46.1913,
+      "words": [
+        {
+          "w": "Comenta",
+          "s": 45.0554,
+          "e": 45.4221
+        },
+        {
+          "w": "qual",
+          "s": 45.4528,
+          "e": 45.6265
+        },
+        {
+          "w": "outro",
+          "s": 45.6668,
+          "e": 45.9318
+        },
+        {
+          "w": "como",
+          "s": 45.9721,
+          "e": 46.166
+        }
+      ]
+    },
+    {
+      "text": "faz isso você quer",
+      "start": 46.2063,
+      "end": 47.0983,
+      "words": [
+        {
+          "w": "faz",
+          "s": 46.2063,
+          "e": 46.4002
+        },
+        {
+          "w": "isso",
+          "s": 46.5019,
+          "e": 46.6747
+        },
+        {
+          "w": "você",
+          "s": 46.716,
+          "e": 46.8888
+        },
+        {
+          "w": "quer",
+          "s": 46.9502,
+          "e": 47.0519
+        }
+      ]
+    },
+    {
+      "text": "ver aqui.",
+      "start": 47.1133,
+      "end": 47.6816,
+      "words": [
+        {
+          "w": "ver",
+          "s": 47.1133,
+          "e": 47.2353
+        },
+        {
+          "w": "aqui.",
+          "s": 47.2861,
+          "e": 47.6116
+        }
+      ]
+    }
+  ]
+}
