@@ -3,11 +3,14 @@ import {AbsoluteFill, Audio, Easing, interpolate, staticFile, useCurrentFrame} f
 import type {Cue, EpisodeProps, PropPlacement} from '../types';
 import {Mascot} from '../assets/character/Mascot';
 import {StormCockpit, StormCockpitForeground} from '../assets/environments/StormCockpit';
+import {ElevatorShaft, ElevatorShaftForeground} from '../assets/environments/ElevatorShaft';
 import {BlueprintGrid} from '../assets/environments/BlueprintGrid';
 import {SkyRunway} from '../assets/environments/SkyRunway';
 import {RadioPTT} from '../assets/props/RadioPTT';
 import {AutopilotPanel} from '../assets/props/AutopilotPanel';
 import {RunwayApproach} from '../assets/props/RunwayApproach';
+import {ElevatorBrakeDiagram} from '../assets/props/ElevatorBrakeDiagram';
+import {SurvivalPosture} from '../assets/props/SurvivalPosture';
 import {InfoBadge} from '../assets/props/InfoBadge';
 import {CameraRig} from './CameraRig';
 import {StepTracker} from './StepTracker';
@@ -38,6 +41,12 @@ function RenderProp({prop, phase, time}: {prop: PropPlacement; phase: number; ti
   }
   if (prop.kind === 'runway-approach') {
     return <RunwayApproach x={prop.x} y={prop.y} scale={prop.scale} phase={phase} time={time} />;
+  }
+  if (prop.kind === 'elevator-brake') {
+    return <ElevatorBrakeDiagram x={prop.x} y={prop.y} scale={prop.scale} phase={phase} time={time} />;
+  }
+  if (prop.kind === 'survival-posture') {
+    return <SurvivalPosture x={prop.x} y={prop.y} scale={prop.scale} phase={phase} time={time} />;
   }
   return <InfoBadge kind={prop.kind} x={prop.x} y={prop.y} scale={prop.scale} phase={phase} data={prop.data} />;
 }
@@ -101,6 +110,13 @@ export function EpisodeComposition({timing, scenes, episode, silent}: EpisodePro
                 lightningFrames={scene.envOptions?.lightningFrames}
               />
             )}
+            {scene?.environment === 'elevator-shaft' && (
+              <ElevatorShaft
+                time={t}
+                sceneTime={sceneTime}
+                stormIntensity={scene.envOptions?.stormIntensity ?? 1}
+              />
+            )}
 
             {/* Non-cockpit Props layer (behind characters) */}
             {scene?.environment !== 'storm-cockpit' &&
@@ -109,8 +125,8 @@ export function EpisodeComposition({timing, scenes, episode, silent}: EpisodePro
                   key={`${prop.kind}-${idx}`}
                   prop={prop}
                   phase={
-                    prop.kind === 'runway-approach'
-                      ? interpolate(sceneTime, [0.2, Math.max(1.5, sceneDur - 0.6)], [0, 1], clamp)
+                    prop.kind === 'runway-approach' || prop.kind === 'elevator-brake'
+                      ? interpolate(sceneTime, [0.15, Math.max(1.4, sceneDur - 0.8)], [0, 1], clamp)
                       : timed(prop.cue)
                   }
                   time={t}
@@ -154,6 +170,14 @@ export function EpisodeComposition({timing, scenes, episode, silent}: EpisodePro
                 stormIntensity={scene.envOptions?.stormIntensity ?? 1}
                 lightningFrames={scene.envOptions?.lightningFrames}
                 horizonTilt={scene.envOptions?.horizonTilt ?? 0}
+              />
+            )}
+
+            {/* Elevator emergency red light wash over characters */}
+            {scene?.environment === 'elevator-shaft' && (
+              <ElevatorShaftForeground
+                time={t}
+                stormIntensity={scene.envOptions?.stormIntensity ?? 1}
               />
             )}
 

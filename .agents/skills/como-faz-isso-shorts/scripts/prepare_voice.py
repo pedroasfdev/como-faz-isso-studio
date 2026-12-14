@@ -367,17 +367,23 @@ def build_soundscape(duration: float, timing_scenes: list[dict], timing_words: l
         for ch in range(2):
             bed[:, ch] += (np.sin(2 * np.pi * f * (1 + (-1 if ch == 0 else 1) * 0.0008) * t) * env * 0.0024).astype(np.float32)
 
-    # Rain atmosphere during storm-cockpit / sky-runway scenes
+    # Rain atmosphere during storm-cockpit / sky-runway & shaft wind/rumble during elevator-shaft scenes
     rain_raw = signal.sosfilt(signal.butter(2, [500, 3800], 'bandpass', fs=SR, output='sos'), rng.standard_normal(n)).astype(np.float32)
+    shaft_raw = signal.sosfilt(signal.butter(2, [65, 420], 'bandpass', fs=SR, output='sos'), rng.standard_normal(n)).astype(np.float32)
     rain_mask = np.zeros(n, dtype=np.float32)
+    shaft_mask = np.zeros(n, dtype=np.float32)
     spec_by_id = {s['id']: s for s in scene_specs}
     for ts in timing_scenes:
         spec = spec_by_id.get(ts['id'], {})
-        if spec.get('environment') in ('storm-cockpit', 'sky-runway'):
+        env_name = spec.get('environment')
+        if env_name in ('storm-cockpit', 'sky-runway'):
             a, b = int(round(ts['start'] * SR)), min(n, int(round(ts['end'] * SR)))
             rain_mask[a:b] = float(spec.get('envOptions', {}).get('stormIntensity', 0.8)) * 0.012
-    bed[:, 0] += rain_raw * rain_mask
-    bed[:, 1] += np.roll(rain_raw, 420) * rain_mask
+        elif env_name == 'elevator-shaft':
+            a, b = int(round(ts['start'] * SR)), min(n, int(round(ts['end'] * SR)))
+            shaft_mask[a:b] = float(spec.get('envOptions', {}).get('stormIntensity', 0.85)) * 0.022
+    bed[:, 0] += rain_raw * rain_mask + shaft_raw * shaft_mask
+    bed[:, 1] += np.roll(rain_raw, 420) * rain_mask + np.roll(shaft_raw, 280) * shaft_mask
 
     # Duck bed during speech
     control = np.zeros(n, dtype=np.float32)

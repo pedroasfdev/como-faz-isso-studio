@@ -55,6 +55,11 @@
       "id": "sky-runway",
       "file": "src/assets/environments/SkyRunway.tsx",
       "description": "Aproximação de pista de aeroporto na chuva com luzes PAPI/pista brilhando, nuvens de tempestade e silhueta de aeronave."
+    },
+    {
+      "id": "elevator-shaft",
+      "file": "src/assets/environments/ElevatorShaft.tsx",
+      "description": "Cabine de elevador em queda livre no poço com display digital despencando andares, faíscas metálicas, luz vermelha de emergência piscando e painel SOS."
     }
   ],
   "props": [
@@ -72,6 +77,16 @@
       "id": "runway-approach",
       "file": "src/assets/props/RunwayApproach.tsx",
       "description": "Diagrama lateral de rampa ILS (glideslope) com avião descendo automaticamente até o toque na pista e acionamento de freios."
+    },
+    {
+      "id": "elevator-brake",
+      "file": "src/assets/props/ElevatorBrakeDiagram.tsx",
+      "description": "Diagrama técnico do freio centrífugo Otis com múltiplos cabos de aço, sensor de velocidade e cunhas travando a cabine nos trilhos."
+    },
+    {
+      "id": "survival-posture",
+      "file": "src/assets/props/SurvivalPosture.tsx",
+      "description": "Comparativo visual ❌ Em pé/Pulando vs ✅ Deitado reto de costas no chão protegendo cabeça e distribuindo o impacto."
     },
     {
       "id": "warning-banner",

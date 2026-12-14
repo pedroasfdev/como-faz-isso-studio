@@ -29,12 +29,14 @@ export type PoseId =
 
 export type AccessoryId = 'headset' | 'pilot_cap' | 'helmet' | 'glasses' | 'lifejacket';
 
-export type EnvironmentId = 'storm-cockpit' | 'blueprint-grid' | 'sky-runway';
+export type EnvironmentId = 'storm-cockpit' | 'blueprint-grid' | 'sky-runway' | 'elevator-shaft';
 
 export type PropId =
   | 'radio-ptt'
   | 'autopilot-panel'
   | 'runway-approach'
+  | 'elevator-brake'
+  | 'survival-posture'
   | 'warning-banner'
   | 'step-card';
 
@@ -112,7 +114,7 @@ export type SceneSpec = {
 
 export type StepIconSpec = {
   id: string;
-  icon: 'alert' | 'radio' | 'radar' | 'autopilot' | 'landing';
+  icon: 'alert' | 'radio' | 'radar' | 'autopilot' | 'landing' | 'shield' | 'brake' | 'floor' | 'cable';
   label: string;
 };
 

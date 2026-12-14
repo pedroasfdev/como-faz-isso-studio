@@ -39,6 +39,40 @@ function MiniIcon({icon, color}: {icon: StepIconSpec['icon']; color: string}) {
       </g>
     );
   }
+  if (icon === 'shield') {
+    return (
+      <g stroke={color} strokeWidth={3.2} fill="none" strokeLinejoin="round">
+        <path d="M0 -16 L14 -10 V2 C14 10 7 15 0 18 C-7 15 -14 10 -14 2 V-10 Z" />
+      </g>
+    );
+  }
+  if (icon === 'brake') {
+    return (
+      <g stroke={color} strokeWidth={3.2} fill="none" strokeLinecap="round">
+        <line x1={-15} y1={-15} x2={-15} y2={15} />
+        <line x1={15} y1={-15} x2={15} y2={15} />
+        <path d="M-9 -6 L-2 0 L-9 6 M9 -6 L2 0 L9 6" />
+      </g>
+    );
+  }
+  if (icon === 'floor') {
+    return (
+      <g stroke={color} strokeWidth={3.2} fill="none" strokeLinecap="round">
+        <circle cx={-10} cy={-4} r={4.5} />
+        <line x1={-3} y1={-2} x2={14} y2={-2} />
+        <line x1={-16} y1={10} x2={16} y2={10} />
+      </g>
+    );
+  }
+  if (icon === 'cable') {
+    return (
+      <g stroke={color} strokeWidth={3.2} fill="none" strokeLinecap="round">
+        <line x1={-6} y1={-16} x2={-6} y2={16} />
+        <line x1={6} y1={-16} x2={6} y2={-2} />
+        <path d="M3 3 L9 9 M9 3 L3 9" />
+      </g>
+    );
+  }
   // landing
   return (
     <g stroke={color} strokeWidth={3.2} fill="none" strokeLinecap="round">

@@ -1,0 +1,13 @@
+{
+  "channelName": "COMO FAZ ISSO?",
+  "seriesTag": "SOBREVIVÊNCIA EXTREMA",
+  "closingTitle": "Você lembraria?",
+  "closingSubtitle": "Comenta o próximo “Como faz isso” que você quer ver aqui!",
+  "steps": [
+    {"id": "gancho", "icon": "cable", "label": "Queda"},
+    {"id": "mito", "icon": "alert", "label": "Não pule"},
+    {"id": "postura", "icon": "floor", "label": "Deite"},
+    {"id": "cabeca", "icon": "shield", "label": "Cabeça"},
+    {"id": "freio", "icon": "brake", "label": "Freio"}
+  ]
+}

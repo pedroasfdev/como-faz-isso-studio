@@ -1,0 +1,1972 @@
+{
+  "duration": 47.53333333333333,
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "gancho",
+      "start": 0.0,
+      "end": 6.6361,
+      "text": "O cabo arrebentou e o elevador começou a despencar. A maioria acha que pular no último segundo salva a vida, mas isso pode ser fatal."
+    },
+    {
+      "id": "mito",
+      "start": 6.6361,
+      "end": 15.7068,
+      "text": "Primeiro, você não sabe quando ele vai bater no fundo. Mesmo acertando o tempo, um pulo mal reduz a velocidade e ainda joga sua cabeça direto no teto."
+    },
+    {
+      "id": "postura",
+      "start": 15.7068,
+      "end": 24.8584,
+      "text": "Então faça o oposto. Deite reto de costas no centro do chão, ocupando a maior área possível. Isso espalha a força do impacto pelo corpo inteiro."
+    },
+    {
+      "id": "cabeca",
+      "start": 24.8584,
+      "end": 32.0247,
+      "text": "Use um braço atrás da cabeça como travesseiro e o outro cobrindo o rosto para se proteger de estilhaços do teto e das luminárias."
+    },
+    {
+      "id": "freio",
+      "start": 32.0247,
+      "end": 42.0831,
+      "text": "E a melhor notícia: elevadores modernos têm vários cabos de aço independentes e um freio mecânico centrífugo que trava a cabine nos trilhos automaticamente se passar da velocidade."
+    },
+    {
+      "id": "encerramento",
+      "start": 42.0831,
+      "end": 47.53333333333333,
+      "text": "Você lembraria de deitar na hora do susto? Comenta qual outro como faz isso você quer ver aqui."
+    }
+  ],
+  "words": [
+    {
+      "w": "O",
+      "s": 0.11,
+      "e": 0.1503,
+      "scene": "gancho"
+    },
+    {
+      "w": "cabo",
+      "s": 0.2012,
+      "e": 0.4153,
+      "scene": "gancho"
+    },
+    {
+      "w": "arrebentou",
+      "s": 0.4354,
+      "e": 0.8942,
+      "scene": "gancho"
+    },
+    {
+      "w": "e",
+      "s": 0.9144,
+      "e": 0.9346,
+      "scene": "gancho"
+    },
+    {
+      "w": "o",
+      "s": 0.9547,
+      "e": 0.9758,
+      "scene": "gancho"
+    },
+    {
+      "w": "elevador",
+      "s": 1.0065,
+      "e": 1.3319,
+      "scene": "gancho"
+    },
+    {
+      "w": "começou",
+      "s": 1.3828,
+      "e": 1.7293,
+      "scene": "gancho"
+    },
+    {
+      "w": "a",
+      "s": 1.7696,
+      "e": 1.7898,
+      "scene": "gancho"
+    },
+    {
+      "w": "despencar.",
+      "s": 1.831,
+      "e": 2.3609,
+      "scene": "gancho"
+    },
+    {
+      "w": "A",
+      "s": 2.6968,
+      "e": 2.7477,
+      "scene": "gancho"
+    },
+    {
+      "w": "maioria",
+      "s": 2.8082,
+      "e": 3.1346,
+      "scene": "gancho"
+    },
+    {
+      "w": "acha",
+      "s": 3.1547,
+      "e": 3.2977,
+      "scene": "gancho"
+    },
+    {
+      "w": "que",
+      "s": 3.3284,
+      "e": 3.3995,
+      "scene": "gancho"
+    },
+    {
+      "w": "pular",
+      "s": 3.4398,
+      "e": 3.6644,
+      "scene": "gancho"
+    },
+    {
+      "w": "no",
+      "s": 3.6951,
+      "e": 3.746,
+      "scene": "gancho"
+    },
+    {
+      "w": "último",
+      "s": 3.7863,
+      "e": 4.0407,
+      "scene": "gancho"
+    },
+    {
+      "w": "segundo",
+      "s": 4.0819,
+      "e": 4.3767,
+      "scene": "gancho"
+    },
+    {
+      "w": "salva",
+      "s": 4.4179,
+      "e": 4.6617,
+      "scene": "gancho"
+    },
+    {
+      "w": "a",
+      "s": 4.6828,
+      "e": 4.703,
+      "scene": "gancho"
+    },
+    {
+      "w": "vida,",
+      "s": 4.7539,
+      "e": 5.1407,
+      "scene": "gancho"
+    },
+    {
+      "w": "mas",
+      "s": 5.2933,
+      "e": 5.4363,
+      "scene": "gancho"
+    },
+    {
+      "w": "isso",
+      "s": 5.5179,
+      "e": 5.6503,
+      "scene": "gancho"
+    },
+    {
+      "w": "pode",
+      "s": 5.7012,
+      "e": 5.9047,
+      "scene": "gancho"
+    },
+    {
+      "w": "ser",
+      "s": 5.9354,
+      "e": 6.0267,
+      "scene": "gancho"
+    },
+    {
+      "w": "fatal.",
+      "s": 6.0679,
+      "e": 6.5161,
+      "scene": "gancho"
+    },
+    {
+      "w": "Primeiro,",
+      "s": 6.7263,
+      "e": 7.307,
+      "scene": "mito"
+    },
+    {
+      "w": "você",
+      "s": 7.4903,
+      "e": 7.6631,
+      "scene": "mito"
+    },
+    {
+      "w": "não",
+      "s": 7.714,
+      "e": 7.8158,
+      "scene": "mito"
+    },
+    {
+      "w": "sabe",
+      "s": 7.857,
+      "e": 8.1017,
+      "scene": "mito"
+    },
+    {
+      "w": "quando",
+      "s": 8.1526,
+      "e": 8.3763,
+      "scene": "mito"
+    },
+    {
+      "w": "ele",
+      "s": 8.4167,
+      "e": 8.5289,
+      "scene": "mito"
+    },
+    {
+      "w": "vai",
+      "s": 8.5596,
+      "e": 8.6517,
+      "scene": "mito"
+    },
+    {
+      "w": "bater",
+      "s": 8.6816,
+      "e": 8.9061,
+      "scene": "mito"
+    },
+    {
+      "w": "no",
+      "s": 8.9465,
+      "e": 9.0079,
+      "scene": "mito"
+    },
+    {
+      "w": "fundo.",
+      "s": 9.0693,
+      "e": 9.4658,
+      "scene": "mito"
+    },
+    {
+      "w": "Mesmo",
+      "s": 9.8526,
+      "e": 10.1175,
+      "scene": "mito"
+    },
+    {
+      "w": "acertando",
+      "s": 10.1386,
+      "e": 10.5052,
+      "scene": "mito"
+    },
+    {
+      "w": "o",
+      "s": 10.5254,
+      "e": 10.5456,
+      "scene": "mito"
+    },
+    {
+      "w": "tempo,",
+      "s": 10.5965,
+      "e": 11.0851,
+      "scene": "mito"
+    },
+    {
+      "w": "um",
+      "s": 11.2991,
+      "e": 11.3912,
+      "scene": "mito"
+    },
+    {
+      "w": "pulo",
+      "s": 11.4517,
+      "e": 11.7167,
+      "scene": "mito"
+    },
+    {
+      "w": "mal",
+      "s": 11.7877,
+      "e": 11.9816,
+      "scene": "mito"
+    },
+    {
+      "w": "reduz",
+      "s": 12.0324,
+      "e": 12.3886,
+      "scene": "mito"
+    },
+    {
+      "w": "a",
+      "s": 12.4298,
+      "e": 12.45,
+      "scene": "mito"
+    },
+    {
+      "w": "velocidade",
+      "s": 12.4807,
+      "e": 13.1324,
+      "scene": "mito"
+    },
+    {
+      "w": "e",
+      "s": 13.3465,
+      "e": 13.4991,
+      "scene": "mito"
+    },
+    {
+      "w": "ainda",
+      "s": 13.5395,
+      "e": 13.743,
+      "scene": "mito"
+    },
+    {
+      "w": "joga",
+      "s": 13.8044,
+      "e": 14.0491,
+      "scene": "mito"
+    },
+    {
+      "w": "sua",
+      "s": 14.0895,
+      "e": 14.2017,
+      "scene": "mito"
+    },
+    {
+      "w": "cabeça",
+      "s": 14.2324,
+      "e": 14.6088,
+      "scene": "mito"
+    },
+    {
+      "w": "direto",
+      "s": 14.6702,
+      "e": 15.057,
+      "scene": "mito"
+    },
+    {
+      "w": "no",
+      "s": 15.0982,
+      "e": 15.1588,
+      "scene": "mito"
+    },
+    {
+      "w": "teto.",
+      "s": 15.2096,
+      "e": 15.5868,
+      "scene": "mito"
+    },
+    {
+      "w": "Então",
+      "s": 15.8068,
+      "e": 16.1226,
+      "scene": "postura"
+    },
+    {
+      "w": "faça",
+      "s": 16.1735,
+      "e": 16.4586,
+      "scene": "postura"
+    },
+    {
+      "w": "o",
+      "s": 16.5305,
+      "e": 16.5507,
+      "scene": "postura"
+    },
+    {
+      "w": "oposto.",
+      "s": 16.591,
+      "e": 17.2331,
+      "scene": "postura"
+    },
+    {
+      "w": "Deite",
+      "s": 17.5691,
+      "e": 17.8849,
+      "scene": "postura"
+    },
+    {
+      "w": "reto",
+      "s": 17.9463,
+      "e": 18.1902,
+      "scene": "postura"
+    },
+    {
+      "w": "de",
+      "s": 18.2314,
+      "e": 18.2919,
+      "scene": "postura"
+    },
+    {
+      "w": "costas",
+      "s": 18.3533,
+      "e": 18.7402,
+      "scene": "postura"
+    },
+    {
+      "w": "no",
+      "s": 18.791,
+      "e": 18.8621,
+      "scene": "postura"
+    },
+    {
+      "w": "centro",
+      "s": 18.913,
+      "e": 19.2191,
+      "scene": "postura"
+    },
+    {
+      "w": "do",
+      "s": 19.2498,
+      "e": 19.3209,
+      "scene": "postura"
+    },
+    {
+      "w": "chão,",
+      "s": 19.3717,
+      "e": 19.6972,
+      "scene": "postura"
+    },
+    {
+      "w": "ocupando",
+      "s": 19.8507,
+      "e": 20.3393,
+      "scene": "postura"
+    },
+    {
+      "w": "a",
+      "s": 20.37,
+      "e": 20.3902,
+      "scene": "postura"
+    },
+    {
+      "w": "maior",
+      "s": 20.4516,
+      "e": 20.8077,
+      "scene": "postura"
+    },
+    {
+      "w": "área",
+      "s": 20.8586,
+      "e": 20.9805,
+      "scene": "postura"
+    },
+    {
+      "w": "possível.",
+      "s": 21.0217,
+      "e": 21.5919,
+      "scene": "postura"
+    },
+    {
+      "w": "Isso",
+      "s": 22.0402,
+      "e": 22.3147,
+      "scene": "postura"
+    },
+    {
+      "w": "espalha",
+      "s": 22.3454,
+      "e": 22.7016,
+      "scene": "postura"
+    },
+    {
+      "w": "a",
+      "s": 22.7524,
+      "e": 22.8033,
+      "scene": "postura"
+    },
+    {
+      "w": "força",
+      "s": 22.906,
+      "e": 23.2209,
+      "scene": "postura"
+    },
+    {
+      "w": "do",
+      "s": 23.2516,
+      "e": 23.313,
+      "scene": "postura"
+    },
+    {
+      "w": "impacto",
+      "s": 23.3533,
+      "e": 23.72,
+      "scene": "postura"
+    },
+    {
+      "w": "pelo",
+      "s": 23.7507,
+      "e": 23.934,
+      "scene": "postura"
+    },
+    {
+      "w": "corpo",
+      "s": 23.9753,
+      "e": 24.2393,
+      "scene": "postura"
+    },
+    {
+      "w": "inteiro.",
+      "s": 24.2805,
+      "e": 24.7384,
+      "scene": "postura"
+    },
+    {
+      "w": "Use",
+      "s": 24.9486,
+      "e": 25.1933,
+      "scene": "cabeca"
+    },
+    {
+      "w": "um",
+      "s": 25.224,
+      "e": 25.2749,
+      "scene": "cabeca"
+    },
+    {
+      "w": "braço",
+      "s": 25.3153,
+      "e": 25.6003,
+      "scene": "cabeca"
+    },
+    {
+      "w": "atrás",
+      "s": 25.631,
+      "e": 25.9363,
+      "scene": "cabeca"
+    },
+    {
+      "w": "da",
+      "s": 25.967,
+      "e": 26.0284,
+      "scene": "cabeca"
+    },
+    {
+      "w": "cabeça",
+      "s": 26.0688,
+      "e": 26.4354,
+      "scene": "cabeca"
+    },
+    {
+      "w": "como",
+      "s": 26.4767,
+      "e": 26.6389,
+      "scene": "cabeca"
+    },
+    {
+      "w": "travesseiro",
+      "s": 26.66,
+      "e": 27.2705,
+      "scene": "cabeca"
+    },
+    {
+      "w": "e",
+      "s": 27.4846,
+      "e": 27.5863,
+      "scene": "cabeca"
+    },
+    {
+      "w": "o",
+      "s": 27.6477,
+      "e": 27.6679,
+      "scene": "cabeca"
+    },
+    {
+      "w": "outro",
+      "s": 27.7091,
+      "e": 27.953,
+      "scene": "cabeca"
+    },
+    {
+      "w": "cobrindo",
+      "s": 27.9837,
+      "e": 28.3609,
+      "scene": "cabeca"
+    },
+    {
+      "w": "o",
+      "s": 28.3907,
+      "e": 28.4118,
+      "scene": "cabeca"
+    },
+    {
+      "w": "rosto",
+      "s": 28.4626,
+      "e": 28.7372,
+      "scene": "cabeca"
+    },
+    {
+      "w": "para",
+      "s": 28.7784,
+      "e": 28.9109,
+      "scene": "cabeca"
+    },
+    {
+      "w": "se",
+      "s": 28.9512,
+      "e": 29.0126,
+      "scene": "cabeca"
+    },
+    {
+      "w": "proteger",
+      "s": 29.053,
+      "e": 29.5214,
+      "scene": "cabeca"
+    },
+    {
+      "w": "de",
+      "s": 29.5828,
+      "e": 29.6433,
+      "scene": "cabeca"
+    },
+    {
+      "w": "estilhaços",
+      "s": 29.674,
+      "e": 30.1732,
+      "scene": "cabeca"
+    },
+    {
+      "w": "do",
+      "s": 30.2144,
+      "e": 30.2749,
+      "scene": "cabeca"
+    },
+    {
+      "w": "teto",
+      "s": 30.3468,
+      "e": 30.703,
+      "scene": "cabeca"
+    },
+    {
+      "w": "e",
+      "s": 30.8556,
+      "e": 30.9574,
+      "scene": "cabeca"
+    },
+    {
+      "w": "das",
+      "s": 31.0082,
+      "e": 31.1205,
+      "scene": "cabeca"
+    },
+    {
+      "w": "luminárias.",
+      "s": 31.1819,
+      "e": 31.9047,
+      "scene": "cabeca"
+    },
+    {
+      "w": "E",
+      "s": 32.1053,
+      "e": 32.186,
+      "scene": "freio"
+    },
+    {
+      "w": "a",
+      "s": 32.2272,
+      "e": 32.2474,
+      "scene": "freio"
+    },
+    {
+      "w": "melhor",
+      "s": 32.2886,
+      "e": 32.5017,
+      "scene": "freio"
+    },
+    {
+      "w": "notícia:",
+      "s": 32.543,
+      "e": 33.1026,
+      "scene": "freio"
+    },
+    {
+      "w": "elevadores",
+      "s": 33.286,
+      "e": 33.7754,
+      "scene": "freio"
+    },
+    {
+      "w": "modernos",
+      "s": 33.8263,
+      "e": 34.264,
+      "scene": "freio"
+    },
+    {
+      "w": "têm",
+      "s": 34.2947,
+      "e": 34.4272,
+      "scene": "freio"
+    },
+    {
+      "w": "vários",
+      "s": 34.4982,
+      "e": 34.7939,
+      "scene": "freio"
+    },
+    {
+      "w": "cabos",
+      "s": 34.8544,
+      "e": 35.1395,
+      "scene": "freio"
+    },
+    {
+      "w": "de",
+      "s": 35.1807,
+      "e": 35.2412,
+      "scene": "freio"
+    },
+    {
+      "w": "aço",
+      "s": 35.3026,
+      "e": 35.486,
+      "scene": "freio"
+    },
+    {
+      "w": "independentes",
+      "s": 35.5167,
+      "e": 36.2193,
+      "scene": "freio"
+    },
+    {
+      "w": "e",
+      "s": 36.464,
+      "e": 36.5754,
+      "scene": "freio"
+    },
+    {
+      "w": "um",
+      "s": 36.6263,
+      "e": 36.6772,
+      "scene": "freio"
+    },
+    {
+      "w": "freio",
+      "s": 36.7289,
+      "e": 36.9421,
+      "scene": "freio"
+    },
+    {
+      "w": "mecânico",
+      "s": 36.9833,
+      "e": 37.421,
+      "scene": "freio"
+    },
+    {
+      "w": "centrífugo",
+      "s": 37.4517,
+      "e": 38.0421,
+      "scene": "freio"
+    },
+    {
+      "w": "que",
+      "s": 38.0833,
+      "e": 38.1649,
+      "scene": "freio"
+    },
+    {
+      "w": "trava",
+      "s": 38.2158,
+      "e": 38.521,
+      "scene": "freio"
+    },
+    {
+      "w": "a",
+      "s": 38.5412,
+      "e": 38.5614,
+      "scene": "freio"
+    },
+    {
+      "w": "cabine",
+      "s": 38.5921,
+      "e": 39.0605,
+      "scene": "freio"
+    },
+    {
+      "w": "nos",
+      "s": 39.2439,
+      "e": 39.4175,
+      "scene": "freio"
+    },
+    {
+      "w": "trilhos",
+      "s": 39.4684,
+      "e": 39.7842,
+      "scene": "freio"
+    },
+    {
+      "w": "automaticamente",
+      "s": 39.886,
+      "e": 40.6596,
+      "scene": "freio"
+    },
+    {
+      "w": "se",
+      "s": 40.7105,
+      "e": 40.7921,
+      "scene": "freio"
+    },
+    {
+      "w": "passar",
+      "s": 40.8324,
+      "e": 41.1482,
+      "scene": "freio"
+    },
+    {
+      "w": "da",
+      "s": 41.1895,
+      "e": 41.2403,
+      "scene": "freio"
+    },
+    {
+      "w": "velocidade.",
+      "s": 41.271,
+      "e": 41.9632,
+      "scene": "freio"
+    },
+    {
+      "w": "Você",
+      "s": 42.1831,
+      "e": 42.4077,
+      "scene": "encerramento"
+    },
+    {
+      "w": "lembraria",
+      "s": 42.4586,
+      "e": 42.8252,
+      "scene": "encerramento"
+    },
+    {
+      "w": "de",
+      "s": 42.8656,
+      "e": 42.9165,
+      "scene": "encerramento"
+    },
+    {
+      "w": "deitar",
+      "s": 42.9577,
+      "e": 43.2323,
+      "scene": "encerramento"
+    },
+    {
+      "w": "na",
+      "s": 43.2735,
+      "e": 43.3244,
+      "scene": "encerramento"
+    },
+    {
+      "w": "hora",
+      "s": 43.3647,
+      "e": 43.4875,
+      "scene": "encerramento"
+    },
+    {
+      "w": "do",
+      "s": 43.5279,
+      "e": 43.5989,
+      "scene": "encerramento"
+    },
+    {
+      "w": "susto?",
+      "s": 43.6498,
+      "e": 44.1595,
+      "scene": "encerramento"
+    },
+    {
+      "w": "Comenta",
+      "s": 44.5463,
+      "e": 44.984,
+      "scene": "encerramento"
+    },
+    {
+      "w": "qual",
+      "s": 45.0252,
+      "e": 45.1577,
+      "scene": "encerramento"
+    },
+    {
+      "w": "outro",
+      "s": 45.2182,
+      "e": 45.4726,
+      "scene": "encerramento"
+    },
+    {
+      "w": "como",
+      "s": 45.4937,
+      "e": 45.6665,
+      "scene": "encerramento"
+    },
+    {
+      "w": "faz",
+      "s": 45.7068,
+      "e": 45.9112,
+      "scene": "encerramento"
+    },
+    {
+      "w": "isso",
+      "s": 46.013,
+      "e": 46.1858,
+      "scene": "encerramento"
+    },
+    {
+      "w": "você",
+      "s": 46.227,
+      "e": 46.3998,
+      "scene": "encerramento"
+    },
+    {
+      "w": "quer",
+      "s": 46.4507,
+      "e": 46.5428,
+      "scene": "encerramento"
+    },
+    {
+      "w": "ver",
+      "s": 46.5831,
+      "e": 46.7051,
+      "scene": "encerramento"
+    },
+    {
+      "w": "aqui.",
+      "s": 46.7463,
+      "e": 47.0621,
+      "scene": "encerramento"
+    }
+  ],
+  "captions": [
+    {
+      "text": "O cabo arrebentou e",
+      "start": 0.11,
+      "end": 0.9397,
+      "words": [
+        {
+          "w": "O",
+          "s": 0.11,
+          "e": 0.1503
+        },
+        {
+          "w": "cabo",
+          "s": 0.2012,
+          "e": 0.4153
+        },
+        {
+          "w": "arrebentou",
+          "s": 0.4354,
+          "e": 0.8942
+        },
+        {
+          "w": "e",
+          "s": 0.9144,
+          "e": 0.9346
+        }
+      ]
+    },
+    {
+      "text": "o elevador começou a",
+      "start": 0.9547,
+      "end": 1.816,
+      "words": [
+        {
+          "w": "o",
+          "s": 0.9547,
+          "e": 0.9758
+        },
+        {
+          "w": "elevador",
+          "s": 1.0065,
+          "e": 1.3319
+        },
+        {
+          "w": "começou",
+          "s": 1.3828,
+          "e": 1.7293
+        },
+        {
+          "w": "a",
+          "s": 1.7696,
+          "e": 1.7898
+        }
+      ]
+    },
+    {
+      "text": "despencar. A maioria acha",
+      "start": 1.831,
+      "end": 3.3134,
+      "words": [
+        {
+          "w": "despencar.",
+          "s": 1.831,
+          "e": 2.3609
+        },
+        {
+          "w": "A",
+          "s": 2.6968,
+          "e": 2.7477
+        },
+        {
+          "w": "maioria",
+          "s": 2.8082,
+          "e": 3.1346
+        },
+        {
+          "w": "acha",
+          "s": 3.1547,
+          "e": 3.2977
+        }
+      ]
+    },
+    {
+      "text": "que pular no último",
+      "start": 3.3284,
+      "end": 4.0669,
+      "words": [
+        {
+          "w": "que",
+          "s": 3.3284,
+          "e": 3.3995
+        },
+        {
+          "w": "pular",
+          "s": 3.4398,
+          "e": 3.6644
+        },
+        {
+          "w": "no",
+          "s": 3.6951,
+          "e": 3.746
+        },
+        {
+          "w": "último",
+          "s": 3.7863,
+          "e": 4.0407
+        }
+      ]
+    },
+    {
+      "text": "segundo salva a vida,",
+      "start": 4.0819,
+      "end": 5.2107,
+      "words": [
+        {
+          "w": "segundo",
+          "s": 4.0819,
+          "e": 4.3767
+        },
+        {
+          "w": "salva",
+          "s": 4.4179,
+          "e": 4.6617
+        },
+        {
+          "w": "a",
+          "s": 4.6828,
+          "e": 4.703
+        },
+        {
+          "w": "vida,",
+          "s": 4.7539,
+          "e": 5.1407
+        }
+      ]
+    },
+    {
+      "text": "mas isso pode ser",
+      "start": 5.2933,
+      "end": 6.0529,
+      "words": [
+        {
+          "w": "mas",
+          "s": 5.2933,
+          "e": 5.4363
+        },
+        {
+          "w": "isso",
+          "s": 5.5179,
+          "e": 5.6503
+        },
+        {
+          "w": "pode",
+          "s": 5.7012,
+          "e": 5.9047
+        },
+        {
+          "w": "ser",
+          "s": 5.9354,
+          "e": 6.0267
+        }
+      ]
+    },
+    {
+      "text": "fatal.",
+      "start": 6.0679,
+      "end": 6.5861,
+      "words": [
+        {
+          "w": "fatal.",
+          "s": 6.0679,
+          "e": 6.5161
+        }
+      ]
+    },
+    {
+      "text": "Primeiro, você não sabe",
+      "start": 6.7263,
+      "end": 8.1376,
+      "words": [
+        {
+          "w": "Primeiro,",
+          "s": 6.7263,
+          "e": 7.307
+        },
+        {
+          "w": "você",
+          "s": 7.4903,
+          "e": 7.6631
+        },
+        {
+          "w": "não",
+          "s": 7.714,
+          "e": 7.8158
+        },
+        {
+          "w": "sabe",
+          "s": 7.857,
+          "e": 8.1017
+        }
+      ]
+    },
+    {
+      "text": "quando ele vai bater",
+      "start": 8.1526,
+      "end": 8.9315,
+      "words": [
+        {
+          "w": "quando",
+          "s": 8.1526,
+          "e": 8.3763
+        },
+        {
+          "w": "ele",
+          "s": 8.4167,
+          "e": 8.5289
+        },
+        {
+          "w": "vai",
+          "s": 8.5596,
+          "e": 8.6517
+        },
+        {
+          "w": "bater",
+          "s": 8.6816,
+          "e": 8.9061
+        }
+      ]
+    },
+    {
+      "text": "no fundo.",
+      "start": 8.9465,
+      "end": 9.5358,
+      "words": [
+        {
+          "w": "no",
+          "s": 8.9465,
+          "e": 9.0079
+        },
+        {
+          "w": "fundo.",
+          "s": 9.0693,
+          "e": 9.4658
+        }
+      ]
+    },
+    {
+      "text": "Mesmo acertando o tempo,",
+      "start": 9.8526,
+      "end": 11.1551,
+      "words": [
+        {
+          "w": "Mesmo",
+          "s": 9.8526,
+          "e": 10.1175
+        },
+        {
+          "w": "acertando",
+          "s": 10.1386,
+          "e": 10.5052
+        },
+        {
+          "w": "o",
+          "s": 10.5254,
+          "e": 10.5456
+        },
+        {
+          "w": "tempo,",
+          "s": 10.5965,
+          "e": 11.0851
+        }
+      ]
+    },
+    {
+      "text": "um pulo mal reduz",
+      "start": 11.2991,
+      "end": 12.4148,
+      "words": [
+        {
+          "w": "um",
+          "s": 11.2991,
+          "e": 11.3912
+        },
+        {
+          "w": "pulo",
+          "s": 11.4517,
+          "e": 11.7167
+        },
+        {
+          "w": "mal",
+          "s": 11.7877,
+          "e": 11.9816
+        },
+        {
+          "w": "reduz",
+          "s": 12.0324,
+          "e": 12.3886
+        }
+      ]
+    },
+    {
+      "text": "a velocidade e ainda",
+      "start": 12.4298,
+      "end": 13.7894,
+      "words": [
+        {
+          "w": "a",
+          "s": 12.4298,
+          "e": 12.45
+        },
+        {
+          "w": "velocidade",
+          "s": 12.4807,
+          "e": 13.1324
+        },
+        {
+          "w": "e",
+          "s": 13.3465,
+          "e": 13.4991
+        },
+        {
+          "w": "ainda",
+          "s": 13.5395,
+          "e": 13.743
+        }
+      ]
+    },
+    {
+      "text": "joga sua cabeça direto",
+      "start": 13.8044,
+      "end": 15.0832,
+      "words": [
+        {
+          "w": "joga",
+          "s": 13.8044,
+          "e": 14.0491
+        },
+        {
+          "w": "sua",
+          "s": 14.0895,
+          "e": 14.2017
+        },
+        {
+          "w": "cabeça",
+          "s": 14.2324,
+          "e": 14.6088
+        },
+        {
+          "w": "direto",
+          "s": 14.6702,
+          "e": 15.057
+        }
+      ]
+    },
+    {
+      "text": "no teto.",
+      "start": 15.0982,
+      "end": 15.6568,
+      "words": [
+        {
+          "w": "no",
+          "s": 15.0982,
+          "e": 15.1588
+        },
+        {
+          "w": "teto.",
+          "s": 15.2096,
+          "e": 15.5868
+        }
+      ]
+    },
+    {
+      "text": "Então faça o oposto.",
+      "start": 15.8068,
+      "end": 17.3031,
+      "words": [
+        {
+          "w": "Então",
+          "s": 15.8068,
+          "e": 16.1226
+        },
+        {
+          "w": "faça",
+          "s": 16.1735,
+          "e": 16.4586
+        },
+        {
+          "w": "o",
+          "s": 16.5305,
+          "e": 16.5507
+        },
+        {
+          "w": "oposto.",
+          "s": 16.591,
+          "e": 17.2331
+        }
+      ]
+    },
+    {
+      "text": "Deite reto de costas",
+      "start": 17.5691,
+      "end": 18.776,
+      "words": [
+        {
+          "w": "Deite",
+          "s": 17.5691,
+          "e": 17.8849
+        },
+        {
+          "w": "reto",
+          "s": 17.9463,
+          "e": 18.1902
+        },
+        {
+          "w": "de",
+          "s": 18.2314,
+          "e": 18.2919
+        },
+        {
+          "w": "costas",
+          "s": 18.3533,
+          "e": 18.7402
+        }
+      ]
+    },
+    {
+      "text": "no centro do chão,",
+      "start": 18.791,
+      "end": 19.7672,
+      "words": [
+        {
+          "w": "no",
+          "s": 18.791,
+          "e": 18.8621
+        },
+        {
+          "w": "centro",
+          "s": 18.913,
+          "e": 19.2191
+        },
+        {
+          "w": "do",
+          "s": 19.2498,
+          "e": 19.3209
+        },
+        {
+          "w": "chão,",
+          "s": 19.3717,
+          "e": 19.6972
+        }
+      ]
+    },
+    {
+      "text": "ocupando a maior área",
+      "start": 19.8507,
+      "end": 21.0067,
+      "words": [
+        {
+          "w": "ocupando",
+          "s": 19.8507,
+          "e": 20.3393
+        },
+        {
+          "w": "a",
+          "s": 20.37,
+          "e": 20.3902
+        },
+        {
+          "w": "maior",
+          "s": 20.4516,
+          "e": 20.8077
+        },
+        {
+          "w": "área",
+          "s": 20.8586,
+          "e": 20.9805
+        }
+      ]
+    },
+    {
+      "text": "possível. Isso espalha a",
+      "start": 21.0217,
+      "end": 22.8733,
+      "words": [
+        {
+          "w": "possível.",
+          "s": 21.0217,
+          "e": 21.5919
+        },
+        {
+          "w": "Isso",
+          "s": 22.0402,
+          "e": 22.3147
+        },
+        {
+          "w": "espalha",
+          "s": 22.3454,
+          "e": 22.7016
+        },
+        {
+          "w": "a",
+          "s": 22.7524,
+          "e": 22.8033
+        }
+      ]
+    },
+    {
+      "text": "força do impacto pelo",
+      "start": 22.906,
+      "end": 23.9603,
+      "words": [
+        {
+          "w": "força",
+          "s": 22.906,
+          "e": 23.2209
+        },
+        {
+          "w": "do",
+          "s": 23.2516,
+          "e": 23.313
+        },
+        {
+          "w": "impacto",
+          "s": 23.3533,
+          "e": 23.72
+        },
+        {
+          "w": "pelo",
+          "s": 23.7507,
+          "e": 23.934
+        }
+      ]
+    },
+    {
+      "text": "corpo inteiro.",
+      "start": 23.9753,
+      "end": 24.8084,
+      "words": [
+        {
+          "w": "corpo",
+          "s": 23.9753,
+          "e": 24.2393
+        },
+        {
+          "w": "inteiro.",
+          "s": 24.2805,
+          "e": 24.7384
+        }
+      ]
+    },
+    {
+      "text": "Use um braço atrás",
+      "start": 24.9486,
+      "end": 25.952,
+      "words": [
+        {
+          "w": "Use",
+          "s": 24.9486,
+          "e": 25.1933
+        },
+        {
+          "w": "um",
+          "s": 25.224,
+          "e": 25.2749
+        },
+        {
+          "w": "braço",
+          "s": 25.3153,
+          "e": 25.6003
+        },
+        {
+          "w": "atrás",
+          "s": 25.631,
+          "e": 25.9363
+        }
+      ]
+    },
+    {
+      "text": "da cabeça como travesseiro",
+      "start": 25.967,
+      "end": 27.3405,
+      "words": [
+        {
+          "w": "da",
+          "s": 25.967,
+          "e": 26.0284
+        },
+        {
+          "w": "cabeça",
+          "s": 26.0688,
+          "e": 26.4354
+        },
+        {
+          "w": "como",
+          "s": 26.4767,
+          "e": 26.6389
+        },
+        {
+          "w": "travesseiro",
+          "s": 26.66,
+          "e": 27.2705
+        }
+      ]
+    },
+    {
+      "text": "e o outro cobrindo",
+      "start": 27.4846,
+      "end": 28.3757,
+      "words": [
+        {
+          "w": "e",
+          "s": 27.4846,
+          "e": 27.5863
+        },
+        {
+          "w": "o",
+          "s": 27.6477,
+          "e": 27.6679
+        },
+        {
+          "w": "outro",
+          "s": 27.7091,
+          "e": 27.953
+        },
+        {
+          "w": "cobrindo",
+          "s": 27.9837,
+          "e": 28.3609
+        }
+      ]
+    },
+    {
+      "text": "o rosto para se",
+      "start": 28.3907,
+      "end": 29.038,
+      "words": [
+        {
+          "w": "o",
+          "s": 28.3907,
+          "e": 28.4118
+        },
+        {
+          "w": "rosto",
+          "s": 28.4626,
+          "e": 28.7372
+        },
+        {
+          "w": "para",
+          "s": 28.7784,
+          "e": 28.9109
+        },
+        {
+          "w": "se",
+          "s": 28.9512,
+          "e": 29.0126
+        }
+      ]
+    },
+    {
+      "text": "proteger de estilhaços do",
+      "start": 29.053,
+      "end": 30.3318,
+      "words": [
+        {
+          "w": "proteger",
+          "s": 29.053,
+          "e": 29.5214
+        },
+        {
+          "w": "de",
+          "s": 29.5828,
+          "e": 29.6433
+        },
+        {
+          "w": "estilhaços",
+          "s": 29.674,
+          "e": 30.1732
+        },
+        {
+          "w": "do",
+          "s": 30.2144,
+          "e": 30.2749
+        }
+      ]
+    },
+    {
+      "text": "teto e das luminárias.",
+      "start": 30.3468,
+      "end": 31.9747,
+      "words": [
+        {
+          "w": "teto",
+          "s": 30.3468,
+          "e": 30.703
+        },
+        {
+          "w": "e",
+          "s": 30.8556,
+          "e": 30.9574
+        },
+        {
+          "w": "das",
+          "s": 31.0082,
+          "e": 31.1205
+        },
+        {
+          "w": "luminárias.",
+          "s": 31.1819,
+          "e": 31.9047
+        }
+      ]
+    },
+    {
+      "text": "E a melhor notícia:",
+      "start": 32.1053,
+      "end": 33.1726,
+      "words": [
+        {
+          "w": "E",
+          "s": 32.1053,
+          "e": 32.186
+        },
+        {
+          "w": "a",
+          "s": 32.2272,
+          "e": 32.2474
+        },
+        {
+          "w": "melhor",
+          "s": 32.2886,
+          "e": 32.5017
+        },
+        {
+          "w": "notícia:",
+          "s": 32.543,
+          "e": 33.1026
+        }
+      ]
+    },
+    {
+      "text": "elevadores modernos têm",
+      "start": 33.286,
+      "end": 34.4832,
+      "words": [
+        {
+          "w": "elevadores",
+          "s": 33.286,
+          "e": 33.7754
+        },
+        {
+          "w": "modernos",
+          "s": 33.8263,
+          "e": 34.264
+        },
+        {
+          "w": "têm",
+          "s": 34.2947,
+          "e": 34.4272
+        }
+      ]
+    },
+    {
+      "text": "vários cabos de aço",
+      "start": 34.4982,
+      "end": 35.5017,
+      "words": [
+        {
+          "w": "vários",
+          "s": 34.4982,
+          "e": 34.7939
+        },
+        {
+          "w": "cabos",
+          "s": 34.8544,
+          "e": 35.1395
+        },
+        {
+          "w": "de",
+          "s": 35.1807,
+          "e": 35.2412
+        },
+        {
+          "w": "aço",
+          "s": 35.3026,
+          "e": 35.486
+        }
+      ]
+    },
+    {
+      "text": "independentes e um freio",
+      "start": 35.5167,
+      "end": 36.9683,
+      "words": [
+        {
+          "w": "independentes",
+          "s": 35.5167,
+          "e": 36.2193
+        },
+        {
+          "w": "e",
+          "s": 36.464,
+          "e": 36.5754
+        },
+        {
+          "w": "um",
+          "s": 36.6263,
+          "e": 36.6772
+        },
+        {
+          "w": "freio",
+          "s": 36.7289,
+          "e": 36.9421
+        }
+      ]
+    },
+    {
+      "text": "mecânico centrífugo que",
+      "start": 36.9833,
+      "end": 38.2008,
+      "words": [
+        {
+          "w": "mecânico",
+          "s": 36.9833,
+          "e": 37.421
+        },
+        {
+          "w": "centrífugo",
+          "s": 37.4517,
+          "e": 38.0421
+        },
+        {
+          "w": "que",
+          "s": 38.0833,
+          "e": 38.1649
+        }
+      ]
+    },
+    {
+      "text": "trava a cabine nos",
+      "start": 38.2158,
+      "end": 39.4534,
+      "words": [
+        {
+          "w": "trava",
+          "s": 38.2158,
+          "e": 38.521
+        },
+        {
+          "w": "a",
+          "s": 38.5412,
+          "e": 38.5614
+        },
+        {
+          "w": "cabine",
+          "s": 38.5921,
+          "e": 39.0605
+        },
+        {
+          "w": "nos",
+          "s": 39.2439,
+          "e": 39.4175
+        }
+      ]
+    },
+    {
+      "text": "trilhos automaticamente se",
+      "start": 39.4684,
+      "end": 40.8174,
+      "words": [
+        {
+          "w": "trilhos",
+          "s": 39.4684,
+          "e": 39.7842
+        },
+        {
+          "w": "automaticamente",
+          "s": 39.886,
+          "e": 40.6596
+        },
+        {
+          "w": "se",
+          "s": 40.7105,
+          "e": 40.7921
+        }
+      ]
+    },
+    {
+      "text": "passar da velocidade.",
+      "start": 40.8324,
+      "end": 42.0332,
+      "words": [
+        {
+          "w": "passar",
+          "s": 40.8324,
+          "e": 41.1482
+        },
+        {
+          "w": "da",
+          "s": 41.1895,
+          "e": 41.2403
+        },
+        {
+          "w": "velocidade.",
+          "s": 41.271,
+          "e": 41.9632
+        }
+      ]
+    },
+    {
+      "text": "Você lembraria de deitar",
+      "start": 42.1831,
+      "end": 43.2585,
+      "words": [
+        {
+          "w": "Você",
+          "s": 42.1831,
+          "e": 42.4077
+        },
+        {
+          "w": "lembraria",
+          "s": 42.4586,
+          "e": 42.8252
+        },
+        {
+          "w": "de",
+          "s": 42.8656,
+          "e": 42.9165
+        },
+        {
+          "w": "deitar",
+          "s": 42.9577,
+          "e": 43.2323
+        }
+      ]
+    },
+    {
+      "text": "na hora do susto?",
+      "start": 43.2735,
+      "end": 44.2295,
+      "words": [
+        {
+          "w": "na",
+          "s": 43.2735,
+          "e": 43.3244
+        },
+        {
+          "w": "hora",
+          "s": 43.3647,
+          "e": 43.4875
+        },
+        {
+          "w": "do",
+          "s": 43.5279,
+          "e": 43.5989
+        },
+        {
+          "w": "susto?",
+          "s": 43.6498,
+          "e": 44.1595
+        }
+      ]
+    },
+    {
+      "text": "Comenta qual outro como",
+      "start": 44.5463,
+      "end": 45.6918,
+      "words": [
+        {
+          "w": "Comenta",
+          "s": 44.5463,
+          "e": 44.984
+        },
+        {
+          "w": "qual",
+          "s": 45.0252,
+          "e": 45.1577
+        },
+        {
+          "w": "outro",
+          "s": 45.2182,
+          "e": 45.4726
+        },
+        {
+          "w": "como",
+          "s": 45.4937,
+          "e": 45.6665
+        }
+      ]
+    },
+    {
+      "text": "faz isso você quer",
+      "start": 45.7068,
+      "end": 46.5681,
+      "words": [
+        {
+          "w": "faz",
+          "s": 45.7068,
+          "e": 45.9112
+        },
+        {
+          "w": "isso",
+          "s": 46.013,
+          "e": 46.1858
+        },
+        {
+          "w": "você",
+          "s": 46.227,
+          "e": 46.3998
+        },
+        {
+          "w": "quer",
+          "s": 46.4507,
+          "e": 46.5428
+        }
+      ]
+    },
+    {
+      "text": "ver aqui.",
+      "start": 46.5831,
+      "end": 47.1321,
+      "words": [
+        {
+          "w": "ver",
+          "s": 46.5831,
+          "e": 46.7051
+        },
+        {
+          "w": "aqui.",
+          "s": 46.7463,
+          "e": 47.0621
+        }
+      ]
+    }
+  ]
+}

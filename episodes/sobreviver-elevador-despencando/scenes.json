@@ -1,0 +1,228 @@
+[
+  {
+    "id": "gancho",
+    "stepIndex": 0,
+    "environment": "elevator-shaft",
+    "envOptions": {
+      "stormIntensity": 1
+    },
+    "badge": "EMERGÊNCIA · QUEDA LIVRE",
+    "badgeTone": "red",
+    "headline": ["ELEVADOR DESPENCOU.", "PULAR SALVA?"],
+    "accent": "red",
+    "camera": {
+      "fromScale": 1.0,
+      "toScale": 1.11,
+      "fromY": 0,
+      "toY": -30,
+      "shake": 6
+    },
+    "characters": [
+      {
+        "expression": "shocked",
+        "pose": "hands_up_panic",
+        "x": 510,
+        "y": 1090,
+        "scale": 1.52,
+        "shirtColor": "#2f7cf6",
+        "particles": ["exclamation", "sweat"]
+      }
+    ],
+    "sfx": [
+      {"fallback": 0.06, "kind": "alarm"}
+    ],
+    "review": true
+  },
+  {
+    "id": "mito",
+    "stepIndex": 1,
+    "environment": "blueprint-grid",
+    "badge": "MITO FATAL",
+    "badgeTone": "red",
+    "headline": ["NÃO PULE NEM", "FIQUE EM PÉ"],
+    "accent": "red",
+    "camera": {
+      "fromScale": 0.98,
+      "toScale": 1.07,
+      "fromX": -14,
+      "toX": 14
+    },
+    "props": [
+      {
+        "kind": "warning-banner",
+        "x": 540,
+        "y": 725,
+        "scale": 1,
+        "data": {
+          "tone": "red",
+          "title": "NÃO PULE NO FINAL!",
+          "subtitle": "Reduz quase nada da queda e joga sua cabeça no teto."
+        }
+      }
+    ],
+    "characters": [
+      {
+        "expression": "worried",
+        "pose": "shrug",
+        "x": 540,
+        "y": 1125,
+        "scale": 1.42,
+        "shirtColor": "#2f7cf6",
+        "particles": ["question"],
+        "cueExpression": {"word": "teto", "fallback": 0.72, "to": "skeptical"},
+        "cuePose": {"word": "teto", "fallback": 0.72, "to": "pointing_left"}
+      }
+    ],
+    "callouts": [
+      {
+        "label": "QUEDA > 80 KM/H",
+        "sublabel": "Pulo só tira ~4 km/h",
+        "x": 760,
+        "y": 955,
+        "targetX": 650,
+        "targetY": 805,
+        "tone": "yellow",
+        "cue": {"word": "velocidade", "fallback": 0.55}
+      }
+    ],
+    "sfx": [
+      {"atWord": "teto", "fallback": 0.78, "kind": "touchdown"}
+    ]
+  },
+  {
+    "id": "postura",
+    "stepIndex": 2,
+    "environment": "blueprint-grid",
+    "badge": "PASSO 1 · POSTURA",
+    "badgeTone": "lime",
+    "headline": ["DEITE RETO DE COSTAS", "NO CHÃO"],
+    "accent": "lime",
+    "camera": {
+      "fromScale": 1.0,
+      "toScale": 1.06,
+      "fromY": 10,
+      "toY": -12
+    },
+    "props": [
+      {
+        "kind": "survival-posture",
+        "x": 540,
+        "y": 760,
+        "scale": 1.0
+      }
+    ],
+    "characters": [
+      {
+        "expression": "determined",
+        "pose": "eureka",
+        "x": 540,
+        "y": 1190,
+        "scale": 1.3,
+        "shirtColor": "#2f7cf6",
+        "particles": ["check"]
+      }
+    ],
+    "sfx": [
+      {"atWord": "costas", "fallback": 0.28, "kind": "check"}
+    ]
+  },
+  {
+    "id": "cabeca",
+    "stepIndex": 3,
+    "environment": "elevator-shaft",
+    "envOptions": {
+      "stormIntensity": 0.85
+    },
+    "badge": "PASSO 2 · PROTEÇÃO",
+    "badgeTone": "yellow",
+    "headline": ["PROTEJA CABEÇA", "E ROSTO"],
+    "accent": "yellow",
+    "camera": {
+      "fromScale": 1.02,
+      "toScale": 1.09,
+      "fromY": 0,
+      "toY": -25,
+      "shake": 3.5
+    },
+    "props": [
+      {
+        "kind": "step-card",
+        "x": 540,
+        "y": 845,
+        "scale": 0.96,
+        "data": {
+          "tone": "yellow",
+          "title": "BRAÇOS NA NUCA E ROSTO",
+          "subtitle": "Amortece a cabeça e bloqueia estilhaços do teto."
+        }
+      }
+    ],
+    "characters": [
+      {
+        "expression": "sweating",
+        "pose": "hands_up_panic",
+        "x": 540,
+        "y": 1145,
+        "scale": 1.38,
+        "shirtColor": "#2f7cf6",
+        "cueExpression": {"word": "rosto", "fallback": 0.52, "to": "determined"},
+        "cuePose": {"word": "rosto", "fallback": 0.52, "to": "pointing_right"}
+      }
+    ],
+    "sfx": [
+      {"atWord": "estilhacos", "fallback": 0.72, "kind": "click"}
+    ]
+  },
+  {
+    "id": "freio",
+    "stepIndex": 4,
+    "environment": "blueprint-grid",
+    "badge": "PASSO 3 · SEGURANÇA REAL",
+    "badgeTone": "cyan",
+    "headline": ["O FREIO TRAVA", "SOZINHO"],
+    "accent": "cyan",
+    "camera": {
+      "fromScale": 1.0,
+      "toScale": 1.07,
+      "fromY": 12,
+      "toY": -16
+    },
+    "props": [
+      {
+        "kind": "elevator-brake",
+        "x": 540,
+        "y": 745,
+        "scale": 0.98
+      }
+    ],
+    "characters": [
+      {
+        "expression": "curious",
+        "pose": "pointing_right",
+        "x": 240,
+        "y": 1185,
+        "scale": 1.32,
+        "shirtColor": "#2f7cf6",
+        "cueExpression": {"word": "trava", "fallback": 0.62, "to": "proud"},
+        "cuePose": {"word": "trava", "fallback": 0.62, "to": "eureka"},
+        "particles": ["check"]
+      }
+    ],
+    "callouts": [
+      {
+        "label": "TRAVA MECÂNICA",
+        "sublabel": "Funciona sem energia",
+        "x": 745,
+        "y": 1145,
+        "targetX": 718,
+        "targetY": 868,
+        "tone": "lime",
+        "cue": {"word": "trava", "fallback": 0.62}
+      }
+    ],
+    "sfx": [
+      {"atWord": "trava", "fallback": 0.62, "kind": "touchdown"},
+      {"atWord": "automaticamente", "fallback": 0.82, "kind": "check"}
+    ]
+  }
+]
