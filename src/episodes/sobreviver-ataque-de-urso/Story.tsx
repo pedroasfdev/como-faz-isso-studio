@@ -337,49 +337,55 @@ function ArcticTundra({time, showCabin = false}: {time: number; showCabin?: bool
 }
 
 /**
- * Pop-up cinematográfico compacto de 1-3 palavras (sem cara de slide!).
+ * Título cinematográfico gigante de altíssima legibilidade no celular (sem caixa amarela feia nem texto borrado).
  */
 function PunchStamp({
-  text,
-  y = 285,
-  bg = '#dc2626',
-  color = '#ffffff',
-  rotate = -3,
+  top,
+  bottom,
+  y = 245,
+  accent = '#facc15',
   scale = 1,
 }: {
-  text: string;
+  top: string;
+  bottom?: string;
   y?: number;
-  bg?: string;
-  color?: string;
-  rotate?: number;
+  accent?: string;
   scale?: number;
 }) {
   return (
-    <g transform={`translate(540 ${y}) rotate(${rotate}) scale(${scale})`}>
-      <rect
-        x={-410}
-        y={-52}
-        width={820}
-        height={104}
-        rx={22}
-        fill={bg}
-        stroke={INK}
-        strokeWidth={7}
-      />
+    <g transform={`translate(540 ${y}) scale(${scale})`}>
       <text
         x={0}
-        y={19}
-        fill={color}
-        stroke={INK}
-        strokeWidth={4}
+        y={0}
+        fill="#ffffff"
+        stroke="#090d16"
+        strokeWidth={16}
+        strokeLinejoin="round"
         paintOrder="stroke"
-        fontSize={56}
+        fontSize={88}
         fontFamily="StudioTitle, sans-serif"
         fontWeight="900"
         textAnchor="middle"
       >
-        {text}
+        {top}
       </text>
+      {bottom && (
+        <text
+          x={0}
+          y={94}
+          fill={accent}
+          stroke="#090d16"
+          strokeWidth={16}
+          strokeLinejoin="round"
+          paintOrder="stroke"
+          fontSize={96}
+          fontFamily="StudioTitle, sans-serif"
+          fontWeight="900"
+          textAnchor="middle"
+        >
+          {bottom}
+        </text>
+      )}
     </g>
   );
 }
@@ -391,42 +397,42 @@ export function BearSurvivalStory({time, frame, chapterId, sceneTime, sceneDurat
     spring({frame: Math.max(0, Math.round((sceneTime - delaySec) * fps)), fps, config: {damping: 12, stiffness: 210}});
 
   // =========================================================================
-  // CAPÍTULO 1: GANCHO (2 planos rápidos: shadow-boxing vs sombra + close-up)
+  // CAPÍTULO 1: GANCHO (2 planos rápidos: urso real atrás + extreme close-up)
   // =========================================================================
   if (chapterId === 'gancho') {
     if (p < 0.48) {
-      // PLANO 1A: Ação imediata no Frame 0 — mascote dando socos no ar enquanto sombra gigante de urso cresce atrás!
-      const shadowScale = interpolate(p, [0, 0.44], [0.95, 2.05], easeOut);
-      const camZoom = interpolate(p, [0, 0.48], [1.0, 1.12], easeOut);
-      const stampS = Math.max(0.88, pop(0));
+      // PLANO 1A: Ação imediata no Frame 0 — mascote socando o ar enquanto o URSO PARDO REAL animado aparece gigante atrás!
+      const bearX = interpolate(p, [0, 0.44], [910, 725], easeOut);
+      const bearScale = interpolate(p, [0, 0.44], [1.45, 1.72], easeOut);
+      const camZoom = interpolate(p, [0, 0.48], [1.0, 1.1], easeOut);
+      const stampS = Math.max(0.92, pop(0));
       return (
         <svg className="cfi-stage" viewBox="0 0 1080 1920">
           <g transform={`translate(540 960) scale(${camZoom}) translate(-540 -960)`}>
             <ForestClearing />
 
-            {/* Giant ominous bear shadow towering behind the cocky mascot */}
-            <g transform={`translate(715 ${1190 - shadowScale * 120}) scale(${shadowScale})`} opacity={0.85}>
-              <ellipse cx={0} cy={-75} rx={125} ry={135} fill="#090d16" />
-              <circle cx={-82} cy={-195} r={34} fill="#090d16" />
-              <circle cx={82} cy={-195} r={34} fill="#090d16" />
-              <ellipse cx={0} cy={90} rx={165} ry={160} fill="#090d16" />
-              {/* Glowing yellow predator eyes inside shadow */}
-              <ellipse cx={-38} cy={-110} rx={13} ry={8} fill="#facc15" />
-              <ellipse cx={38} cy={-110} rx={13} ry={8} fill="#facc15" />
-            </g>
+            {/* Real animated Grizzly Bear looming menacingly behind the clueless friend */}
+            <BearCharacter
+              species="brown"
+              mode={p > 0.2 ? 'roaring' : 'hungry'}
+              time={time}
+              x={bearX}
+              y={1125}
+              scale={bearScale}
+            />
 
             {/* Cocky friend punching the air */}
             <Mascot
               expression="smug"
               pose="punching"
               time={time}
-              x={365}
-              y={1045}
-              scale={1.65}
+              x={290}
+              y={1060}
+              scale={1.58}
               shirtColor="#2f7cf6"
             />
           </g>
-          <PunchStamp text="GANHA NO SOCO? 😂" y={270} bg="#facc15" color="#141824" rotate={-2.5} scale={stampS} />
+          <PunchStamp top="GANHA DE UM URSO" bottom="NO SOCO? 😂" y={240} accent="#facc15" scale={stampS} />
         </svg>
       );
     }
@@ -527,7 +533,7 @@ export function BearSurvivalStory({time, frame, chapterId, sceneTime, sceneDurat
           />
 
           {/* Speedometer & Giant X */}
-          <PunchStamp text="✕ NÃO CORRA! (50 KM/H)" y={275} bg="#dc2626" color="#ffffff" rotate={-2} scale={stampS} />
+          <PunchStamp top="✕ NÃO CORRA!" bottom="50 KM/H" y={240} accent="#f87171" scale={stampS} />
         </svg>
       );
     }
@@ -573,7 +579,7 @@ export function BearSurvivalStory({time, frame, chapterId, sceneTime, sceneDurat
             flipX={bearWalkingAway}
           />
         </g>
-        <PunchStamp text="PARDO = FINJA DE MORTO" y={275} bg="#16a34a" color="#ffffff" rotate={2} scale={stampS} />
+        <PunchStamp top="URSO PARDO:" bottom="FINJA DE MORTO" y={240} accent="#4ade80" scale={stampS} />
       </svg>
     );
   }
@@ -620,7 +626,7 @@ export function BearSurvivalStory({time, frame, chapterId, sceneTime, sceneDurat
           {/* Black bear hesitating on the right */}
           <BearCharacter species="black" mode="roaring" time={time} x={820} y={1175} scale={1.18} />
 
-          <PunchStamp text="NEGRO = FAÇA BARULHO!" y={275} bg="#facc15" color="#141824" rotate={-2} scale={stampS} />
+          <PunchStamp top="URSO NEGRO:" bottom="FAÇA BARULHO!" y={240} accent="#facc15" scale={stampS} />
         </svg>
       );
     }
@@ -684,7 +690,7 @@ export function BearSurvivalStory({time, frame, chapterId, sceneTime, sceneDurat
             </g>
           )}
         </g>
-        <PunchStamp text="REVIDE NO FOCINHO!" y={275} bg="#ea580c" color="#ffffff" rotate={2.5} scale={1} />
+        <PunchStamp top="REVIDE DIRETO" bottom="NO FOCINHO!" y={240} accent="#fb923c" scale={1} />
       </svg>
     );
   }
@@ -716,7 +722,7 @@ export function BearSurvivalStory({time, frame, chapterId, sceneTime, sceneDurat
               shirtColor="#2f7cf6"
             />
           </g>
-          <PunchStamp text="BRANCO = VOCÊ É O ALMOÇO" y={275} bg="#0284c7" color="#ffffff" rotate={-2} scale={stampS} />
+          <PunchStamp top="URSO POLAR:" bottom="VOCÊ É O ALMOÇO" y={240} accent="#38bdf8" scale={stampS} />
         </svg>
       );
     }
@@ -765,7 +771,7 @@ export function BearSurvivalStory({time, frame, chapterId, sceneTime, sceneDurat
           shirtColor="#2f7cf6"
         />
 
-        <PunchStamp text="JOGUE A ROUPA E CORRA!" y={275} bg="#16a34a" color="#ffffff" rotate={2} scale={1} />
+        <PunchStamp top="JOGUE A ROUPA" bottom="E CORRA!" y={240} accent="#4ade80" scale={1} />
       </svg>
     );
   }
@@ -797,7 +803,7 @@ export function BearSurvivalStory({time, frame, chapterId, sceneTime, sceneDurat
         shirtColor="#2f7cf6"
       />
 
-      <PunchStamp text="MANDA PRO AMIGO LUTADOR 😂" y={270} bg="#facc15" color="#141824" rotate={-2} scale={stampS} />
+      <PunchStamp top="MANDA PRO AMIGO" bottom="LUTADOR 😂" y={240} accent="#facc15" scale={stampS} />
     </svg>
   );
 }
