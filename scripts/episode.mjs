@@ -99,7 +99,10 @@ if (stage === 'audio') {
 
 const timing = visual ? estimateVisualTiming(narration) : readJson(timingFile);
 const scenes = readJson(scenesFile);
-const episode = ok(episodeFile) ? readJson(episodeFile) : {channelName: 'COMO FAZ ISSO?', seriesTag: 'COMO FAZ ISSO'};
+const episode = {
+  slug,
+  ...(ok(episodeFile) ? readJson(episodeFile) : {channelName: 'COMO FAZ ISSO?', seriesTag: 'COMO FAZ ISSO'}),
+};
 const lines = (items) => JSON.stringify(items.map(({id, text}) => [id, text]));
 if (!visual && timing.provisional) {
   throw new Error('Use o timing da locução final neste render.');

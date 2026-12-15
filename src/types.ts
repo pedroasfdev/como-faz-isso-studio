@@ -25,7 +25,15 @@ export type PoseId =
   | 'pressing_button'
   | 'eureka'
   | 'seated_pilot'
-  | 'fainted_pilot';
+  | 'fainted_pilot'
+  | 'swimming'
+  | 'falling'
+  | 'lying_flat'
+  | 'crawling'
+  | 'punching'
+  | 'ducking'
+  | 'celebrating'
+  | 'facepalm';
 
 export type AccessoryId = 'headset' | 'pilot_cap' | 'helmet' | 'glasses' | 'lifejacket';
 
@@ -124,6 +132,7 @@ export type StepIconSpec = {
 };
 
 export type EpisodeConfig = {
+  slug?: string;
   channelName: string;
   seriesTag: string;
   steps?: StepIconSpec[];

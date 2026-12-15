@@ -1,8 +1,8 @@
 {
-  "version": "1.0.0",
-  "purpose": "Catálogo mestre de assets reutilizáveis. SEMPRE consulte este arquivo antes de criar um novo personagem, expressão, pose, cenário ou prop para não gastar tokens recriando o que já existe.",
+  "version": "2.0.0",
+  "purpose": "Catálogo mestre de assets reutilizáveis. Reaproveite o rig do Mascot (com 13 expressões, 20 poses físicas, rotation e acessórios) e utilitários de engine para acelerar produção, MAS crie cenas e animações 100% únicas sob medida em src/episodes/<slug>/Story.tsx para cada episódio (sem repetir templates de slides ou BlueprintGrid).",
   "character": {
-    "component": "src/assets/character/Mascot.tsx",
+    "component": "src/assets/character/Mascot.tsx (suporta x, y, scale, rotation, hideShadow, flipX, shirtColor, accessories)",
     "expressions": [
       "neutral",
       "curious",
@@ -30,7 +30,15 @@
       "pressing_button",
       "eureka",
       "seated_pilot",
-      "fainted_pilot"
+      "fainted_pilot",
+      "swimming",
+      "falling",
+      "lying_flat",
+      "crawling",
+      "punching",
+      "ducking",
+      "celebrating",
+      "facepalm"
     ],
     "accessories": [
       "headset",

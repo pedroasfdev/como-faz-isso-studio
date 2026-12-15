@@ -13,6 +13,8 @@ export type MascotProps = {
   x?: number;
   y?: number;
   scale?: number;
+  rotation?: number;
+  hideShadow?: boolean;
   flipX?: boolean;
   shirtColor?: string;
   accessories?: AccessoryId[];
@@ -20,7 +22,7 @@ export type MascotProps = {
 
 /**
  * Mascote 2D modular estilo Roms Animation evoluído.
- * Todos os episódios reutilizam este rig — basta trocar expression, pose e accessories.
+ * Todos os episódios reutilizam este rig — basta trocar expression, pose, rotation e accessories.
  */
 export function Mascot({
   expression,
@@ -29,18 +31,20 @@ export function Mascot({
   x = 0,
   y = 0,
   scale = 1,
+  rotation = 0,
+  hideShadow = false,
   flipX = false,
   shirtColor = '#2f7cf6',
   accessories = [],
 }: MascotProps) {
   const limb = getPose(pose, time);
-  const seated = pose === 'seated_pilot' || pose === 'fainted_pilot';
+  const seated = pose === 'seated_pilot' || pose === 'fainted_pilot' || pose === 'swimming' || pose === 'falling' || pose === 'lying_flat';
   const dir = flipX ? -1 : 1;
 
   return (
-    <g transform={`translate(${x} ${y}) scale(${scale * dir} ${scale})`}>
-      {/* Ground shadow (only when standing) */}
-      {!seated && <ellipse cx={0} cy={184} rx={52} ry={11} fill="#000000" opacity={0.28} />}
+    <g transform={`translate(${x} ${y}) rotate(${rotation}) scale(${scale * dir} ${scale})`}>
+      {/* Ground shadow (only when standing and not hidden) */}
+      {!seated && !hideShadow && <ellipse cx={0} cy={184} rx={52} ry={11} fill="#000000" opacity={0.28} />}
 
       <g transform={`translate(0 ${limb.bodyY}) rotate(${limb.bodyTilt} 0 80)`}>
         {/* Legs */}

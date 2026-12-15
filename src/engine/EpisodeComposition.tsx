@@ -25,6 +25,7 @@ import {StepTracker} from './StepTracker';
 import {Callout} from './Callout';
 import {CharacterParticles} from './Particles';
 import {ViralCaptions} from './ViralCaptions';
+import {CUSTOM_STORIES} from '../episodes/registry';
 import './episode.css';
 
 const ACCENT_HEX = {
@@ -83,7 +84,7 @@ export function EpisodeComposition({timing, scenes, episode, silent}: EpisodePro
 
   const isClosing = chapter.id === 'encerramento';
   const scene = scenes.find((s) => s.id === chapter.id);
-  if (!isClosing && !scene) throw new Error(`Cena visual ausente: ${chapter.id}`);
+  const CustomStory = episode.slug ? CUSTOM_STORIES[episode.slug] : undefined;
 
   const sceneTime = Math.max(0, t - chapter.start);
   const sceneDur = Math.max(0.1, chapter.end - chapter.start);
@@ -91,6 +92,31 @@ export function EpisodeComposition({timing, scenes, episode, silent}: EpisodePro
 
   const caption = timing.captions.find((c) => c.start <= t && t < c.end);
   const spoken = caption ? caption.words.filter((w) => w.s <= t).length - 1 : -1;
+
+  if (CustomStory) {
+    return (
+      <AbsoluteFill className="cfi-root" style={{'--accent': accent} as React.CSSProperties}>
+        <style>{`
+          @font-face {font-family: StudioTitle; src: url(${staticFile('BarlowCondensed-ExtraBold.woff2')}); font-display: block}
+          @font-face {font-family: StudioBody; src: url(${staticFile('NotoSans-Regular.woff2')}); font-display: block}
+          @font-face {font-family: StudioBody; src: url(${staticFile('NotoSans-Bold.woff2')}); font-weight: 700; font-display: block}
+        `}</style>
+        <CustomStory
+          timing={timing}
+          episode={episode}
+          time={t}
+          frame={frame}
+          chapterId={chapter.id}
+          sceneTime={sceneTime}
+          sceneDuration={sceneDur}
+        />
+        {caption && <ViralCaptions words={caption.words} spokenIndex={spoken} accentColor={accent} />}
+        {!silent && <Audio src={staticFile('mix.mp3')} />}
+      </AbsoluteFill>
+    );
+  }
+
+  if (!isClosing && !scene) throw new Error(`Cena visual ausente: ${chapter.id}`);
 
   const timed = (cue?: Cue, dur = 0.42) => {
     if (!cue) return 1;

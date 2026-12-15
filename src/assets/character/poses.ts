@@ -131,6 +131,97 @@ export function getPose(pose: PoseId, time: number): LimbState {
         leftLeg: [-26, 136],
         rightLeg: [26, 136],
       };
+    case 'swimming': {
+      const kick = Math.sin(time * 16);
+      const stroke = Math.sin(time * 8);
+      return {
+        bodyY: Math.sin(time * 6) * 5,
+        bodyTilt: 6 + stroke * 4,
+        headTilt: -8,
+        leftArm: [-60 + stroke * 25, -18, -78 + stroke * 35, -56],
+        rightArm: [60 - stroke * 25, -18, 78 - stroke * 35, -56],
+        leftLeg: [-18 + kick * 24, 174 + kick * 12],
+        rightLeg: [18 - kick * 24, 174 - kick * 12],
+      };
+    }
+    case 'falling': {
+      const flail = Math.sin(time * 18);
+      return {
+        bodyY: Math.sin(time * 8) * 10,
+        bodyTilt: flail * 12,
+        headTilt: -flail * 10,
+        leftArm: [-72, -24 + flail * 24, -104, -64 - flail * 28],
+        rightArm: [72, -24 - flail * 24, 104, -64 + flail * 28],
+        leftLeg: [-48 + flail * 18, 152 - flail * 16],
+        rightLeg: [48 - flail * 18, 152 + flail * 16],
+      };
+    }
+    case 'lying_flat':
+      return {
+        bodyY: 0,
+        bodyTilt: 0,
+        headTilt: 0,
+        leftArm: [-64, -18, -96, -54],
+        rightArm: [64, -18, 96, -54],
+        leftLeg: [-42, 176],
+        rightLeg: [42, 176],
+      };
+    case 'crawling': {
+      const pull = Math.sin(time * 9);
+      return {
+        bodyY: Math.abs(pull) * -4,
+        bodyTilt: 10,
+        headTilt: -10,
+        leftArm: [-52, -20 + pull * 28, -44, -66 + pull * 34],
+        rightArm: [52, -20 - pull * 28, 44, -66 - pull * 34],
+        leftLeg: [-24, 168 + pull * 16],
+        rightLeg: [24, 168 - pull * 16],
+      };
+    }
+    case 'punching': {
+      const jab = Math.max(0, Math.sin(time * 12));
+      return {
+        bodyY: -jab * 6,
+        bodyTilt: 10 + jab * 10,
+        headTilt: -4,
+        leftArm: [-52, 34, -22, 48],
+        rightArm: [56 + jab * 36, 12, 74 + jab * 68, 4 - jab * 12],
+        leftLeg: [-36, 178],
+        rightLeg: [38, 178],
+      };
+    }
+    case 'ducking':
+      return {
+        bodyY: 28,
+        bodyTilt: 16,
+        headTilt: 14,
+        leftArm: [-54, -22, -24, -62],
+        rightArm: [54, -22, 24, -62],
+        leftLeg: [-34, 156],
+        rightLeg: [34, 156],
+      };
+    case 'celebrating': {
+      const jump = Math.abs(Math.sin(time * 9));
+      return {
+        bodyY: -jump * 24,
+        bodyTilt: Math.sin(time * 9) * 5,
+        headTilt: -4,
+        leftArm: [-66, -24, -84, -84 - jump * 10],
+        rightArm: [66, -24, 84, -84 - jump * 10],
+        leftLeg: [-34, 172 - jump * 14],
+        rightLeg: [34, 172 - jump * 14],
+      };
+    }
+    case 'facepalm':
+      return {
+        bodyY: breathe,
+        bodyTilt: -4,
+        headTilt: 8,
+        leftArm: [-48, 48, -36, 80],
+        rightArm: [58, 4, 12, -48],
+        leftLeg: [-24, 178],
+        rightLeg: [24, 178],
+      };
     case 'idle':
     default:
       return {
