@@ -1,0 +1,42 @@
+[
+  {
+    "id": "gancho",
+    "environment": "blueprint-grid",
+    "accent": "yellow",
+    "sfx": [
+      {"atWord": "soco", "fallback": 0.25, "kind": "pow"},
+      {"atWord": "frente", "fallback": 0.52, "kind": "roar"}
+    ],
+    "review": true
+  },
+  {
+    "id": "pardo",
+    "environment": "blueprint-grid",
+    "accent": "red",
+    "sfx": [
+      {"atWord": "corra", "fallback": 0.18, "kind": "roar"},
+      {"atWord": "morto", "fallback": 0.78, "kind": "check"}
+    ]
+  },
+  {
+    "id": "negro",
+    "environment": "blueprint-grid",
+    "accent": "yellow",
+    "sfx": [
+      {"atWord": "barulho", "fallback": 0.45, "kind": "whoosh"},
+      {"atWord": "focinho", "fallback": 0.75, "kind": "pow"}
+    ]
+  },
+  {
+    "id": "polar",
+    "environment": "frozen-lake",
+    "envOptions": {
+      "stormIntensity": 0.7
+    },
+    "accent": "cyan",
+    "sfx": [
+      {"atWord": "almoco", "fallback": 0.35, "kind": "roar"},
+      {"atWord": "abrigo", "fallback": 0.85, "kind": "check"}
+    ]
+  }
+]

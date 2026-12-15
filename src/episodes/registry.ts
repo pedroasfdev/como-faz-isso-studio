@@ -1,5 +1,6 @@
 import React from 'react';
 import type {EpisodeConfig, TimingData} from '../types';
+import {BearSurvivalStory} from './sobreviver-ataque-de-urso/Story';
 
 export type CustomStoryProps = {
   timing: TimingData;
@@ -17,4 +18,6 @@ export type CustomStoryProps = {
  * física do personagem, cenários únicos, múltiplos ângulos de câmera e cortes rápidos a cada 1,8–3s,
  * sem depender de cards retangulares ou templates repetidos.
  */
-export const CUSTOM_STORIES: Record<string, React.ComponentType<CustomStoryProps>> = {};
+export const CUSTOM_STORIES: Record<string, React.ComponentType<CustomStoryProps>> = {
+  'sobreviver-ataque-de-urso': BearSurvivalStory,
+};

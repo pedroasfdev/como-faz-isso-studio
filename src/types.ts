@@ -120,7 +120,7 @@ export type SceneSpec = {
   characters?: CharacterPlacement[];
   props?: PropPlacement[];
   callouts?: CalloutSpec[];
-  sfx?: {atWord?: string; fallback?: number; kind: 'thunder' | 'radio' | 'click' | 'check' | 'whoosh' | 'alarm' | 'touchdown'}[];
+  sfx?: {atWord?: string; fallback?: number; kind: 'thunder' | 'radio' | 'click' | 'check' | 'whoosh' | 'alarm' | 'touchdown' | 'roar' | 'pow'}[];
   review?: boolean;
   cue?: string;
 };

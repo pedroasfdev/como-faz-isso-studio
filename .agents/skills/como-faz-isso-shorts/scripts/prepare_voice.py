@@ -349,6 +349,17 @@ def synth_sfx(kind: str, rng: np.random.Generator) -> np.ndarray:
         thud = np.sin(2 * np.pi * (85 * np.exp(-u * 6)) * u) * np.exp(-u * 7)
         screech = signal.sosfilt(signal.butter(2, [1800, 3400], 'bandpass', fs=SR, output='sos'), rng.standard_normal(len(u))) * np.exp(-u * 10) * 0.25
         return (thud * 0.7 + screech) * 0.22
+    if kind == 'roar':
+        u = np.arange(int(0.95 * SR)) / SR
+        growl = np.sin(2 * np.pi * (95 - 32 * u) * u) + 0.55 * np.sin(2 * np.pi * (190 - 60 * u) * u)
+        rasp = signal.sosfilt(signal.butter(2, [180, 950], 'bandpass', fs=SR, output='sos'), rng.standard_normal(len(u)))
+        env = (1 - np.exp(-u * 18)) * np.exp(-u * 2.4)
+        return (growl * 0.45 + rasp * 0.85) * env * 0.24
+    if kind == 'pow':
+        u = np.arange(int(0.26 * SR)) / SR
+        punch = np.sin(2 * np.pi * (160 * np.exp(-u * 14)) * u) * np.exp(-u * 12)
+        snap = signal.sosfilt(signal.butter(2, [1100, 4800], 'bandpass', fs=SR, output='sos'), rng.standard_normal(len(u))) * np.exp(-u * 24)
+        return (punch * 0.85 + snap * 0.5) * 0.26
     # whoosh default
     u = np.arange(int(0.35 * SR)) / SR
     noise = signal.sosfilt(signal.butter(2, [600, 4600], 'bandpass', fs=SR, output='sos'), rng.standard_normal(len(u)))

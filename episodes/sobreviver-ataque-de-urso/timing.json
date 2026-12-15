@@ -1,0 +1,1638 @@
+{
+  "duration": 35.13333333333333,
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "gancho",
+      "start": 0.0,
+      "end": 7.0633,
+      "text": "Todo grupo tem um amigo que jura que ganha de um urso no soco. Mas se aparecer um na sua frente, a cor dele decide se você vive."
+    },
+    {
+      "id": "pardo",
+      "start": 7.0633,
+      "end": 14.7281,
+      "text": "Se for um urso-pardo, nunca corra. Ele chega a cinquenta quilômetros por hora. Deite de bruços, cubra a nuca e finja de morto."
+    },
+    {
+      "id": "negro",
+      "start": 14.7281,
+      "end": 22.3014,
+      "text": "Já se for um urso-negro, não finja de morto. Abra os braços, faça muito barulho e, se ele atacar, revide direto no focinho."
+    },
+    {
+      "id": "polar",
+      "start": 22.3014,
+      "end": 28.9889,
+      "text": "Agora, se o urso for branco, esquece a luta. Ele te vê como almoço. Jogue uma roupa no chão para distrair enquanto corre pro abrigo."
+    },
+    {
+      "id": "encerramento",
+      "start": 28.9889,
+      "end": 35.13333333333333,
+      "text": "Manda esse vídeo pro seu amigo que jura que ganhava do urso no soco. E comenta qual outro como faz isso você quer ver!"
+    }
+  ],
+  "words": [
+    {
+      "w": "Todo",
+      "s": 0.11,
+      "e": 0.3039,
+      "scene": "gancho"
+    },
+    {
+      "w": "grupo",
+      "s": 0.3442,
+      "e": 0.5784,
+      "scene": "gancho"
+    },
+    {
+      "w": "tem",
+      "s": 0.6091,
+      "e": 0.7214,
+      "scene": "gancho"
+    },
+    {
+      "w": "um",
+      "s": 0.7618,
+      "e": 0.8232,
+      "scene": "gancho"
+    },
+    {
+      "w": "amigo",
+      "s": 0.8635,
+      "e": 1.1082,
+      "scene": "gancho"
+    },
+    {
+      "w": "que",
+      "s": 1.1486,
+      "e": 1.2302,
+      "scene": "gancho"
+    },
+    {
+      "w": "jura",
+      "s": 1.3118,
+      "e": 1.4951,
+      "scene": "gancho"
+    },
+    {
+      "w": "que",
+      "s": 1.5354,
+      "e": 1.5968,
+      "scene": "gancho"
+    },
+    {
+      "w": "ganha",
+      "s": 1.6582,
+      "e": 1.8618,
+      "scene": "gancho"
+    },
+    {
+      "w": "de",
+      "s": 1.9126,
+      "e": 1.974,
+      "scene": "gancho"
+    },
+    {
+      "w": "um",
+      "s": 2.0047,
+      "e": 2.0854,
+      "scene": "gancho"
+    },
+    {
+      "w": "urso",
+      "s": 2.1267,
+      "e": 2.3302,
+      "scene": "gancho"
+    },
+    {
+      "w": "no",
+      "s": 2.3705,
+      "e": 2.4425,
+      "scene": "gancho"
+    },
+    {
+      "w": "soco.",
+      "s": 2.503,
+      "e": 2.9416,
+      "scene": "gancho"
+    },
+    {
+      "w": "Mas",
+      "s": 3.3284,
+      "e": 3.4811,
+      "scene": "gancho"
+    },
+    {
+      "w": "se",
+      "s": 3.5012,
+      "e": 3.5626,
+      "scene": "gancho"
+    },
+    {
+      "w": "aparecer",
+      "s": 3.5933,
+      "e": 4.0004,
+      "scene": "gancho"
+    },
+    {
+      "w": "um",
+      "s": 4.0512,
+      "e": 4.0925,
+      "scene": "gancho"
+    },
+    {
+      "w": "na",
+      "s": 4.1223,
+      "e": 4.1837,
+      "scene": "gancho"
+    },
+    {
+      "w": "sua",
+      "s": 4.224,
+      "e": 4.3363,
+      "scene": "gancho"
+    },
+    {
+      "w": "frente,",
+      "s": 4.4074,
+      "e": 4.8661,
+      "scene": "gancho"
+    },
+    {
+      "w": "a",
+      "s": 5.1512,
+      "e": 5.2126,
+      "scene": "gancho"
+    },
+    {
+      "w": "cor",
+      "s": 5.2732,
+      "e": 5.4363,
+      "scene": "gancho"
+    },
+    {
+      "w": "dele",
+      "s": 5.5074,
+      "e": 5.6705,
+      "scene": "gancho"
+    },
+    {
+      "w": "decide",
+      "s": 5.7118,
+      "e": 6.0986,
+      "scene": "gancho"
+    },
+    {
+      "w": "se",
+      "s": 6.1389,
+      "e": 6.21,
+      "scene": "gancho"
+    },
+    {
+      "w": "você",
+      "s": 6.2512,
+      "e": 6.4547,
+      "scene": "gancho"
+    },
+    {
+      "w": "vive.",
+      "s": 6.5565,
+      "e": 6.9433,
+      "scene": "gancho"
+    },
+    {
+      "w": "Se",
+      "s": 7.1633,
+      "e": 7.2958,
+      "scene": "pardo"
+    },
+    {
+      "w": "for",
+      "s": 7.337,
+      "e": 7.4695,
+      "scene": "pardo"
+    },
+    {
+      "w": "um",
+      "s": 7.5203,
+      "e": 7.5712,
+      "scene": "pardo"
+    },
+    {
+      "w": "urso-pardo,",
+      "s": 7.6318,
+      "e": 8.3554,
+      "scene": "pardo"
+    },
+    {
+      "w": "nunca",
+      "s": 8.4572,
+      "e": 8.7019,
+      "scene": "pardo"
+    },
+    {
+      "w": "corra.",
+      "s": 8.7423,
+      "e": 9.1598,
+      "scene": "pardo"
+    },
+    {
+      "w": "Ele",
+      "s": 9.5467,
+      "e": 9.7203,
+      "scene": "pardo"
+    },
+    {
+      "w": "chega",
+      "s": 9.7607,
+      "e": 9.9642,
+      "scene": "pardo"
+    },
+    {
+      "w": "a",
+      "s": 9.9844,
+      "e": 10.0054,
+      "scene": "pardo"
+    },
+    {
+      "w": "cinquenta",
+      "s": 10.0353,
+      "e": 10.423,
+      "scene": "pardo"
+    },
+    {
+      "w": "quilômetros",
+      "s": 10.4528,
+      "e": 10.8703,
+      "scene": "pardo"
+    },
+    {
+      "w": "por",
+      "s": 10.9221,
+      "e": 11.0537,
+      "scene": "pardo"
+    },
+    {
+      "w": "hora.",
+      "s": 11.0949,
+      "e": 11.4002,
+      "scene": "pardo"
+    },
+    {
+      "w": "Deite",
+      "s": 11.7361,
+      "e": 12.0318,
+      "scene": "pardo"
+    },
+    {
+      "w": "de",
+      "s": 12.0826,
+      "e": 12.1335,
+      "scene": "pardo"
+    },
+    {
+      "w": "bruços,",
+      "s": 12.1747,
+      "e": 12.7344,
+      "scene": "pardo"
+    },
+    {
+      "w": "cubra",
+      "s": 12.8467,
+      "e": 13.101,
+      "scene": "pardo"
+    },
+    {
+      "w": "a",
+      "s": 13.1212,
+      "e": 13.1414,
+      "scene": "pardo"
+    },
+    {
+      "w": "nuca",
+      "s": 13.1932,
+      "e": 13.4879,
+      "scene": "pardo"
+    },
+    {
+      "w": "e",
+      "s": 13.6405,
+      "e": 13.7423,
+      "scene": "pardo"
+    },
+    {
+      "w": "finja",
+      "s": 13.8142,
+      "e": 14.0791,
+      "scene": "pardo"
+    },
+    {
+      "w": "de",
+      "s": 14.1195,
+      "e": 14.1703,
+      "scene": "pardo"
+    },
+    {
+      "w": "morto.",
+      "s": 14.2116,
+      "e": 14.6081,
+      "scene": "pardo"
+    },
+    {
+      "w": "Já",
+      "s": 14.8086,
+      "e": 14.9305,
+      "scene": "negro"
+    },
+    {
+      "w": "se",
+      "s": 14.9709,
+      "e": 15.0323,
+      "scene": "negro"
+    },
+    {
+      "w": "for",
+      "s": 15.0726,
+      "e": 15.2051,
+      "scene": "negro"
+    },
+    {
+      "w": "um",
+      "s": 15.2463,
+      "e": 15.2867,
+      "scene": "negro"
+    },
+    {
+      "w": "urso-negro,",
+      "s": 15.3481,
+      "e": 16.0103,
+      "scene": "negro"
+    },
+    {
+      "w": "não",
+      "s": 16.1121,
+      "e": 16.2542,
+      "scene": "negro"
+    },
+    {
+      "w": "finja",
+      "s": 16.2954,
+      "e": 16.5393,
+      "scene": "negro"
+    },
+    {
+      "w": "de",
+      "s": 16.5805,
+      "e": 16.641,
+      "scene": "negro"
+    },
+    {
+      "w": "morto.",
+      "s": 16.6823,
+      "e": 17.0998,
+      "scene": "negro"
+    },
+    {
+      "w": "Abra",
+      "s": 17.4867,
+      "e": 17.741,
+      "scene": "negro"
+    },
+    {
+      "w": "os",
+      "s": 17.7621,
+      "e": 17.813,
+      "scene": "negro"
+    },
+    {
+      "w": "braços,",
+      "s": 17.8639,
+      "e": 18.3524,
+      "scene": "negro"
+    },
+    {
+      "w": "faça",
+      "s": 18.4849,
+      "e": 18.7393,
+      "scene": "negro"
+    },
+    {
+      "w": "muito",
+      "s": 18.8103,
+      "e": 19.0551,
+      "scene": "negro"
+    },
+    {
+      "w": "barulho",
+      "s": 19.0954,
+      "e": 19.4524,
+      "scene": "negro"
+    },
+    {
+      "w": "e,",
+      "s": 19.6665,
+      "e": 19.7884,
+      "scene": "negro"
+    },
+    {
+      "w": "se",
+      "s": 19.8086,
+      "e": 19.8902,
+      "scene": "negro"
+    },
+    {
+      "w": "ele",
+      "s": 19.9103,
+      "e": 19.9919,
+      "scene": "negro"
+    },
+    {
+      "w": "atacar,",
+      "s": 20.0121,
+      "e": 20.5524,
+      "scene": "negro"
+    },
+    {
+      "w": "revide",
+      "s": 20.7656,
+      "e": 21.1735,
+      "scene": "negro"
+    },
+    {
+      "w": "direto",
+      "s": 21.2139,
+      "e": 21.52,
+      "scene": "negro"
+    },
+    {
+      "w": "no",
+      "s": 21.5498,
+      "e": 21.6007,
+      "scene": "negro"
+    },
+    {
+      "w": "focinho.",
+      "s": 21.6524,
+      "e": 22.1814,
+      "scene": "negro"
+    },
+    {
+      "w": "Agora,",
+      "s": 22.4014,
+      "e": 22.7382,
+      "scene": "polar"
+    },
+    {
+      "w": "se",
+      "s": 22.7681,
+      "e": 22.8698,
+      "scene": "polar"
+    },
+    {
+      "w": "o",
+      "s": 22.9216,
+      "e": 22.9619,
+      "scene": "polar"
+    },
+    {
+      "w": "urso",
+      "s": 22.9821,
+      "e": 23.2067,
+      "scene": "polar"
+    },
+    {
+      "w": "for",
+      "s": 23.2575,
+      "e": 23.3689,
+      "scene": "polar"
+    },
+    {
+      "w": "branco,",
+      "s": 23.4198,
+      "e": 23.7768,
+      "scene": "polar"
+    },
+    {
+      "w": "esquece",
+      "s": 23.8786,
+      "e": 24.2251,
+      "scene": "polar"
+    },
+    {
+      "w": "a",
+      "s": 24.2549,
+      "e": 24.276,
+      "scene": "polar"
+    },
+    {
+      "w": "luta.",
+      "s": 24.3067,
+      "e": 24.683,
+      "scene": "polar"
+    },
+    {
+      "w": "Ele",
+      "s": 24.897,
+      "e": 25.0602,
+      "scene": "polar"
+    },
+    {
+      "w": "te",
+      "s": 25.1005,
+      "e": 25.1821,
+      "scene": "polar"
+    },
+    {
+      "w": "vê",
+      "s": 25.2435,
+      "e": 25.376,
+      "scene": "polar"
+    },
+    {
+      "w": "como",
+      "s": 25.4365,
+      "e": 25.6505,
+      "scene": "polar"
+    },
+    {
+      "w": "almoço.",
+      "s": 25.6707,
+      "e": 26.2005,
+      "scene": "polar"
+    },
+    {
+      "w": "Jogue",
+      "s": 26.4856,
+      "e": 26.7093,
+      "scene": "polar"
+    },
+    {
+      "w": "uma",
+      "s": 26.7303,
+      "e": 26.8216,
+      "scene": "polar"
+    },
+    {
+      "w": "roupa",
+      "s": 26.8628,
+      "e": 27.0356,
+      "scene": "polar"
+    },
+    {
+      "w": "no",
+      "s": 27.0663,
+      "e": 27.1374,
+      "scene": "polar"
+    },
+    {
+      "w": "chão",
+      "s": 27.1786,
+      "e": 27.3312,
+      "scene": "polar"
+    },
+    {
+      "w": "para",
+      "s": 27.3514,
+      "e": 27.4637,
+      "scene": "polar"
+    },
+    {
+      "w": "distrair",
+      "s": 27.504,
+      "e": 27.8505,
+      "scene": "polar"
+    },
+    {
+      "w": "enquanto",
+      "s": 27.8707,
+      "e": 28.1251,
+      "scene": "polar"
+    },
+    {
+      "w": "corre",
+      "s": 28.1558,
+      "e": 28.3286,
+      "scene": "polar"
+    },
+    {
+      "w": "pro",
+      "s": 28.3593,
+      "e": 28.4514,
+      "scene": "polar"
+    },
+    {
+      "w": "abrigo.",
+      "s": 28.4716,
+      "e": 28.8689,
+      "scene": "polar"
+    },
+    {
+      "w": "Manda",
+      "s": 29.0695,
+      "e": 29.2931,
+      "scene": "encerramento"
+    },
+    {
+      "w": "esse",
+      "s": 29.3133,
+      "e": 29.4361,
+      "scene": "encerramento"
+    },
+    {
+      "w": "vídeo",
+      "s": 29.487,
+      "e": 29.68,
+      "scene": "encerramento"
+    },
+    {
+      "w": "pro",
+      "s": 29.7212,
+      "e": 29.8124,
+      "scene": "encerramento"
+    },
+    {
+      "w": "seu",
+      "s": 29.8633,
+      "e": 29.9958,
+      "scene": "encerramento"
+    },
+    {
+      "w": "amigo",
+      "s": 30.037,
+      "e": 30.2914,
+      "scene": "encerramento"
+    },
+    {
+      "w": "que",
+      "s": 30.3317,
+      "e": 30.4238,
+      "scene": "encerramento"
+    },
+    {
+      "w": "jura",
+      "s": 30.5353,
+      "e": 30.78,
+      "scene": "encerramento"
+    },
+    {
+      "w": "que",
+      "s": 30.8107,
+      "e": 30.8721,
+      "scene": "encerramento"
+    },
+    {
+      "w": "ganhava",
+      "s": 30.923,
+      "e": 31.2081,
+      "scene": "encerramento"
+    },
+    {
+      "w": "do",
+      "s": 31.2484,
+      "e": 31.3195,
+      "scene": "encerramento"
+    },
+    {
+      "w": "urso",
+      "s": 31.3502,
+      "e": 31.5844,
+      "scene": "encerramento"
+    },
+    {
+      "w": "no",
+      "s": 31.6256,
+      "e": 31.6967,
+      "scene": "encerramento"
+    },
+    {
+      "w": "soco.",
+      "s": 31.7677,
+      "e": 32.1651,
+      "scene": "encerramento"
+    },
+    {
+      "w": "E",
+      "s": 32.4098,
+      "e": 32.5116,
+      "scene": "encerramento"
+    },
+    {
+      "w": "comenta",
+      "s": 32.5826,
+      "e": 32.9186,
+      "scene": "encerramento"
+    },
+    {
+      "w": "qual",
+      "s": 32.9598,
+      "e": 33.1124,
+      "scene": "encerramento"
+    },
+    {
+      "w": "outro",
+      "s": 33.1528,
+      "e": 33.3668,
+      "scene": "encerramento"
+    },
+    {
+      "w": "como",
+      "s": 33.3975,
+      "e": 33.5703,
+      "scene": "encerramento"
+    },
+    {
+      "w": "faz",
+      "s": 33.6212,
+      "e": 33.8151,
+      "scene": "encerramento"
+    },
+    {
+      "w": "isso",
+      "s": 33.8765,
+      "e": 33.9984,
+      "scene": "encerramento"
+    },
+    {
+      "w": "você",
+      "s": 34.0388,
+      "e": 34.1914,
+      "scene": "encerramento"
+    },
+    {
+      "w": "quer",
+      "s": 34.2633,
+      "e": 34.3546,
+      "scene": "encerramento"
+    },
+    {
+      "w": "ver!",
+      "s": 34.4054,
+      "e": 34.6598,
+      "scene": "encerramento"
+    }
+  ],
+  "captions": [
+    {
+      "text": "Todo grupo tem um",
+      "start": 0.11,
+      "end": 0.8485,
+      "words": [
+        {
+          "w": "Todo",
+          "s": 0.11,
+          "e": 0.3039
+        },
+        {
+          "w": "grupo",
+          "s": 0.3442,
+          "e": 0.5784
+        },
+        {
+          "w": "tem",
+          "s": 0.6091,
+          "e": 0.7214
+        },
+        {
+          "w": "um",
+          "s": 0.7618,
+          "e": 0.8232
+        }
+      ]
+    },
+    {
+      "text": "amigo que jura que",
+      "start": 0.8635,
+      "end": 1.6432,
+      "words": [
+        {
+          "w": "amigo",
+          "s": 0.8635,
+          "e": 1.1082
+        },
+        {
+          "w": "que",
+          "s": 1.1486,
+          "e": 1.2302
+        },
+        {
+          "w": "jura",
+          "s": 1.3118,
+          "e": 1.4951
+        },
+        {
+          "w": "que",
+          "s": 1.5354,
+          "e": 1.5968
+        }
+      ]
+    },
+    {
+      "text": "ganha de um urso",
+      "start": 1.6582,
+      "end": 2.3555,
+      "words": [
+        {
+          "w": "ganha",
+          "s": 1.6582,
+          "e": 1.8618
+        },
+        {
+          "w": "de",
+          "s": 1.9126,
+          "e": 1.974
+        },
+        {
+          "w": "um",
+          "s": 2.0047,
+          "e": 2.0854
+        },
+        {
+          "w": "urso",
+          "s": 2.1267,
+          "e": 2.3302
+        }
+      ]
+    },
+    {
+      "text": "no soco.",
+      "start": 2.3705,
+      "end": 3.0116,
+      "words": [
+        {
+          "w": "no",
+          "s": 2.3705,
+          "e": 2.4425
+        },
+        {
+          "w": "soco.",
+          "s": 2.503,
+          "e": 2.9416
+        }
+      ]
+    },
+    {
+      "text": "Mas se aparecer um",
+      "start": 3.3284,
+      "end": 4.1073,
+      "words": [
+        {
+          "w": "Mas",
+          "s": 3.3284,
+          "e": 3.4811
+        },
+        {
+          "w": "se",
+          "s": 3.5012,
+          "e": 3.5626
+        },
+        {
+          "w": "aparecer",
+          "s": 3.5933,
+          "e": 4.0004
+        },
+        {
+          "w": "um",
+          "s": 4.0512,
+          "e": 4.0925
+        }
+      ]
+    },
+    {
+      "text": "na sua frente, a",
+      "start": 4.1223,
+      "end": 5.2582,
+      "words": [
+        {
+          "w": "na",
+          "s": 4.1223,
+          "e": 4.1837
+        },
+        {
+          "w": "sua",
+          "s": 4.224,
+          "e": 4.3363
+        },
+        {
+          "w": "frente,",
+          "s": 4.4074,
+          "e": 4.8661
+        },
+        {
+          "w": "a",
+          "s": 5.1512,
+          "e": 5.2126
+        }
+      ]
+    },
+    {
+      "text": "cor dele decide se",
+      "start": 5.2732,
+      "end": 6.2362,
+      "words": [
+        {
+          "w": "cor",
+          "s": 5.2732,
+          "e": 5.4363
+        },
+        {
+          "w": "dele",
+          "s": 5.5074,
+          "e": 5.6705
+        },
+        {
+          "w": "decide",
+          "s": 5.7118,
+          "e": 6.0986
+        },
+        {
+          "w": "se",
+          "s": 6.1389,
+          "e": 6.21
+        }
+      ]
+    },
+    {
+      "text": "você vive.",
+      "start": 6.2512,
+      "end": 7.0133,
+      "words": [
+        {
+          "w": "você",
+          "s": 6.2512,
+          "e": 6.4547
+        },
+        {
+          "w": "vive.",
+          "s": 6.5565,
+          "e": 6.9433
+        }
+      ]
+    },
+    {
+      "text": "Se for um urso-pardo,",
+      "start": 7.1633,
+      "end": 8.4254,
+      "words": [
+        {
+          "w": "Se",
+          "s": 7.1633,
+          "e": 7.2958
+        },
+        {
+          "w": "for",
+          "s": 7.337,
+          "e": 7.4695
+        },
+        {
+          "w": "um",
+          "s": 7.5203,
+          "e": 7.5712
+        },
+        {
+          "w": "urso-pardo,",
+          "s": 7.6318,
+          "e": 8.3554
+        }
+      ]
+    },
+    {
+      "text": "nunca corra.",
+      "start": 8.4572,
+      "end": 9.2298,
+      "words": [
+        {
+          "w": "nunca",
+          "s": 8.4572,
+          "e": 8.7019
+        },
+        {
+          "w": "corra.",
+          "s": 8.7423,
+          "e": 9.1598
+        }
+      ]
+    },
+    {
+      "text": "Ele chega a cinquenta",
+      "start": 9.5467,
+      "end": 10.4378,
+      "words": [
+        {
+          "w": "Ele",
+          "s": 9.5467,
+          "e": 9.7203
+        },
+        {
+          "w": "chega",
+          "s": 9.7607,
+          "e": 9.9642
+        },
+        {
+          "w": "a",
+          "s": 9.9844,
+          "e": 10.0054
+        },
+        {
+          "w": "cinquenta",
+          "s": 10.0353,
+          "e": 10.423
+        }
+      ]
+    },
+    {
+      "text": "quilômetros por hora.",
+      "start": 10.4528,
+      "end": 11.4702,
+      "words": [
+        {
+          "w": "quilômetros",
+          "s": 10.4528,
+          "e": 10.8703
+        },
+        {
+          "w": "por",
+          "s": 10.9221,
+          "e": 11.0537
+        },
+        {
+          "w": "hora.",
+          "s": 11.0949,
+          "e": 11.4002
+        }
+      ]
+    },
+    {
+      "text": "Deite de bruços, cubra",
+      "start": 11.7361,
+      "end": 13.1062,
+      "words": [
+        {
+          "w": "Deite",
+          "s": 11.7361,
+          "e": 12.0318
+        },
+        {
+          "w": "de",
+          "s": 12.0826,
+          "e": 12.1335
+        },
+        {
+          "w": "bruços,",
+          "s": 12.1747,
+          "e": 12.7344
+        },
+        {
+          "w": "cubra",
+          "s": 12.8467,
+          "e": 13.101
+        }
+      ]
+    },
+    {
+      "text": "a nuca e finja",
+      "start": 13.1212,
+      "end": 14.1045,
+      "words": [
+        {
+          "w": "a",
+          "s": 13.1212,
+          "e": 13.1414
+        },
+        {
+          "w": "nuca",
+          "s": 13.1932,
+          "e": 13.4879
+        },
+        {
+          "w": "e",
+          "s": 13.6405,
+          "e": 13.7423
+        },
+        {
+          "w": "finja",
+          "s": 13.8142,
+          "e": 14.0791
+        }
+      ]
+    },
+    {
+      "text": "de morto.",
+      "start": 14.1195,
+      "end": 14.6781,
+      "words": [
+        {
+          "w": "de",
+          "s": 14.1195,
+          "e": 14.1703
+        },
+        {
+          "w": "morto.",
+          "s": 14.2116,
+          "e": 14.6081
+        }
+      ]
+    },
+    {
+      "text": "Já se for um",
+      "start": 14.8086,
+      "end": 15.3331,
+      "words": [
+        {
+          "w": "Já",
+          "s": 14.8086,
+          "e": 14.9305
+        },
+        {
+          "w": "se",
+          "s": 14.9709,
+          "e": 15.0323
+        },
+        {
+          "w": "for",
+          "s": 15.0726,
+          "e": 15.2051
+        },
+        {
+          "w": "um",
+          "s": 15.2463,
+          "e": 15.2867
+        }
+      ]
+    },
+    {
+      "text": "urso-negro, não finja de",
+      "start": 15.3481,
+      "end": 16.6673,
+      "words": [
+        {
+          "w": "urso-negro,",
+          "s": 15.3481,
+          "e": 16.0103
+        },
+        {
+          "w": "não",
+          "s": 16.1121,
+          "e": 16.2542
+        },
+        {
+          "w": "finja",
+          "s": 16.2954,
+          "e": 16.5393
+        },
+        {
+          "w": "de",
+          "s": 16.5805,
+          "e": 16.641
+        }
+      ]
+    },
+    {
+      "text": "morto. Abra os braços,",
+      "start": 16.6823,
+      "end": 18.4224,
+      "words": [
+        {
+          "w": "morto.",
+          "s": 16.6823,
+          "e": 17.0998
+        },
+        {
+          "w": "Abra",
+          "s": 17.4867,
+          "e": 17.741
+        },
+        {
+          "w": "os",
+          "s": 17.7621,
+          "e": 17.813
+        },
+        {
+          "w": "braços,",
+          "s": 17.8639,
+          "e": 18.3524
+        }
+      ]
+    },
+    {
+      "text": "faça muito barulho e,",
+      "start": 18.4849,
+      "end": 19.7936,
+      "words": [
+        {
+          "w": "faça",
+          "s": 18.4849,
+          "e": 18.7393
+        },
+        {
+          "w": "muito",
+          "s": 18.8103,
+          "e": 19.0551
+        },
+        {
+          "w": "barulho",
+          "s": 19.0954,
+          "e": 19.4524
+        },
+        {
+          "w": "e,",
+          "s": 19.6665,
+          "e": 19.7884
+        }
+      ]
+    },
+    {
+      "text": "se ele atacar, revide",
+      "start": 19.8086,
+      "end": 21.1989,
+      "words": [
+        {
+          "w": "se",
+          "s": 19.8086,
+          "e": 19.8902
+        },
+        {
+          "w": "ele",
+          "s": 19.9103,
+          "e": 19.9919
+        },
+        {
+          "w": "atacar,",
+          "s": 20.0121,
+          "e": 20.5524
+        },
+        {
+          "w": "revide",
+          "s": 20.7656,
+          "e": 21.1735
+        }
+      ]
+    },
+    {
+      "text": "direto no focinho.",
+      "start": 21.2139,
+      "end": 22.2514,
+      "words": [
+        {
+          "w": "direto",
+          "s": 21.2139,
+          "e": 21.52
+        },
+        {
+          "w": "no",
+          "s": 21.5498,
+          "e": 21.6007
+        },
+        {
+          "w": "focinho.",
+          "s": 21.6524,
+          "e": 22.1814
+        }
+      ]
+    },
+    {
+      "text": "Agora, se o urso",
+      "start": 22.4014,
+      "end": 23.2425,
+      "words": [
+        {
+          "w": "Agora,",
+          "s": 22.4014,
+          "e": 22.7382
+        },
+        {
+          "w": "se",
+          "s": 22.7681,
+          "e": 22.8698
+        },
+        {
+          "w": "o",
+          "s": 22.9216,
+          "e": 22.9619
+        },
+        {
+          "w": "urso",
+          "s": 22.9821,
+          "e": 23.2067
+        }
+      ]
+    },
+    {
+      "text": "for branco, esquece a",
+      "start": 23.2575,
+      "end": 24.2917,
+      "words": [
+        {
+          "w": "for",
+          "s": 23.2575,
+          "e": 23.3689
+        },
+        {
+          "w": "branco,",
+          "s": 23.4198,
+          "e": 23.7768
+        },
+        {
+          "w": "esquece",
+          "s": 23.8786,
+          "e": 24.2251
+        },
+        {
+          "w": "a",
+          "s": 24.2549,
+          "e": 24.276
+        }
+      ]
+    },
+    {
+      "text": "luta. Ele te vê",
+      "start": 24.3067,
+      "end": 25.4215,
+      "words": [
+        {
+          "w": "luta.",
+          "s": 24.3067,
+          "e": 24.683
+        },
+        {
+          "w": "Ele",
+          "s": 24.897,
+          "e": 25.0602
+        },
+        {
+          "w": "te",
+          "s": 25.1005,
+          "e": 25.1821
+        },
+        {
+          "w": "vê",
+          "s": 25.2435,
+          "e": 25.376
+        }
+      ]
+    },
+    {
+      "text": "como almoço.",
+      "start": 25.4365,
+      "end": 26.2705,
+      "words": [
+        {
+          "w": "como",
+          "s": 25.4365,
+          "e": 25.6505
+        },
+        {
+          "w": "almoço.",
+          "s": 25.6707,
+          "e": 26.2005
+        }
+      ]
+    },
+    {
+      "text": "Jogue uma roupa no",
+      "start": 26.4856,
+      "end": 27.1636,
+      "words": [
+        {
+          "w": "Jogue",
+          "s": 26.4856,
+          "e": 26.7093
+        },
+        {
+          "w": "uma",
+          "s": 26.7303,
+          "e": 26.8216
+        },
+        {
+          "w": "roupa",
+          "s": 26.8628,
+          "e": 27.0356
+        },
+        {
+          "w": "no",
+          "s": 27.0663,
+          "e": 27.1374
+        }
+      ]
+    },
+    {
+      "text": "chão para distrair",
+      "start": 27.1786,
+      "end": 27.8557,
+      "words": [
+        {
+          "w": "chão",
+          "s": 27.1786,
+          "e": 27.3312
+        },
+        {
+          "w": "para",
+          "s": 27.3514,
+          "e": 27.4637
+        },
+        {
+          "w": "distrair",
+          "s": 27.504,
+          "e": 27.8505
+        }
+      ]
+    },
+    {
+      "text": "enquanto corre pro abrigo.",
+      "start": 27.8707,
+      "end": 28.9389,
+      "words": [
+        {
+          "w": "enquanto",
+          "s": 27.8707,
+          "e": 28.1251
+        },
+        {
+          "w": "corre",
+          "s": 28.1558,
+          "e": 28.3286
+        },
+        {
+          "w": "pro",
+          "s": 28.3593,
+          "e": 28.4514
+        },
+        {
+          "w": "abrigo.",
+          "s": 28.4716,
+          "e": 28.8689
+        }
+      ]
+    },
+    {
+      "text": "Manda esse vídeo pro",
+      "start": 29.0695,
+      "end": 29.8483,
+      "words": [
+        {
+          "w": "Manda",
+          "s": 29.0695,
+          "e": 29.2931
+        },
+        {
+          "w": "esse",
+          "s": 29.3133,
+          "e": 29.4361
+        },
+        {
+          "w": "vídeo",
+          "s": 29.487,
+          "e": 29.68
+        },
+        {
+          "w": "pro",
+          "s": 29.7212,
+          "e": 29.8124
+        }
+      ]
+    },
+    {
+      "text": "seu amigo que jura",
+      "start": 29.8633,
+      "end": 30.7957,
+      "words": [
+        {
+          "w": "seu",
+          "s": 29.8633,
+          "e": 29.9958
+        },
+        {
+          "w": "amigo",
+          "s": 30.037,
+          "e": 30.2914
+        },
+        {
+          "w": "que",
+          "s": 30.3317,
+          "e": 30.4238
+        },
+        {
+          "w": "jura",
+          "s": 30.5353,
+          "e": 30.78
+        }
+      ]
+    },
+    {
+      "text": "que ganhava do urso",
+      "start": 30.8107,
+      "end": 31.6106,
+      "words": [
+        {
+          "w": "que",
+          "s": 30.8107,
+          "e": 30.8721
+        },
+        {
+          "w": "ganhava",
+          "s": 30.923,
+          "e": 31.2081
+        },
+        {
+          "w": "do",
+          "s": 31.2484,
+          "e": 31.3195
+        },
+        {
+          "w": "urso",
+          "s": 31.3502,
+          "e": 31.5844
+        }
+      ]
+    },
+    {
+      "text": "no soco.",
+      "start": 31.6256,
+      "end": 32.2351,
+      "words": [
+        {
+          "w": "no",
+          "s": 31.6256,
+          "e": 31.6967
+        },
+        {
+          "w": "soco.",
+          "s": 31.7677,
+          "e": 32.1651
+        }
+      ]
+    },
+    {
+      "text": "E comenta qual outro",
+      "start": 32.4098,
+      "end": 33.3825,
+      "words": [
+        {
+          "w": "E",
+          "s": 32.4098,
+          "e": 32.5116
+        },
+        {
+          "w": "comenta",
+          "s": 32.5826,
+          "e": 32.9186
+        },
+        {
+          "w": "qual",
+          "s": 32.9598,
+          "e": 33.1124
+        },
+        {
+          "w": "outro",
+          "s": 33.1528,
+          "e": 33.3668
+        }
+      ]
+    },
+    {
+      "text": "como faz isso você",
+      "start": 33.3975,
+      "end": 34.2483,
+      "words": [
+        {
+          "w": "como",
+          "s": 33.3975,
+          "e": 33.5703
+        },
+        {
+          "w": "faz",
+          "s": 33.6212,
+          "e": 33.8151
+        },
+        {
+          "w": "isso",
+          "s": 33.8765,
+          "e": 33.9984
+        },
+        {
+          "w": "você",
+          "s": 34.0388,
+          "e": 34.1914
+        }
+      ]
+    },
+    {
+      "text": "quer ver!",
+      "start": 34.2633,
+      "end": 34.7433,
+      "words": [
+        {
+          "w": "quer",
+          "s": 34.2633,
+          "e": 34.3546
+        },
+        {
+          "w": "ver!",
+          "s": 34.4054,
+          "e": 34.6598
+        }
+      ]
+    }
+  ]
+}
