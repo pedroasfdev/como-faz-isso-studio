@@ -161,6 +161,31 @@
     "check",
     "whoosh",
     "alarm",
-    "touchdown"
-  ]
+    "touchdown",
+    "roar",
+    "pow"
+  ],
+  "character3d": {
+    "component": "src/assets/character3d/Mascot3D.tsx (@remotion/three + Three.js + @react-three/fiber, flatShading low-poly)",
+    "preview": "src/assets/character3d/Studio3DPreview.tsx (composição Preview3D)",
+    "poses": ["idle", "panic", "punching", "running", "celebrating", "thinking"]
+  },
+  "engines": [
+    "Remotion 4 (2D SVG cinematográfico + Story.tsx)",
+    "Remotion + Three.js (@remotion/three — 3D low-poly sem créditos de vídeo IA)",
+    "HyperFrames (HTML/CSS motion graphics CLI)"
+  ],
+  "voiceProfiles": {
+    "freeUnlimitedEdgeTTS": [
+      "references/edge-profile.json (pt-BR-AntonioNeural)",
+      "references/edge-andrew-profile.json (en-US-AndrewMultilingualNeural)",
+      "references/edge-brian-profile.json (en-US-BrianMultilingualNeural)",
+      "references/edge-thalita-profile.json (pt-BR-ThalitaMultilingualNeural)"
+    ],
+    "premiumElevenLabs": "references/elevenlabs-profile.json (Liam)"
+  },
+  "styleAndAnalytics": {
+    "styleSheet": "references/style-sheet.md",
+    "analyticsLog": "analytics/reels-log.json"
+  }
 }

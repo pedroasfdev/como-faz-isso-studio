@@ -1,10 +1,10 @@
 {
   "provider": "edge",
   "voice": "pt-BR-AntonioNeural",
-  "rate": "+28%",
-  "pitch": "+0Hz",
+  "rate": "+20%",
+  "pitch": "+2Hz",
   "lead": 0.08,
   "gap": 0.14,
-  "tail": 0.4,
+  "tail": 0.35,
   "target_lufs": -14.0
 }

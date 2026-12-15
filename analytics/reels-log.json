@@ -1,0 +1,40 @@
+{
+  "channel": "@comofazisso1",
+  "updatedAt": "2026-12-15",
+  "strategyNotes": [
+    "O bait de DM no vídeo do gelo gerou 3x mais compartilhamentos do que curtidas (2,75% de taxa de envio em 109 de alcance), validando a mecânica de zoeira pro amigo.",
+    "O gargalo de alcance (~117 views) foi retenção média de 10s em vídeo de 45s (22%) causada por layout de slide estático.",
+    "Ações aplicadas na v2.0+: cenas 100% únicas em Remotion (2D cinematográfico e 3D low-poly Three.js), cortes a cada 2-3s, duração reduzida para 25-35s e gancho real na 1ª linha da legenda."
+  ],
+  "reels": [
+    {
+      "slug": "pousar-aviao-sem-piloto",
+      "publishedAt": "2026-12-13",
+      "engine": "remotion-2d-v1-template",
+      "durationSec": 49.9,
+      "views": 117,
+      "reach": 104,
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "avgWatchSec": null,
+      "notes": "Estreia do perfil; formato v1 com cards/blueprint. Bom acabamento visual mas poucos compartilhamentos."
+    },
+    {
+      "slug": "atravessar-gelo-fino",
+      "publishedAt": "2026-12-14",
+      "engine": "remotion-2d-v1-template",
+      "durationSec": 45.5,
+      "views": 117,
+      "reach": 109,
+      "likes": 1,
+      "comments": 0,
+      "shares": 3,
+      "saves": 0,
+      "avgWatchSec": 10,
+      "retentionPct": 22.0,
+      "notes": "Bait de DM funcionou (3 compartilhamentos vs 1 curtida), mas 10s de retenção média em 45s travou distribuição. Legenda abriu com 'Manda esse vídeo...'."
+    }
+  ]
+}

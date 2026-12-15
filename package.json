@@ -11,9 +11,12 @@
   "dependencies": {
     "@fontsource/barlow-condensed": "5.3.1",
     "@fontsource/noto-sans": "5.3.1",
+    "@react-three/fiber": "^9.8.2",
+    "@remotion/three": "^4.0.542",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "remotion": "4.0.542"
+    "remotion": "4.0.542",
+    "three": "^0.187.0"
   },
   "devDependencies": {
     "@remotion/bundler": "4.0.542",
@@ -21,6 +24,8 @@
     "@remotion/renderer": "4.0.542",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
+    "@types/three": "^0.187.0",
+    "hyperframes": "^0.10.46",
     "typescript": "^5.9.0"
   }
 }

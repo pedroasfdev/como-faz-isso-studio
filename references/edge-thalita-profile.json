@@ -1,0 +1,10 @@
+{
+  "provider": "edge",
+  "voice": "pt-BR-ThalitaMultilingualNeural",
+  "rate": "+16%",
+  "pitch": "+0Hz",
+  "lead": 0.08,
+  "gap": 0.14,
+  "tail": 0.35,
+  "target_lufs": -14.0
+}
