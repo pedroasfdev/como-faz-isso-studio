@@ -312,6 +312,96 @@ async def synthesize_edge(segments: list[dict], profile: dict, work: Path):
     return assemble_clips(clips, lead, gap, tail)
 
 
+def synthesize_kokoro(segments: list[dict], profile: dict, slug: str):
+    """Sintetiza narração local gratuita e ilimitada via Kokoro-82M (ONNX) com blend de vozes
+    e alinhamento palavra por palavra via faster-whisper."""
+    from faster_whisper import WhisperModel
+    from kokoro_onnx import Kokoro
+    import soundfile as sf
+
+    model_path = Path(profile.get('model_path', ROOT / '.cache/kokoro/kokoro-v1.0.onnx'))
+    voices_path = Path(profile.get('voices_path', ROOT / '.cache/kokoro/voices-v1.0.bin'))
+    if not model_path.is_absolute():
+        model_path = ROOT / model_path
+    if not voices_path.is_absolute():
+        voices_path = ROOT / voices_path
+    if not model_path.exists() or not voices_path.exists():
+        raise FileNotFoundError(
+            f'Arquivos do Kokoro-82M não encontrados em {model_path} / {voices_path}. '
+            'Baixe kokoro-v1.0.onnx e voices-v1.0.bin em .cache/kokoro/.'
+        )
+
+    lang = profile.get('lang', 'pt-br')
+    speed = float(profile.get('speed', 1.30))
+    tempo = float(profile.get('tempo', 1.0))
+    lead = float(profile.get('lead', 0.08))
+    gap = float(profile.get('gap', 0.12))
+    tail = float(profile.get('tail', 0.35))
+    voice_spec = profile.get('voice', 'pm_alex')
+    blend_spec = profile.get('blend')
+    whisper_size = profile.get('whisper_model', 'base')
+
+    kokoro = Kokoro(str(model_path), str(voices_path))
+    if isinstance(blend_spec, dict) and blend_spec:
+        style = None
+        for v_name, weight in blend_spec.items():
+            part = kokoro.get_voice_style(v_name) * float(weight)
+            style = part if style is None else (style + part)
+        voice_input = style
+        voice_label = '+'.join(f'{k}:{v}' for k, v in blend_spec.items())
+    else:
+        voice_input = voice_spec
+        voice_label = str(voice_spec)
+
+    archive_dir = ROOT / 'voice' / 'kokoro' / slug
+    archive_dir.mkdir(parents=True, exist_ok=True)
+    print(f'Kokoro-82M · voz "{voice_label}" (speed={speed}) · arquivo em {archive_dir.relative_to(ROOT)}', flush=True)
+
+    whisper = None
+    clips = []
+    for idx, seg in enumerate(segments):
+        sig = hashlib.sha256(json.dumps({
+            'text': seg['text'], 'voice': voice_label, 'lang': lang, 'speed': speed, 'whisper': whisper_size,
+        }, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+
+        wav_path = archive_dir / f"{idx + 1:02d}-{seg['id']}.wav"
+        meta_path = archive_dir / f"{idx + 1:02d}-{seg['id']}.json"
+        heard = None
+        if wav_path.exists() and meta_path.exists():
+            saved = json.loads(meta_path.read_text(encoding='utf-8'))
+            if saved.get('signature') == sig and saved.get('words') and wav_path.stat().st_size > 1000:
+                heard = saved['words']
+                print(f'  Reaproveitando tomada Kokoro arquivada: {wav_path.name}', flush=True)
+
+        if heard is None:
+            print(f'  Gerando cena no Kokoro-82M: {seg["id"]}…', flush=True)
+            audio24, sr_k = kokoro.create(seg['text'], voice=voice_input, speed=speed, lang=lang)
+            audio24 = np.asarray(audio24, dtype=np.float32)
+            sf.write(wav_path, audio24, sr_k)
+            if whisper is None:
+                whisper = WhisperModel(whisper_size, device='cpu', compute_type='int8')
+            audio16 = signal.resample_poly(audio24, 16000, sr_k).astype(np.float32)
+            w_segs, _ = whisper.transcribe(audio16, language='pt', word_timestamps=True, vad_filter=False)
+            heard = [
+                {'w': w.word.strip(), 's': float(w.start), 'e': float(w.end)}
+                for s in w_segs
+                for w in (s.words or [])
+                if w.word.strip()
+            ]
+            meta_path.write_text(
+                json.dumps({'signature': sig, 'voice': voice_label, 'words': heard}, ensure_ascii=False, indent=2) + '\n',
+                encoding='utf-8',
+            )
+
+        scaled_heard = [{'w': w['w'], 's': w['s'] / tempo, 'e': w['e'] / tempo} for w in heard]
+        samples = decode_mono(wav_path, tempo=tempo)
+        aligned = map_tokens_to_words(seg['text'], scaled_heard, len(samples) / SR)
+        trimmed, shifted = trim_silence(samples, aligned)
+        clips.append((seg, trimmed, shifted))
+
+    return assemble_clips(clips, lead, gap, tail)
+
+
 def place_stereo(buf: np.ndarray, mono: np.ndarray, at_sec: float, gain: float = 1.0, pan: float = 0.0):
     a = int(round(at_sec * SR))
     if a < 0 or a >= len(buf):
@@ -459,6 +549,8 @@ def main():
         target_lufs = float(profile.get('target_lufs', -14.0))
         if profile.get('provider') == 'elevenlabs':
             duration, timing_scenes, timing_words, voice_mono = synthesize_elevenlabs(segments, profile, slug)
+        elif profile.get('provider') == 'kokoro':
+            duration, timing_scenes, timing_words, voice_mono = synthesize_kokoro(segments, profile, slug)
         else:
             duration, timing_scenes, timing_words, voice_mono = asyncio.run(synthesize_edge(segments, profile, work))
 

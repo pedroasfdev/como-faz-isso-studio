@@ -1,0 +1,16 @@
+{
+  "provider": "kokoro",
+  "voice_name": "Kokoro-82M Alex + Michael (PT-BR +20%)",
+  "blend": {
+    "pm_alex": 0.65,
+    "am_michael": 0.35
+  },
+  "lang": "pt-br",
+  "speed": 1.30,
+  "tempo": 1.0,
+  "lead": 0.08,
+  "gap": 0.12,
+  "tail": 0.35,
+  "target_lufs": -14.0,
+  "whisper_model": "base"
+}

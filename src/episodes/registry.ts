@@ -1,6 +1,7 @@
 import React from 'react';
 import type {EpisodeConfig, TimingData} from '../types';
 import {BearSurvivalStory} from './sobreviver-ataque-de-urso/Story';
+import {DeerSurvivalStory} from './sobreviver-ataque-de-veado/Story';
 
 export type CustomStoryProps = {
   timing: TimingData;
@@ -20,4 +21,5 @@ export type CustomStoryProps = {
  */
 export const CUSTOM_STORIES: Record<string, React.ComponentType<CustomStoryProps>> = {
   'sobreviver-ataque-de-urso': BearSurvivalStory,
+  'sobreviver-ataque-de-veado': DeerSurvivalStory,
 };

@@ -1,0 +1,49 @@
+[
+  {
+    "id": "gancho",
+    "environment": "sinking-car",
+    "envOptions": {
+      "stormIntensity": 0.7
+    },
+    "accent": "cyan",
+    "sfx": [
+      {"atWord": "piscina", "fallback": 0.25, "kind": "whoosh"},
+      {"atWord": "mar", "fallback": 0.62, "kind": "alarm"}
+    ],
+    "review": true
+  },
+  {
+    "id": "erro",
+    "environment": "sinking-car",
+    "envOptions": {
+      "stormIntensity": 0.9
+    },
+    "accent": "red",
+    "sfx": [
+      {"atWord": "rapido", "fallback": 0.55, "kind": "whoosh"}
+    ]
+  },
+  {
+    "id": "olhar",
+    "environment": "sinking-car",
+    "envOptions": {
+      "stormIntensity": 0.65
+    },
+    "accent": "yellow",
+    "sfx": [
+      {"atWord": "maior", "fallback": 0.52, "kind": "check"}
+    ]
+  },
+  {
+    "id": "defesa",
+    "environment": "sinking-car",
+    "envOptions": {
+      "stormIntensity": 0.85
+    },
+    "accent": "lime",
+    "sfx": [
+      {"atWord": "focinho", "fallback": 0.52, "kind": "pow"},
+      {"atWord": "solta", "fallback": 0.85, "kind": "check"}
+    ]
+  }
+]

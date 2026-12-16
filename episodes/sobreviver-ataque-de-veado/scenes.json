@@ -1,0 +1,51 @@
+[
+  {
+    "id": "gancho",
+    "environment": "sky-freefall",
+    "envOptions": {
+      "stormIntensity": 0.45
+    },
+    "accent": "yellow",
+    "sfx": [
+      {"atWord": "atacar", "fallback": 0.25, "kind": "roar"},
+      {"atWord": "costas", "fallback": 0.85, "kind": "alarm"}
+    ],
+    "review": true
+  },
+  {
+    "id": "perigo",
+    "environment": "sky-freefall",
+    "envOptions": {
+      "stormIntensity": 0.55
+    },
+    "accent": "red",
+    "sfx": [
+      {"atWord": "cinquenta", "fallback": 0.52, "kind": "whoosh"},
+      {"atWord": "navalha", "fallback": 0.85, "kind": "pow"}
+    ]
+  },
+  {
+    "id": "postura",
+    "environment": "sky-freefall",
+    "envOptions": {
+      "stormIntensity": 0.4
+    },
+    "accent": "cyan",
+    "sfx": [
+      {"atWord": "frente", "fallback": 0.25, "kind": "check"},
+      {"atWord": "mochila", "fallback": 0.78, "kind": "click"}
+    ]
+  },
+  {
+    "id": "defesa",
+    "environment": "sky-freefall",
+    "envOptions": {
+      "stormIntensity": 0.5
+    },
+    "accent": "yellow",
+    "sfx": [
+      {"atWord": "galhada", "fallback": 0.22, "kind": "roar"},
+      {"atWord": "olhos", "fallback": 0.72, "kind": "check"}
+    ]
+  }
+]

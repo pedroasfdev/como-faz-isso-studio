@@ -1,0 +1,1780 @@
+{
+  "duration": 41.93333333333333,
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "gancho",
+      "start": 0.0,
+      "end": 7.3081,
+      "text": "Se um veado te atacar por trás no meio da trilha, o que você faz? Primeiro: não abaixa e nem tenta correr de costas."
+    },
+    {
+      "id": "perigo",
+      "start": 7.3081,
+      "end": 16.9588,
+      "text": "Parece piada, mas um veado macho em época de acasalamento pesa mais de cem quilos, corre a cinquenta por hora e ataca com os cascos dianteiros igual navalha."
+    },
+    {
+      "id": "postura",
+      "start": 16.9588,
+      "end": 25.7647,
+      "text": "Então fique de pé, vire de frente pra ele e nunca dê as costas. Levante os braços, fale firme, e coloque uma árvore ou mochila entre vocês dois."
+    },
+    {
+      "id": "defesa",
+      "start": 25.7647,
+      "end": 33.8066,
+      "text": "Se ele baixar a galhada pra investir, não tente empurrar nem segurar pelos chifres. Vá recuando devagar olhando nos olhos até sair do território dele."
+    },
+    {
+      "id": "encerramento",
+      "start": 33.8066,
+      "end": 41.93333333333333,
+      "text": "Manda esse vídeo pro seu amigo que já ia sair correndo de costas se um veado aparecesse atrás dele. E comenta qual outro como faz isso você quer ver!"
+    }
+  ],
+  "words": [
+    {
+      "w": "Se",
+      "s": 0.11,
+      "e": 0.2118,
+      "scene": "gancho"
+    },
+    {
+      "w": "um",
+      "s": 0.2732,
+      "e": 0.3135,
+      "scene": "gancho"
+    },
+    {
+      "w": "veado",
+      "s": 0.3547,
+      "e": 0.6907,
+      "scene": "gancho"
+    },
+    {
+      "w": "te",
+      "s": 0.7311,
+      "e": 0.7723,
+      "scene": "gancho"
+    },
+    {
+      "w": "atacar",
+      "s": 0.7925,
+      "e": 1.0881,
+      "scene": "gancho"
+    },
+    {
+      "w": "por",
+      "s": 1.1486,
+      "e": 1.2714,
+      "scene": "gancho"
+    },
+    {
+      "w": "trás",
+      "s": 1.3319,
+      "e": 1.5863,
+      "scene": "gancho"
+    },
+    {
+      "w": "no",
+      "s": 1.6477,
+      "e": 1.7091,
+      "scene": "gancho"
+    },
+    {
+      "w": "meio",
+      "s": 1.7802,
+      "e": 1.974,
+      "scene": "gancho"
+    },
+    {
+      "w": "da",
+      "s": 2.0144,
+      "e": 2.0758,
+      "scene": "gancho"
+    },
+    {
+      "w": "trilha,",
+      "s": 2.1267,
+      "e": 2.6153,
+      "scene": "gancho"
+    },
+    {
+      "w": "o",
+      "s": 2.7986,
+      "e": 2.86,
+      "scene": "gancho"
+    },
+    {
+      "w": "que",
+      "s": 2.9004,
+      "e": 2.9618,
+      "scene": "gancho"
+    },
+    {
+      "w": "você",
+      "s": 3.0021,
+      "e": 3.1653,
+      "scene": "gancho"
+    },
+    {
+      "w": "faz?",
+      "s": 3.2363,
+      "e": 3.6846,
+      "scene": "gancho"
+    },
+    {
+      "w": "Primeiro:",
+      "s": 3.9697,
+      "e": 4.51,
+      "scene": "gancho"
+    },
+    {
+      "w": "não",
+      "s": 4.846,
+      "e": 4.9784,
+      "scene": "gancho"
+    },
+    {
+      "w": "abaixa",
+      "s": 5.0188,
+      "e": 5.467,
+      "scene": "gancho"
+    },
+    {
+      "w": "e",
+      "s": 5.5074,
+      "e": 5.5793,
+      "scene": "gancho"
+    },
+    {
+      "w": "nem",
+      "s": 5.7118,
+      "e": 5.8846,
+      "scene": "gancho"
+    },
+    {
+      "w": "tenta",
+      "s": 5.9661,
+      "e": 6.2311,
+      "scene": "gancho"
+    },
+    {
+      "w": "correr",
+      "s": 6.2819,
+      "e": 6.5056,
+      "scene": "gancho"
+    },
+    {
+      "w": "de",
+      "s": 6.5363,
+      "e": 6.5872,
+      "scene": "gancho"
+    },
+    {
+      "w": "costas.",
+      "s": 6.6381,
+      "e": 7.1881,
+      "scene": "gancho"
+    },
+    {
+      "w": "Parece",
+      "s": 7.4081,
+      "e": 7.7344,
+      "scene": "perigo"
+    },
+    {
+      "w": "piada,",
+      "s": 7.7747,
+      "e": 8.3967,
+      "scene": "perigo"
+    },
+    {
+      "w": "mas",
+      "s": 8.5291,
+      "e": 8.6712,
+      "scene": "perigo"
+    },
+    {
+      "w": "um",
+      "s": 8.773,
+      "e": 8.8238,
+      "scene": "perigo"
+    },
+    {
+      "w": "veado",
+      "s": 8.8949,
+      "e": 9.2519,
+      "scene": "perigo"
+    },
+    {
+      "w": "macho",
+      "s": 9.3133,
+      "e": 9.6493,
+      "scene": "perigo"
+    },
+    {
+      "w": "em",
+      "s": 9.6695,
+      "e": 9.7203,
+      "scene": "perigo"
+    },
+    {
+      "w": "época",
+      "s": 9.7817,
+      "e": 10.016,
+      "scene": "perigo"
+    },
+    {
+      "w": "de",
+      "s": 10.0563,
+      "e": 10.0967,
+      "scene": "perigo"
+    },
+    {
+      "w": "acasalamento",
+      "s": 10.1274,
+      "e": 10.7589,
+      "scene": "perigo"
+    },
+    {
+      "w": "pesa",
+      "s": 10.8203,
+      "e": 11.0747,
+      "scene": "perigo"
+    },
+    {
+      "w": "mais",
+      "s": 11.1361,
+      "e": 11.3291,
+      "scene": "perigo"
+    },
+    {
+      "w": "de",
+      "s": 11.3703,
+      "e": 11.4414,
+      "scene": "perigo"
+    },
+    {
+      "w": "cem",
+      "s": 11.4923,
+      "e": 11.6756,
+      "scene": "perigo"
+    },
+    {
+      "w": "quilos,",
+      "s": 11.7265,
+      "e": 12.3475,
+      "scene": "perigo"
+    },
+    {
+      "w": "corre",
+      "s": 12.5923,
+      "e": 12.837,
+      "scene": "perigo"
+    },
+    {
+      "w": "a",
+      "s": 12.8668,
+      "e": 12.8879,
+      "scene": "perigo"
+    },
+    {
+      "w": "cinquenta",
+      "s": 12.9177,
+      "e": 13.4072,
+      "scene": "perigo"
+    },
+    {
+      "w": "por",
+      "s": 13.4475,
+      "e": 13.5905,
+      "scene": "perigo"
+    },
+    {
+      "w": "hora",
+      "s": 13.6309,
+      "e": 13.9063,
+      "scene": "perigo"
+    },
+    {
+      "w": "e",
+      "s": 14.1195,
+      "e": 14.2221,
+      "scene": "perigo"
+    },
+    {
+      "w": "ataca",
+      "s": 14.273,
+      "e": 14.6598,
+      "scene": "perigo"
+    },
+    {
+      "w": "com",
+      "s": 14.7002,
+      "e": 14.8019,
+      "scene": "perigo"
+    },
+    {
+      "w": "os",
+      "s": 14.8431,
+      "e": 14.894,
+      "scene": "perigo"
+    },
+    {
+      "w": "cascos",
+      "s": 14.9546,
+      "e": 15.2809,
+      "scene": "perigo"
+    },
+    {
+      "w": "dianteiros",
+      "s": 15.3212,
+      "e": 15.8107,
+      "scene": "perigo"
+    },
+    {
+      "w": "igual",
+      "s": 15.8712,
+      "e": 16.1467,
+      "scene": "perigo"
+    },
+    {
+      "w": "navalha.",
+      "s": 16.187,
+      "e": 16.8388,
+      "scene": "perigo"
+    },
+    {
+      "w": "Então",
+      "s": 17.0588,
+      "e": 17.293,
+      "scene": "postura"
+    },
+    {
+      "w": "fique",
+      "s": 17.3237,
+      "e": 17.4667,
+      "scene": "postura"
+    },
+    {
+      "w": "de",
+      "s": 17.507,
+      "e": 17.5579,
+      "scene": "postura"
+    },
+    {
+      "w": "pé,",
+      "s": 17.5991,
+      "e": 18.0368,
+      "scene": "postura"
+    },
+    {
+      "w": "vire",
+      "s": 18.2509,
+      "e": 18.4342,
+      "scene": "postura"
+    },
+    {
+      "w": "de",
+      "s": 18.4746,
+      "e": 18.536,
+      "scene": "postura"
+    },
+    {
+      "w": "frente",
+      "s": 18.5974,
+      "e": 18.8316,
+      "scene": "postura"
+    },
+    {
+      "w": "pra",
+      "s": 18.8614,
+      "e": 18.9939,
+      "scene": "postura"
+    },
+    {
+      "w": "ele",
+      "s": 19.0658,
+      "e": 19.2588,
+      "scene": "postura"
+    },
+    {
+      "w": "e",
+      "s": 19.3,
+      "e": 19.3403,
+      "scene": "postura"
+    },
+    {
+      "w": "nunca",
+      "s": 19.4017,
+      "e": 19.6561,
+      "scene": "postura"
+    },
+    {
+      "w": "dê",
+      "s": 19.6965,
+      "e": 19.7684,
+      "scene": "postura"
+    },
+    {
+      "w": "as",
+      "s": 19.7886,
+      "e": 19.85,
+      "scene": "postura"
+    },
+    {
+      "w": "costas.",
+      "s": 19.9105,
+      "e": 20.5114,
+      "scene": "postura"
+    },
+    {
+      "w": "Levante",
+      "s": 20.8982,
+      "e": 21.2246,
+      "scene": "postura"
+    },
+    {
+      "w": "os",
+      "s": 21.2553,
+      "e": 21.3158,
+      "scene": "postura"
+    },
+    {
+      "w": "braços,",
+      "s": 21.357,
+      "e": 22.0395,
+      "scene": "postura"
+    },
+    {
+      "w": "fale",
+      "s": 22.1412,
+      "e": 22.3553,
+      "scene": "postura"
+    },
+    {
+      "w": "firme,",
+      "s": 22.4263,
+      "e": 22.9254,
+      "scene": "postura"
+    },
+    {
+      "w": "e",
+      "s": 23.0579,
+      "e": 23.1395,
+      "scene": "postura"
+    },
+    {
+      "w": "coloque",
+      "s": 23.2,
+      "e": 23.5667,
+      "scene": "postura"
+    },
+    {
+      "w": "uma",
+      "s": 23.5974,
+      "e": 23.7193,
+      "scene": "postura"
+    },
+    {
+      "w": "árvore",
+      "s": 23.7807,
+      "e": 24.0763,
+      "scene": "postura"
+    },
+    {
+      "w": "ou",
+      "s": 24.1167,
+      "e": 24.1675,
+      "scene": "postura"
+    },
+    {
+      "w": "mochila",
+      "s": 24.2184,
+      "e": 24.6667,
+      "scene": "postura"
+    },
+    {
+      "w": "entre",
+      "s": 24.6974,
+      "e": 24.85,
+      "scene": "postura"
+    },
+    {
+      "w": "vocês",
+      "s": 24.8807,
+      "e": 25.1351,
+      "scene": "postura"
+    },
+    {
+      "w": "dois.",
+      "s": 25.1763,
+      "e": 25.6447,
+      "scene": "postura"
+    },
+    {
+      "w": "Se",
+      "s": 25.8647,
+      "e": 25.977,
+      "scene": "defesa"
+    },
+    {
+      "w": "ele",
+      "s": 25.9972,
+      "e": 26.0893,
+      "scene": "defesa"
+    },
+    {
+      "w": "baixar",
+      "s": 26.1296,
+      "e": 26.3946,
+      "scene": "defesa"
+    },
+    {
+      "w": "a",
+      "s": 26.4358,
+      "e": 26.456,
+      "scene": "defesa"
+    },
+    {
+      "w": "galhada",
+      "s": 26.4761,
+      "e": 26.7717,
+      "scene": "defesa"
+    },
+    {
+      "w": "pra",
+      "s": 26.8121,
+      "e": 26.8937,
+      "scene": "defesa"
+    },
+    {
+      "w": "investir,",
+      "s": 26.9138,
+      "e": 27.5051,
+      "scene": "defesa"
+    },
+    {
+      "w": "não",
+      "s": 27.7182,
+      "e": 27.8717,
+      "scene": "defesa"
+    },
+    {
+      "w": "tente",
+      "s": 27.9226,
+      "e": 28.177,
+      "scene": "defesa"
+    },
+    {
+      "w": "empurrar",
+      "s": 28.1972,
+      "e": 28.5946,
+      "scene": "defesa"
+    },
+    {
+      "w": "nem",
+      "s": 28.656,
+      "e": 28.7577,
+      "scene": "defesa"
+    },
+    {
+      "w": "segurar",
+      "s": 28.8086,
+      "e": 29.134,
+      "scene": "defesa"
+    },
+    {
+      "w": "pelos",
+      "s": 29.1849,
+      "e": 29.3788,
+      "scene": "defesa"
+    },
+    {
+      "w": "chifres.",
+      "s": 29.3989,
+      "e": 29.9595,
+      "scene": "defesa"
+    },
+    {
+      "w": "Vá",
+      "s": 30.4884,
+      "e": 30.6112,
+      "scene": "defesa"
+    },
+    {
+      "w": "recuando",
+      "s": 30.6419,
+      "e": 31.0384,
+      "scene": "defesa"
+    },
+    {
+      "w": "devagar",
+      "s": 31.0893,
+      "e": 31.5279,
+      "scene": "defesa"
+    },
+    {
+      "w": "olhando",
+      "s": 31.5788,
+      "e": 31.813,
+      "scene": "defesa"
+    },
+    {
+      "w": "nos",
+      "s": 31.8533,
+      "e": 31.9656,
+      "scene": "defesa"
+    },
+    {
+      "w": "olhos",
+      "s": 32.0674,
+      "e": 32.2814,
+      "scene": "defesa"
+    },
+    {
+      "w": "até",
+      "s": 32.3323,
+      "e": 32.4744,
+      "scene": "defesa"
+    },
+    {
+      "w": "sair",
+      "s": 32.5253,
+      "e": 32.7498,
+      "scene": "defesa"
+    },
+    {
+      "w": "do",
+      "s": 32.7805,
+      "e": 32.841,
+      "scene": "defesa"
+    },
+    {
+      "w": "território",
+      "s": 32.8823,
+      "e": 33.2586,
+      "scene": "defesa"
+    },
+    {
+      "w": "dele.",
+      "s": 33.2998,
+      "e": 33.6867,
+      "scene": "defesa"
+    },
+    {
+      "w": "Manda",
+      "s": 33.9066,
+      "e": 34.1716,
+      "scene": "encerramento"
+    },
+    {
+      "w": "esse",
+      "s": 34.1926,
+      "e": 34.3242,
+      "scene": "encerramento"
+    },
+    {
+      "w": "vídeo",
+      "s": 34.3856,
+      "e": 34.64,
+      "scene": "encerramento"
+    },
+    {
+      "w": "pro",
+      "s": 34.6812,
+      "e": 34.7935,
+      "scene": "encerramento"
+    },
+    {
+      "w": "seu",
+      "s": 34.8338,
+      "e": 34.9663,
+      "scene": "encerramento"
+    },
+    {
+      "w": "amigo",
+      "s": 35.0066,
+      "e": 35.3531,
+      "scene": "encerramento"
+    },
+    {
+      "w": "que",
+      "s": 35.404,
+      "e": 35.4751,
+      "scene": "encerramento"
+    },
+    {
+      "w": "já",
+      "s": 35.5259,
+      "e": 35.5979,
+      "scene": "encerramento"
+    },
+    {
+      "w": "ia",
+      "s": 35.6382,
+      "e": 35.7198,
+      "scene": "encerramento"
+    },
+    {
+      "w": "sair",
+      "s": 35.7602,
+      "e": 35.9338,
+      "scene": "encerramento"
+    },
+    {
+      "w": "correndo",
+      "s": 35.9847,
+      "e": 36.3514,
+      "scene": "encerramento"
+    },
+    {
+      "w": "de",
+      "s": 36.4023,
+      "e": 36.4637,
+      "scene": "encerramento"
+    },
+    {
+      "w": "costas",
+      "s": 36.5242,
+      "e": 36.8602,
+      "scene": "encerramento"
+    },
+    {
+      "w": "se",
+      "s": 36.8812,
+      "e": 36.9321,
+      "scene": "encerramento"
+    },
+    {
+      "w": "um",
+      "s": 36.9724,
+      "e": 37.0128,
+      "scene": "encerramento"
+    },
+    {
+      "w": "veado",
+      "s": 37.0742,
+      "e": 37.3391,
+      "scene": "encerramento"
+    },
+    {
+      "w": "aparecesse",
+      "s": 37.3593,
+      "e": 37.7672,
+      "scene": "encerramento"
+    },
+    {
+      "w": "atrás",
+      "s": 37.7873,
+      "e": 38.011,
+      "scene": "encerramento"
+    },
+    {
+      "w": "dele.",
+      "s": 38.0619,
+      "e": 38.5005,
+      "scene": "encerramento"
+    },
+    {
+      "w": "E",
+      "s": 38.8873,
+      "e": 38.9689,
+      "scene": "encerramento"
+    },
+    {
+      "w": "comenta",
+      "s": 39.04,
+      "e": 39.4373,
+      "scene": "encerramento"
+    },
+    {
+      "w": "qual",
+      "s": 39.4979,
+      "e": 39.6716,
+      "scene": "encerramento"
+    },
+    {
+      "w": "outro",
+      "s": 39.7023,
+      "e": 40.0584,
+      "scene": "encerramento"
+    },
+    {
+      "w": "como",
+      "s": 40.0987,
+      "e": 40.2724,
+      "scene": "encerramento"
+    },
+    {
+      "w": "faz",
+      "s": 40.3233,
+      "e": 40.5268,
+      "scene": "encerramento"
+    },
+    {
+      "w": "isso",
+      "s": 40.6286,
+      "e": 40.7917,
+      "scene": "encerramento"
+    },
+    {
+      "w": "você",
+      "s": 40.8224,
+      "e": 40.9751,
+      "scene": "encerramento"
+    },
+    {
+      "w": "quer",
+      "s": 41.0259,
+      "e": 41.1382,
+      "scene": "encerramento"
+    },
+    {
+      "w": "ver!",
+      "s": 41.1891,
+      "e": 41.504,
+      "scene": "encerramento"
+    }
+  ],
+  "captions": [
+    {
+      "text": "Se um veado te",
+      "start": 0.11,
+      "end": 0.7775,
+      "words": [
+        {
+          "w": "Se",
+          "s": 0.11,
+          "e": 0.2118
+        },
+        {
+          "w": "um",
+          "s": 0.2732,
+          "e": 0.3135
+        },
+        {
+          "w": "veado",
+          "s": 0.3547,
+          "e": 0.6907
+        },
+        {
+          "w": "te",
+          "s": 0.7311,
+          "e": 0.7723
+        }
+      ]
+    },
+    {
+      "text": "atacar por trás no",
+      "start": 0.7925,
+      "end": 1.7652,
+      "words": [
+        {
+          "w": "atacar",
+          "s": 0.7925,
+          "e": 1.0881
+        },
+        {
+          "w": "por",
+          "s": 1.1486,
+          "e": 1.2714
+        },
+        {
+          "w": "trás",
+          "s": 1.3319,
+          "e": 1.5863
+        },
+        {
+          "w": "no",
+          "s": 1.6477,
+          "e": 1.7091
+        }
+      ]
+    },
+    {
+      "text": "meio da trilha, o",
+      "start": 1.7802,
+      "end": 2.8854,
+      "words": [
+        {
+          "w": "meio",
+          "s": 1.7802,
+          "e": 1.974
+        },
+        {
+          "w": "da",
+          "s": 2.0144,
+          "e": 2.0758
+        },
+        {
+          "w": "trilha,",
+          "s": 2.1267,
+          "e": 2.6153
+        },
+        {
+          "w": "o",
+          "s": 2.7986,
+          "e": 2.86
+        }
+      ]
+    },
+    {
+      "text": "que você faz?",
+      "start": 2.9004,
+      "end": 3.7546,
+      "words": [
+        {
+          "w": "que",
+          "s": 2.9004,
+          "e": 2.9618
+        },
+        {
+          "w": "você",
+          "s": 3.0021,
+          "e": 3.1653
+        },
+        {
+          "w": "faz?",
+          "s": 3.2363,
+          "e": 3.6846
+        }
+      ]
+    },
+    {
+      "text": "Primeiro: não abaixa e",
+      "start": 3.9697,
+      "end": 5.6493,
+      "words": [
+        {
+          "w": "Primeiro:",
+          "s": 3.9697,
+          "e": 4.51
+        },
+        {
+          "w": "não",
+          "s": 4.846,
+          "e": 4.9784
+        },
+        {
+          "w": "abaixa",
+          "s": 5.0188,
+          "e": 5.467
+        },
+        {
+          "w": "e",
+          "s": 5.5074,
+          "e": 5.5793
+        }
+      ]
+    },
+    {
+      "text": "nem tenta correr de",
+      "start": 5.7118,
+      "end": 6.6231,
+      "words": [
+        {
+          "w": "nem",
+          "s": 5.7118,
+          "e": 5.8846
+        },
+        {
+          "w": "tenta",
+          "s": 5.9661,
+          "e": 6.2311
+        },
+        {
+          "w": "correr",
+          "s": 6.2819,
+          "e": 6.5056
+        },
+        {
+          "w": "de",
+          "s": 6.5363,
+          "e": 6.5872
+        }
+      ]
+    },
+    {
+      "text": "costas.",
+      "start": 6.6381,
+      "end": 7.2581,
+      "words": [
+        {
+          "w": "costas.",
+          "s": 6.6381,
+          "e": 7.1881
+        }
+      ]
+    },
+    {
+      "text": "Parece piada, mas um",
+      "start": 7.4081,
+      "end": 8.8799,
+      "words": [
+        {
+          "w": "Parece",
+          "s": 7.4081,
+          "e": 7.7344
+        },
+        {
+          "w": "piada,",
+          "s": 7.7747,
+          "e": 8.3967
+        },
+        {
+          "w": "mas",
+          "s": 8.5291,
+          "e": 8.6712
+        },
+        {
+          "w": "um",
+          "s": 8.773,
+          "e": 8.8238
+        }
+      ]
+    },
+    {
+      "text": "veado macho em época",
+      "start": 8.8949,
+      "end": 10.0413,
+      "words": [
+        {
+          "w": "veado",
+          "s": 8.8949,
+          "e": 9.2519
+        },
+        {
+          "w": "macho",
+          "s": 9.3133,
+          "e": 9.6493
+        },
+        {
+          "w": "em",
+          "s": 9.6695,
+          "e": 9.7203
+        },
+        {
+          "w": "época",
+          "s": 9.7817,
+          "e": 10.016
+        }
+      ]
+    },
+    {
+      "text": "de acasalamento pesa mais",
+      "start": 10.0563,
+      "end": 11.3553,
+      "words": [
+        {
+          "w": "de",
+          "s": 10.0563,
+          "e": 10.0967
+        },
+        {
+          "w": "acasalamento",
+          "s": 10.1274,
+          "e": 10.7589
+        },
+        {
+          "w": "pesa",
+          "s": 10.8203,
+          "e": 11.0747
+        },
+        {
+          "w": "mais",
+          "s": 11.1361,
+          "e": 11.3291
+        }
+      ]
+    },
+    {
+      "text": "de cem quilos, corre",
+      "start": 11.3703,
+      "end": 12.8518,
+      "words": [
+        {
+          "w": "de",
+          "s": 11.3703,
+          "e": 11.4414
+        },
+        {
+          "w": "cem",
+          "s": 11.4923,
+          "e": 11.6756
+        },
+        {
+          "w": "quilos,",
+          "s": 11.7265,
+          "e": 12.3475
+        },
+        {
+          "w": "corre",
+          "s": 12.5923,
+          "e": 12.837
+        }
+      ]
+    },
+    {
+      "text": "a cinquenta por hora",
+      "start": 12.8668,
+      "end": 13.9763,
+      "words": [
+        {
+          "w": "a",
+          "s": 12.8668,
+          "e": 12.8879
+        },
+        {
+          "w": "cinquenta",
+          "s": 12.9177,
+          "e": 13.4072
+        },
+        {
+          "w": "por",
+          "s": 13.4475,
+          "e": 13.5905
+        },
+        {
+          "w": "hora",
+          "s": 13.6309,
+          "e": 13.9063
+        }
+      ]
+    },
+    {
+      "text": "e ataca com os",
+      "start": 14.1195,
+      "end": 14.9396,
+      "words": [
+        {
+          "w": "e",
+          "s": 14.1195,
+          "e": 14.2221
+        },
+        {
+          "w": "ataca",
+          "s": 14.273,
+          "e": 14.6598
+        },
+        {
+          "w": "com",
+          "s": 14.7002,
+          "e": 14.8019
+        },
+        {
+          "w": "os",
+          "s": 14.8431,
+          "e": 14.894
+        }
+      ]
+    },
+    {
+      "text": "cascos dianteiros igual",
+      "start": 14.9546,
+      "end": 16.172,
+      "words": [
+        {
+          "w": "cascos",
+          "s": 14.9546,
+          "e": 15.2809
+        },
+        {
+          "w": "dianteiros",
+          "s": 15.3212,
+          "e": 15.8107
+        },
+        {
+          "w": "igual",
+          "s": 15.8712,
+          "e": 16.1467
+        }
+      ]
+    },
+    {
+      "text": "navalha.",
+      "start": 16.187,
+      "end": 16.9088,
+      "words": [
+        {
+          "w": "navalha.",
+          "s": 16.187,
+          "e": 16.8388
+        }
+      ]
+    },
+    {
+      "text": "Então fique de pé,",
+      "start": 17.0588,
+      "end": 18.1068,
+      "words": [
+        {
+          "w": "Então",
+          "s": 17.0588,
+          "e": 17.293
+        },
+        {
+          "w": "fique",
+          "s": 17.3237,
+          "e": 17.4667
+        },
+        {
+          "w": "de",
+          "s": 17.507,
+          "e": 17.5579
+        },
+        {
+          "w": "pé,",
+          "s": 17.5991,
+          "e": 18.0368
+        }
+      ]
+    },
+    {
+      "text": "vire de frente pra",
+      "start": 18.2509,
+      "end": 19.0508,
+      "words": [
+        {
+          "w": "vire",
+          "s": 18.2509,
+          "e": 18.4342
+        },
+        {
+          "w": "de",
+          "s": 18.4746,
+          "e": 18.536
+        },
+        {
+          "w": "frente",
+          "s": 18.5974,
+          "e": 18.8316
+        },
+        {
+          "w": "pra",
+          "s": 18.8614,
+          "e": 18.9939
+        }
+      ]
+    },
+    {
+      "text": "ele e nunca dê",
+      "start": 19.0658,
+      "end": 19.7736,
+      "words": [
+        {
+          "w": "ele",
+          "s": 19.0658,
+          "e": 19.2588
+        },
+        {
+          "w": "e",
+          "s": 19.3,
+          "e": 19.3403
+        },
+        {
+          "w": "nunca",
+          "s": 19.4017,
+          "e": 19.6561
+        },
+        {
+          "w": "dê",
+          "s": 19.6965,
+          "e": 19.7684
+        }
+      ]
+    },
+    {
+      "text": "as costas.",
+      "start": 19.7886,
+      "end": 20.5814,
+      "words": [
+        {
+          "w": "as",
+          "s": 19.7886,
+          "e": 19.85
+        },
+        {
+          "w": "costas.",
+          "s": 19.9105,
+          "e": 20.5114
+        }
+      ]
+    },
+    {
+      "text": "Levante os braços, fale",
+      "start": 20.8982,
+      "end": 22.4113,
+      "words": [
+        {
+          "w": "Levante",
+          "s": 20.8982,
+          "e": 21.2246
+        },
+        {
+          "w": "os",
+          "s": 21.2553,
+          "e": 21.3158
+        },
+        {
+          "w": "braços,",
+          "s": 21.357,
+          "e": 22.0395
+        },
+        {
+          "w": "fale",
+          "s": 22.1412,
+          "e": 22.3553
+        }
+      ]
+    },
+    {
+      "text": "firme, e coloque uma",
+      "start": 22.4263,
+      "end": 23.7657,
+      "words": [
+        {
+          "w": "firme,",
+          "s": 22.4263,
+          "e": 22.9254
+        },
+        {
+          "w": "e",
+          "s": 23.0579,
+          "e": 23.1395
+        },
+        {
+          "w": "coloque",
+          "s": 23.2,
+          "e": 23.5667
+        },
+        {
+          "w": "uma",
+          "s": 23.5974,
+          "e": 23.7193
+        }
+      ]
+    },
+    {
+      "text": "árvore ou mochila entre",
+      "start": 23.7807,
+      "end": 24.8657,
+      "words": [
+        {
+          "w": "árvore",
+          "s": 23.7807,
+          "e": 24.0763
+        },
+        {
+          "w": "ou",
+          "s": 24.1167,
+          "e": 24.1675
+        },
+        {
+          "w": "mochila",
+          "s": 24.2184,
+          "e": 24.6667
+        },
+        {
+          "w": "entre",
+          "s": 24.6974,
+          "e": 24.85
+        }
+      ]
+    },
+    {
+      "text": "vocês dois.",
+      "start": 24.8807,
+      "end": 25.7147,
+      "words": [
+        {
+          "w": "vocês",
+          "s": 24.8807,
+          "e": 25.1351
+        },
+        {
+          "w": "dois.",
+          "s": 25.1763,
+          "e": 25.6447
+        }
+      ]
+    },
+    {
+      "text": "Se ele baixar a",
+      "start": 25.8647,
+      "end": 26.4611,
+      "words": [
+        {
+          "w": "Se",
+          "s": 25.8647,
+          "e": 25.977
+        },
+        {
+          "w": "ele",
+          "s": 25.9972,
+          "e": 26.0893
+        },
+        {
+          "w": "baixar",
+          "s": 26.1296,
+          "e": 26.3946
+        },
+        {
+          "w": "a",
+          "s": 26.4358,
+          "e": 26.456
+        }
+      ]
+    },
+    {
+      "text": "galhada pra investir, não",
+      "start": 26.4761,
+      "end": 27.9076,
+      "words": [
+        {
+          "w": "galhada",
+          "s": 26.4761,
+          "e": 26.7717
+        },
+        {
+          "w": "pra",
+          "s": 26.8121,
+          "e": 26.8937
+        },
+        {
+          "w": "investir,",
+          "s": 26.9138,
+          "e": 27.5051
+        },
+        {
+          "w": "não",
+          "s": 27.7182,
+          "e": 27.8717
+        }
+      ]
+    },
+    {
+      "text": "tente empurrar nem segurar",
+      "start": 27.9226,
+      "end": 29.1699,
+      "words": [
+        {
+          "w": "tente",
+          "s": 27.9226,
+          "e": 28.177
+        },
+        {
+          "w": "empurrar",
+          "s": 28.1972,
+          "e": 28.5946
+        },
+        {
+          "w": "nem",
+          "s": 28.656,
+          "e": 28.7577
+        },
+        {
+          "w": "segurar",
+          "s": 28.8086,
+          "e": 29.134
+        }
+      ]
+    },
+    {
+      "text": "pelos chifres.",
+      "start": 29.1849,
+      "end": 30.0295,
+      "words": [
+        {
+          "w": "pelos",
+          "s": 29.1849,
+          "e": 29.3788
+        },
+        {
+          "w": "chifres.",
+          "s": 29.3989,
+          "e": 29.9595
+        }
+      ]
+    },
+    {
+      "text": "Vá recuando devagar",
+      "start": 30.4884,
+      "end": 31.5638,
+      "words": [
+        {
+          "w": "Vá",
+          "s": 30.4884,
+          "e": 30.6112
+        },
+        {
+          "w": "recuando",
+          "s": 30.6419,
+          "e": 31.0384
+        },
+        {
+          "w": "devagar",
+          "s": 31.0893,
+          "e": 31.5279
+        }
+      ]
+    },
+    {
+      "text": "olhando nos olhos até",
+      "start": 31.5788,
+      "end": 32.5103,
+      "words": [
+        {
+          "w": "olhando",
+          "s": 31.5788,
+          "e": 31.813
+        },
+        {
+          "w": "nos",
+          "s": 31.8533,
+          "e": 31.9656
+        },
+        {
+          "w": "olhos",
+          "s": 32.0674,
+          "e": 32.2814
+        },
+        {
+          "w": "até",
+          "s": 32.3323,
+          "e": 32.4744
+        }
+      ]
+    },
+    {
+      "text": "sair do território dele.",
+      "start": 32.5253,
+      "end": 33.7567,
+      "words": [
+        {
+          "w": "sair",
+          "s": 32.5253,
+          "e": 32.7498
+        },
+        {
+          "w": "do",
+          "s": 32.7805,
+          "e": 32.841
+        },
+        {
+          "w": "território",
+          "s": 32.8823,
+          "e": 33.2586
+        },
+        {
+          "w": "dele.",
+          "s": 33.2998,
+          "e": 33.6867
+        }
+      ]
+    },
+    {
+      "text": "Manda esse vídeo pro",
+      "start": 33.9066,
+      "end": 34.8188,
+      "words": [
+        {
+          "w": "Manda",
+          "s": 33.9066,
+          "e": 34.1716
+        },
+        {
+          "w": "esse",
+          "s": 34.1926,
+          "e": 34.3242
+        },
+        {
+          "w": "vídeo",
+          "s": 34.3856,
+          "e": 34.64
+        },
+        {
+          "w": "pro",
+          "s": 34.6812,
+          "e": 34.7935
+        }
+      ]
+    },
+    {
+      "text": "seu amigo que já",
+      "start": 34.8338,
+      "end": 35.6232,
+      "words": [
+        {
+          "w": "seu",
+          "s": 34.8338,
+          "e": 34.9663
+        },
+        {
+          "w": "amigo",
+          "s": 35.0066,
+          "e": 35.3531
+        },
+        {
+          "w": "que",
+          "s": 35.404,
+          "e": 35.4751
+        },
+        {
+          "w": "já",
+          "s": 35.5259,
+          "e": 35.5979
+        }
+      ]
+    },
+    {
+      "text": "ia sair correndo de",
+      "start": 35.6382,
+      "end": 36.5092,
+      "words": [
+        {
+          "w": "ia",
+          "s": 35.6382,
+          "e": 35.7198
+        },
+        {
+          "w": "sair",
+          "s": 35.7602,
+          "e": 35.9338
+        },
+        {
+          "w": "correndo",
+          "s": 35.9847,
+          "e": 36.3514
+        },
+        {
+          "w": "de",
+          "s": 36.4023,
+          "e": 36.4637
+        }
+      ]
+    },
+    {
+      "text": "costas se um veado",
+      "start": 36.5242,
+      "end": 37.3443,
+      "words": [
+        {
+          "w": "costas",
+          "s": 36.5242,
+          "e": 36.8602
+        },
+        {
+          "w": "se",
+          "s": 36.8812,
+          "e": 36.9321
+        },
+        {
+          "w": "um",
+          "s": 36.9724,
+          "e": 37.0128
+        },
+        {
+          "w": "veado",
+          "s": 37.0742,
+          "e": 37.3391
+        }
+      ]
+    },
+    {
+      "text": "aparecesse atrás dele.",
+      "start": 37.3593,
+      "end": 38.5705,
+      "words": [
+        {
+          "w": "aparecesse",
+          "s": 37.3593,
+          "e": 37.7672
+        },
+        {
+          "w": "atrás",
+          "s": 37.7873,
+          "e": 38.011
+        },
+        {
+          "w": "dele.",
+          "s": 38.0619,
+          "e": 38.5005
+        }
+      ]
+    },
+    {
+      "text": "E comenta qual outro",
+      "start": 38.8873,
+      "end": 40.0837,
+      "words": [
+        {
+          "w": "E",
+          "s": 38.8873,
+          "e": 38.9689
+        },
+        {
+          "w": "comenta",
+          "s": 39.04,
+          "e": 39.4373
+        },
+        {
+          "w": "qual",
+          "s": 39.4979,
+          "e": 39.6716
+        },
+        {
+          "w": "outro",
+          "s": 39.7023,
+          "e": 40.0584
+        }
+      ]
+    },
+    {
+      "text": "como faz isso você",
+      "start": 40.0987,
+      "end": 41.0109,
+      "words": [
+        {
+          "w": "como",
+          "s": 40.0987,
+          "e": 40.2724
+        },
+        {
+          "w": "faz",
+          "s": 40.3233,
+          "e": 40.5268
+        },
+        {
+          "w": "isso",
+          "s": 40.6286,
+          "e": 40.7917
+        },
+        {
+          "w": "você",
+          "s": 40.8224,
+          "e": 40.9751
+        }
+      ]
+    },
+    {
+      "text": "quer ver!",
+      "start": 41.0259,
+      "end": 41.574,
+      "words": [
+        {
+          "w": "quer",
+          "s": 41.0259,
+          "e": 41.1382
+        },
+        {
+          "w": "ver!",
+          "s": 41.1891,
+          "e": 41.504
+        }
+      ]
+    }
+  ]
+}

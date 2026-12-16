@@ -58,16 +58,20 @@ Skill evoluída com base na engenharia reversa de vídeos milionários (*Roms An
    ```
    Inspecione os quadros em `.cache/remotion/episodes/<slug>/visual/quadros/` com `view_file` antes de gerar o áudio.
 4. **Narração, SFX e Masterização em −14 LUFS (`audio`):**
-   - **Opção gratuita e ilimitada (`Edge TTS`):**
+   - **Opção gratuita e ilimitada recomendada (`Kokoro-82M` local ONNX + `faster-whisper`):**
+     ```bash
+     VIDEO_RENDER_CPUS=$(nproc) npm run episode -- <slug> audio references/kokoro-alex-michael-profile.json
+     ```
+     Suporta vozes PT-BR nativas (`pm_alex`, `pf_dora`) e **blend de vozes** (ex.: `pm_alex` 65% + `am_michael` 35% em `speed: 1.30`), com tomadas arquivadas automaticamente em `voice/kokoro/<slug>/` e alinhamento palavra por palavra.
+   - **Alternativa gratuita leve (`Edge TTS`):**
      ```bash
      VIDEO_RENDER_CPUS=$(nproc) npm run episode -- <slug> audio references/edge-profile.json
      ```
-     Perfis disponíveis: `edge-profile.json` (`pt-BR-AntonioNeural`), `edge-andrew-profile.json` (`en-US-AndrewMultilingualNeural`), `edge-brian-profile.json` (`en-US-BrianMultilingualNeural`), `edge-thalita-profile.json` (`pt-BR-ThalitaMultilingualNeural`).
    - **Opção premium (`ElevenLabs`, quando houver créditos):**
      ```bash
-     VIDEO_RENDER_CPUS=$(nproc) npm run episode -- <slug> audio references/elevenlabs-profile.json
+     VIDEO_RENDER_CPUS=$(nproc) npm run episode -- <slug> audio references/elevenlabs-will-profile.json
      ```
-     Chave em `ELEVENLABS_RAW_KEY`; voz `Liam` (`TX3LPaxmHKxFdv7VOQHJ`); tomadas arquivadas automaticamente em `voice/elevenlabs/<slug>/` (revisões visuais = `0` crédito extra).
+     Chave em `ELEVENLABS_RAW_KEY`; perfis `elevenlabs-will-profile.json` (`Will - Relaxed Optimist`, `bIHbv24MWmeRgasZH58o`) e `elevenlabs-profile.json` (`Liam`, `TX3LPaxmHKxFdv7VOQHJ`); tomadas arquivadas automaticamente em `voice/elevenlabs/<slug>/` (revisões visuais = `0` crédito extra).
    - Masterização em **−14,0 LUFS** com silêncios cortados e SFX sincronizados (`roar`, `pow`, `thunder`, `radio`, `click`, `check`, `whoosh`, `alarm`, `touchdown`).
 5. **Prévia com voz e legendas (`preview`):**
    ```bash
