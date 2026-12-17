@@ -1,0 +1,10 @@
+{
+  "provider": "edge",
+  "voice": "pt-BR-FranciscaNeural",
+  "rate": "+18%",
+  "pitch": "+0Hz",
+  "lead": 0.08,
+  "gap": 0.13,
+  "tail": 0.35,
+  "target_lufs": -14.0
+}
