@@ -1,0 +1,39 @@
+[
+  {
+    "id": "gancho",
+    "environment": "blueprint-grid",
+    "accent": "yellow",
+    "sfx": [
+      {"atWord": "sorte", "fallback": 0.35, "kind": "whoosh"},
+      {"atWord": "vencer", "fallback": 0.8, "kind": "check"}
+    ],
+    "review": true
+  },
+  {
+    "id": "regra1",
+    "environment": "blueprint-grid",
+    "accent": "cyan",
+    "sfx": [
+      {"atWord": "Pedra", "fallback": 0.42, "kind": "pow"},
+      {"atWord": "Papel", "fallback": 0.78, "kind": "check"}
+    ]
+  },
+  {
+    "id": "regra2",
+    "environment": "blueprint-grid",
+    "accent": "yellow",
+    "sfx": [
+      {"atWord": "repetir", "fallback": 0.45, "kind": "click"},
+      {"atWord": "vence", "fallback": 0.82, "kind": "pow"}
+    ]
+  },
+  {
+    "id": "regra3",
+    "environment": "blueprint-grid",
+    "accent": "red",
+    "sfx": [
+      {"atWord": "Papel", "fallback": 0.62, "kind": "whoosh"},
+      {"atWord": "Tesoura", "fallback": 0.88, "kind": "check"}
+    ]
+  }
+]

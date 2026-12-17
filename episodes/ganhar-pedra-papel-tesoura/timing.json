@@ -1,0 +1,1602 @@
+{
+  "duration": 35.2,
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "gancho",
+      "start": 0.0,
+      "end": 6.41,
+      "text": "Acha que Pedra, Papel e Tesoura na escola é pura sorte? O cérebro humano é previsível e você pode vencer quase toda vez."
+    },
+    {
+      "id": "regra1",
+      "start": 6.41,
+      "end": 13.88,
+      "text": "Primeiro truque: na primeira jogada, homens começam jogando Pedra na maioria das vezes. Então já comece jogando Papel pra vencer de cara."
+    },
+    {
+      "id": "regra2",
+      "start": 13.88,
+      "end": 21.29,
+      "text": "Segundo truque, descoberto num estudo real: quem ganha tende a repetir a mesma jogada. Então jogue logo o que vence o que acabou de te derrotar."
+    },
+    {
+      "id": "regra3",
+      "start": 21.29,
+      "end": 28.9,
+      "text": "Já quem perde quase sempre muda pra vencer a sua última jogada. Se você ganhou com Pedra, ele vai jogar Papel — então já solte a Tesoura."
+    },
+    {
+      "id": "encerramento",
+      "start": 28.9,
+      "end": 35.2,
+      "text": "Manda esse vídeo pro seu amigo que vai perder todas no intervalo amanhã. E comenta qual outro como faz isso você quer ver!"
+    }
+  ],
+  "words": [
+    {
+      "w": "Acha",
+      "s": 0.08,
+      "e": 0.22,
+      "scene": "gancho"
+    },
+    {
+      "w": "que",
+      "s": 0.22,
+      "e": 0.36,
+      "scene": "gancho"
+    },
+    {
+      "w": "Pedra,",
+      "s": 0.36,
+      "e": 0.66,
+      "scene": "gancho"
+    },
+    {
+      "w": "Papel",
+      "s": 0.66,
+      "e": 0.92,
+      "scene": "gancho"
+    },
+    {
+      "w": "e",
+      "s": 0.92,
+      "e": 1.16,
+      "scene": "gancho"
+    },
+    {
+      "w": "Tesoura",
+      "s": 1.16,
+      "e": 1.48,
+      "scene": "gancho"
+    },
+    {
+      "w": "na",
+      "s": 1.48,
+      "e": 1.58,
+      "scene": "gancho"
+    },
+    {
+      "w": "escola",
+      "s": 1.58,
+      "e": 1.88,
+      "scene": "gancho"
+    },
+    {
+      "w": "é",
+      "s": 1.88,
+      "e": 2.08,
+      "scene": "gancho"
+    },
+    {
+      "w": "pura",
+      "s": 2.08,
+      "e": 2.24,
+      "scene": "gancho"
+    },
+    {
+      "w": "sorte?",
+      "s": 2.24,
+      "e": 2.6,
+      "scene": "gancho"
+    },
+    {
+      "w": "O",
+      "s": 2.94,
+      "e": 3.12,
+      "scene": "gancho"
+    },
+    {
+      "w": "cérebro",
+      "s": 3.12,
+      "e": 3.42,
+      "scene": "gancho"
+    },
+    {
+      "w": "humano",
+      "s": 3.42,
+      "e": 3.68,
+      "scene": "gancho"
+    },
+    {
+      "w": "é",
+      "s": 3.68,
+      "e": 3.84,
+      "scene": "gancho"
+    },
+    {
+      "w": "previsível",
+      "s": 3.84,
+      "e": 4.36,
+      "scene": "gancho"
+    },
+    {
+      "w": "e",
+      "s": 4.36,
+      "e": 4.6,
+      "scene": "gancho"
+    },
+    {
+      "w": "você",
+      "s": 4.6,
+      "e": 4.78,
+      "scene": "gancho"
+    },
+    {
+      "w": "pode",
+      "s": 4.78,
+      "e": 5.06,
+      "scene": "gancho"
+    },
+    {
+      "w": "vencer",
+      "s": 5.06,
+      "e": 5.5,
+      "scene": "gancho"
+    },
+    {
+      "w": "quase",
+      "s": 5.5,
+      "e": 5.72,
+      "scene": "gancho"
+    },
+    {
+      "w": "toda",
+      "s": 5.72,
+      "e": 6.04,
+      "scene": "gancho"
+    },
+    {
+      "w": "vez.",
+      "s": 6.04,
+      "e": 6.3,
+      "scene": "gancho"
+    },
+    {
+      "w": "Primeiro",
+      "s": 6.47,
+      "e": 6.81,
+      "scene": "regra1"
+    },
+    {
+      "w": "truque:",
+      "s": 6.93,
+      "e": 7.21,
+      "scene": "regra1"
+    },
+    {
+      "w": "na",
+      "s": 7.45,
+      "e": 7.49,
+      "scene": "regra1"
+    },
+    {
+      "w": "primeira",
+      "s": 7.49,
+      "e": 7.75,
+      "scene": "regra1"
+    },
+    {
+      "w": "jogada,",
+      "s": 7.75,
+      "e": 8.25,
+      "scene": "regra1"
+    },
+    {
+      "w": "homens",
+      "s": 8.51,
+      "e": 8.77,
+      "scene": "regra1"
+    },
+    {
+      "w": "começam",
+      "s": 8.77,
+      "e": 9.21,
+      "scene": "regra1"
+    },
+    {
+      "w": "jogando",
+      "s": 9.21,
+      "e": 9.59,
+      "scene": "regra1"
+    },
+    {
+      "w": "Pedra",
+      "s": 9.59,
+      "e": 9.93,
+      "scene": "regra1"
+    },
+    {
+      "w": "na",
+      "s": 9.93,
+      "e": 10.01,
+      "scene": "regra1"
+    },
+    {
+      "w": "maioria",
+      "s": 10.01,
+      "e": 10.23,
+      "scene": "regra1"
+    },
+    {
+      "w": "das",
+      "s": 10.23,
+      "e": 10.53,
+      "scene": "regra1"
+    },
+    {
+      "w": "vezes.",
+      "s": 10.53,
+      "e": 10.81,
+      "scene": "regra1"
+    },
+    {
+      "w": "Então",
+      "s": 11.31,
+      "e": 11.59,
+      "scene": "regra1"
+    },
+    {
+      "w": "já",
+      "s": 11.59,
+      "e": 11.77,
+      "scene": "regra1"
+    },
+    {
+      "w": "comece",
+      "s": 11.77,
+      "e": 12.05,
+      "scene": "regra1"
+    },
+    {
+      "w": "jogando",
+      "s": 12.05,
+      "e": 12.49,
+      "scene": "regra1"
+    },
+    {
+      "w": "Papel",
+      "s": 12.49,
+      "e": 12.77,
+      "scene": "regra1"
+    },
+    {
+      "w": "pra",
+      "s": 12.77,
+      "e": 12.99,
+      "scene": "regra1"
+    },
+    {
+      "w": "vencer",
+      "s": 12.99,
+      "e": 13.37,
+      "scene": "regra1"
+    },
+    {
+      "w": "de",
+      "s": 13.37,
+      "e": 13.51,
+      "scene": "regra1"
+    },
+    {
+      "w": "cara.",
+      "s": 13.51,
+      "e": 13.77,
+      "scene": "regra1"
+    },
+    {
+      "w": "Segundo",
+      "s": 13.94,
+      "e": 14.22,
+      "scene": "regra2"
+    },
+    {
+      "w": "truque,",
+      "s": 14.22,
+      "e": 14.58,
+      "scene": "regra2"
+    },
+    {
+      "w": "descoberto",
+      "s": 14.66,
+      "e": 15.14,
+      "scene": "regra2"
+    },
+    {
+      "w": "num",
+      "s": 15.14,
+      "e": 15.28,
+      "scene": "regra2"
+    },
+    {
+      "w": "estudo",
+      "s": 15.28,
+      "e": 15.6,
+      "scene": "regra2"
+    },
+    {
+      "w": "real:",
+      "s": 15.6,
+      "e": 15.9,
+      "scene": "regra2"
+    },
+    {
+      "w": "quem",
+      "s": 16.22,
+      "e": 16.3,
+      "scene": "regra2"
+    },
+    {
+      "w": "ganha",
+      "s": 16.3,
+      "e": 16.6,
+      "scene": "regra2"
+    },
+    {
+      "w": "tende",
+      "s": 16.6,
+      "e": 16.96,
+      "scene": "regra2"
+    },
+    {
+      "w": "a",
+      "s": 16.96,
+      "e": 17.02,
+      "scene": "regra2"
+    },
+    {
+      "w": "repetir",
+      "s": 17.02,
+      "e": 17.4,
+      "scene": "regra2"
+    },
+    {
+      "w": "a",
+      "s": 17.4,
+      "e": 17.52,
+      "scene": "regra2"
+    },
+    {
+      "w": "mesma",
+      "s": 17.52,
+      "e": 17.74,
+      "scene": "regra2"
+    },
+    {
+      "w": "jogada.",
+      "s": 17.74,
+      "e": 18.2,
+      "scene": "regra2"
+    },
+    {
+      "w": "Então",
+      "s": 18.54,
+      "e": 18.84,
+      "scene": "regra2"
+    },
+    {
+      "w": "jogue",
+      "s": 18.92,
+      "e": 19.22,
+      "scene": "regra2"
+    },
+    {
+      "w": "logo",
+      "s": 19.22,
+      "e": 19.38,
+      "scene": "regra2"
+    },
+    {
+      "w": "o",
+      "s": 19.38,
+      "e": 19.58,
+      "scene": "regra2"
+    },
+    {
+      "w": "que",
+      "s": 19.58,
+      "e": 19.64,
+      "scene": "regra2"
+    },
+    {
+      "w": "vence",
+      "s": 19.64,
+      "e": 20.0,
+      "scene": "regra2"
+    },
+    {
+      "w": "o",
+      "s": 20.1,
+      "e": 20.12,
+      "scene": "regra2"
+    },
+    {
+      "w": "que",
+      "s": 20.1,
+      "e": 20.18,
+      "scene": "regra2"
+    },
+    {
+      "w": "acabou",
+      "s": 20.18,
+      "e": 20.4,
+      "scene": "regra2"
+    },
+    {
+      "w": "de",
+      "s": 20.4,
+      "e": 20.62,
+      "scene": "regra2"
+    },
+    {
+      "w": "te",
+      "s": 20.62,
+      "e": 20.74,
+      "scene": "regra2"
+    },
+    {
+      "w": "derrotar.",
+      "s": 20.74,
+      "e": 21.18,
+      "scene": "regra2"
+    },
+    {
+      "w": "Já",
+      "s": 21.35,
+      "e": 21.47,
+      "scene": "regra3"
+    },
+    {
+      "w": "quem",
+      "s": 21.47,
+      "e": 21.63,
+      "scene": "regra3"
+    },
+    {
+      "w": "perde",
+      "s": 21.63,
+      "e": 21.97,
+      "scene": "regra3"
+    },
+    {
+      "w": "quase",
+      "s": 21.97,
+      "e": 22.23,
+      "scene": "regra3"
+    },
+    {
+      "w": "sempre",
+      "s": 22.23,
+      "e": 22.61,
+      "scene": "regra3"
+    },
+    {
+      "w": "muda",
+      "s": 22.61,
+      "e": 22.93,
+      "scene": "regra3"
+    },
+    {
+      "w": "pra",
+      "s": 22.93,
+      "e": 23.03,
+      "scene": "regra3"
+    },
+    {
+      "w": "vencer",
+      "s": 23.03,
+      "e": 23.37,
+      "scene": "regra3"
+    },
+    {
+      "w": "a",
+      "s": 23.37,
+      "e": 23.49,
+      "scene": "regra3"
+    },
+    {
+      "w": "sua",
+      "s": 23.49,
+      "e": 23.63,
+      "scene": "regra3"
+    },
+    {
+      "w": "última",
+      "s": 23.63,
+      "e": 23.97,
+      "scene": "regra3"
+    },
+    {
+      "w": "jogada.",
+      "s": 23.97,
+      "e": 24.51,
+      "scene": "regra3"
+    },
+    {
+      "w": "Se",
+      "s": 24.83,
+      "e": 24.95,
+      "scene": "regra3"
+    },
+    {
+      "w": "você",
+      "s": 24.95,
+      "e": 25.11,
+      "scene": "regra3"
+    },
+    {
+      "w": "ganhou",
+      "s": 25.11,
+      "e": 25.41,
+      "scene": "regra3"
+    },
+    {
+      "w": "com",
+      "s": 25.41,
+      "e": 25.57,
+      "scene": "regra3"
+    },
+    {
+      "w": "Pedra,",
+      "s": 25.57,
+      "e": 25.99,
+      "scene": "regra3"
+    },
+    {
+      "w": "ele",
+      "s": 25.99,
+      "e": 26.31,
+      "scene": "regra3"
+    },
+    {
+      "w": "vai",
+      "s": 26.31,
+      "e": 26.45,
+      "scene": "regra3"
+    },
+    {
+      "w": "jogar",
+      "s": 26.45,
+      "e": 26.73,
+      "scene": "regra3"
+    },
+    {
+      "w": "Papel",
+      "s": 26.73,
+      "e": 27.11,
+      "scene": "regra3"
+    },
+    {
+      "w": "—",
+      "s": 27.11,
+      "e": 27.43,
+      "scene": "regra3"
+    },
+    {
+      "w": "então",
+      "s": 27.43,
+      "e": 27.67,
+      "scene": "regra3"
+    },
+    {
+      "w": "já",
+      "s": 27.67,
+      "e": 27.91,
+      "scene": "regra3"
+    },
+    {
+      "w": "solte",
+      "s": 27.91,
+      "e": 28.29,
+      "scene": "regra3"
+    },
+    {
+      "w": "a",
+      "s": 28.29,
+      "e": 28.37,
+      "scene": "regra3"
+    },
+    {
+      "w": "Tesoura.",
+      "s": 28.37,
+      "e": 28.79,
+      "scene": "regra3"
+    },
+    {
+      "w": "Manda",
+      "s": 28.96,
+      "e": 29.18,
+      "scene": "encerramento"
+    },
+    {
+      "w": "esse",
+      "s": 29.18,
+      "e": 29.3,
+      "scene": "encerramento"
+    },
+    {
+      "w": "vídeo",
+      "s": 29.3,
+      "e": 29.56,
+      "scene": "encerramento"
+    },
+    {
+      "w": "pro",
+      "s": 29.56,
+      "e": 29.82,
+      "scene": "encerramento"
+    },
+    {
+      "w": "seu",
+      "s": 29.82,
+      "e": 29.92,
+      "scene": "encerramento"
+    },
+    {
+      "w": "amigo",
+      "s": 29.92,
+      "e": 30.18,
+      "scene": "encerramento"
+    },
+    {
+      "w": "que",
+      "s": 30.18,
+      "e": 30.5,
+      "scene": "encerramento"
+    },
+    {
+      "w": "vai",
+      "s": 30.5,
+      "e": 30.62,
+      "scene": "encerramento"
+    },
+    {
+      "w": "perder",
+      "s": 30.62,
+      "e": 30.88,
+      "scene": "encerramento"
+    },
+    {
+      "w": "todas",
+      "s": 30.88,
+      "e": 31.18,
+      "scene": "encerramento"
+    },
+    {
+      "w": "no",
+      "s": 31.18,
+      "e": 31.4,
+      "scene": "encerramento"
+    },
+    {
+      "w": "intervalo",
+      "s": 31.4,
+      "e": 31.92,
+      "scene": "encerramento"
+    },
+    {
+      "w": "amanhã.",
+      "s": 31.92,
+      "e": 32.24,
+      "scene": "encerramento"
+    },
+    {
+      "w": "E",
+      "s": 32.24,
+      "e": 32.7,
+      "scene": "encerramento"
+    },
+    {
+      "w": "comenta",
+      "s": 32.7,
+      "e": 33.02,
+      "scene": "encerramento"
+    },
+    {
+      "w": "qual",
+      "s": 33.02,
+      "e": 33.2,
+      "scene": "encerramento"
+    },
+    {
+      "w": "outro",
+      "s": 33.2,
+      "e": 33.56,
+      "scene": "encerramento"
+    },
+    {
+      "w": "como",
+      "s": 33.56,
+      "e": 33.76,
+      "scene": "encerramento"
+    },
+    {
+      "w": "faz",
+      "s": 33.76,
+      "e": 33.94,
+      "scene": "encerramento"
+    },
+    {
+      "w": "isso",
+      "s": 33.94,
+      "e": 34.18,
+      "scene": "encerramento"
+    },
+    {
+      "w": "você",
+      "s": 34.18,
+      "e": 34.38,
+      "scene": "encerramento"
+    },
+    {
+      "w": "quer",
+      "s": 34.38,
+      "e": 34.54,
+      "scene": "encerramento"
+    },
+    {
+      "w": "ver!",
+      "s": 34.54,
+      "e": 34.8,
+      "scene": "encerramento"
+    }
+  ],
+  "captions": [
+    {
+      "text": "Acha que Pedra, Papel",
+      "start": 0.08,
+      "end": 0.905,
+      "words": [
+        {
+          "w": "Acha",
+          "s": 0.08,
+          "e": 0.22
+        },
+        {
+          "w": "que",
+          "s": 0.22,
+          "e": 0.36
+        },
+        {
+          "w": "Pedra,",
+          "s": 0.36,
+          "e": 0.66
+        },
+        {
+          "w": "Papel",
+          "s": 0.66,
+          "e": 0.92
+        }
+      ]
+    },
+    {
+      "text": "e Tesoura na escola",
+      "start": 0.92,
+      "end": 1.865,
+      "words": [
+        {
+          "w": "e",
+          "s": 0.92,
+          "e": 1.16
+        },
+        {
+          "w": "Tesoura",
+          "s": 1.16,
+          "e": 1.48
+        },
+        {
+          "w": "na",
+          "s": 1.48,
+          "e": 1.58
+        },
+        {
+          "w": "escola",
+          "s": 1.58,
+          "e": 1.88
+        }
+      ]
+    },
+    {
+      "text": "é pura sorte?",
+      "start": 1.88,
+      "end": 2.67,
+      "words": [
+        {
+          "w": "é",
+          "s": 1.88,
+          "e": 2.08
+        },
+        {
+          "w": "pura",
+          "s": 2.08,
+          "e": 2.24
+        },
+        {
+          "w": "sorte?",
+          "s": 2.24,
+          "e": 2.6
+        }
+      ]
+    },
+    {
+      "text": "O cérebro humano é",
+      "start": 2.94,
+      "end": 3.825,
+      "words": [
+        {
+          "w": "O",
+          "s": 2.94,
+          "e": 3.12
+        },
+        {
+          "w": "cérebro",
+          "s": 3.12,
+          "e": 3.42
+        },
+        {
+          "w": "humano",
+          "s": 3.42,
+          "e": 3.68
+        },
+        {
+          "w": "é",
+          "s": 3.68,
+          "e": 3.84
+        }
+      ]
+    },
+    {
+      "text": "previsível e você pode",
+      "start": 3.84,
+      "end": 5.045,
+      "words": [
+        {
+          "w": "previsível",
+          "s": 3.84,
+          "e": 4.36
+        },
+        {
+          "w": "e",
+          "s": 4.36,
+          "e": 4.6
+        },
+        {
+          "w": "você",
+          "s": 4.6,
+          "e": 4.78
+        },
+        {
+          "w": "pode",
+          "s": 4.78,
+          "e": 5.06
+        }
+      ]
+    },
+    {
+      "text": "vencer quase toda vez.",
+      "start": 5.06,
+      "end": 6.37,
+      "words": [
+        {
+          "w": "vencer",
+          "s": 5.06,
+          "e": 5.5
+        },
+        {
+          "w": "quase",
+          "s": 5.5,
+          "e": 5.72
+        },
+        {
+          "w": "toda",
+          "s": 5.72,
+          "e": 6.04
+        },
+        {
+          "w": "vez.",
+          "s": 6.04,
+          "e": 6.3
+        }
+      ]
+    },
+    {
+      "text": "Primeiro truque:",
+      "start": 6.47,
+      "end": 7.28,
+      "words": [
+        {
+          "w": "Primeiro",
+          "s": 6.47,
+          "e": 6.81
+        },
+        {
+          "w": "truque:",
+          "s": 6.93,
+          "e": 7.21
+        }
+      ]
+    },
+    {
+      "text": "na primeira jogada, homens",
+      "start": 7.45,
+      "end": 8.755,
+      "words": [
+        {
+          "w": "na",
+          "s": 7.45,
+          "e": 7.49
+        },
+        {
+          "w": "primeira",
+          "s": 7.49,
+          "e": 7.75
+        },
+        {
+          "w": "jogada,",
+          "s": 7.75,
+          "e": 8.25
+        },
+        {
+          "w": "homens",
+          "s": 8.51,
+          "e": 8.77
+        }
+      ]
+    },
+    {
+      "text": "começam jogando Pedra na",
+      "start": 8.77,
+      "end": 9.995,
+      "words": [
+        {
+          "w": "começam",
+          "s": 8.77,
+          "e": 9.21
+        },
+        {
+          "w": "jogando",
+          "s": 9.21,
+          "e": 9.59
+        },
+        {
+          "w": "Pedra",
+          "s": 9.59,
+          "e": 9.93
+        },
+        {
+          "w": "na",
+          "s": 9.93,
+          "e": 10.01
+        }
+      ]
+    },
+    {
+      "text": "maioria das vezes.",
+      "start": 10.01,
+      "end": 10.88,
+      "words": [
+        {
+          "w": "maioria",
+          "s": 10.01,
+          "e": 10.23
+        },
+        {
+          "w": "das",
+          "s": 10.23,
+          "e": 10.53
+        },
+        {
+          "w": "vezes.",
+          "s": 10.53,
+          "e": 10.81
+        }
+      ]
+    },
+    {
+      "text": "Então já comece jogando",
+      "start": 11.31,
+      "end": 12.475,
+      "words": [
+        {
+          "w": "Então",
+          "s": 11.31,
+          "e": 11.59
+        },
+        {
+          "w": "já",
+          "s": 11.59,
+          "e": 11.77
+        },
+        {
+          "w": "comece",
+          "s": 11.77,
+          "e": 12.05
+        },
+        {
+          "w": "jogando",
+          "s": 12.05,
+          "e": 12.49
+        }
+      ]
+    },
+    {
+      "text": "Papel pra vencer de",
+      "start": 12.49,
+      "end": 13.495,
+      "words": [
+        {
+          "w": "Papel",
+          "s": 12.49,
+          "e": 12.77
+        },
+        {
+          "w": "pra",
+          "s": 12.77,
+          "e": 12.99
+        },
+        {
+          "w": "vencer",
+          "s": 12.99,
+          "e": 13.37
+        },
+        {
+          "w": "de",
+          "s": 13.37,
+          "e": 13.51
+        }
+      ]
+    },
+    {
+      "text": "cara.",
+      "start": 13.51,
+      "end": 13.925,
+      "words": [
+        {
+          "w": "cara.",
+          "s": 13.51,
+          "e": 13.77
+        }
+      ]
+    },
+    {
+      "text": "Segundo truque, descoberto",
+      "start": 13.94,
+      "end": 15.125,
+      "words": [
+        {
+          "w": "Segundo",
+          "s": 13.94,
+          "e": 14.22
+        },
+        {
+          "w": "truque,",
+          "s": 14.22,
+          "e": 14.58
+        },
+        {
+          "w": "descoberto",
+          "s": 14.66,
+          "e": 15.14
+        }
+      ]
+    },
+    {
+      "text": "num estudo real:",
+      "start": 15.14,
+      "end": 15.97,
+      "words": [
+        {
+          "w": "num",
+          "s": 15.14,
+          "e": 15.28
+        },
+        {
+          "w": "estudo",
+          "s": 15.28,
+          "e": 15.6
+        },
+        {
+          "w": "real:",
+          "s": 15.6,
+          "e": 15.9
+        }
+      ]
+    },
+    {
+      "text": "quem ganha tende a",
+      "start": 16.22,
+      "end": 17.005,
+      "words": [
+        {
+          "w": "quem",
+          "s": 16.22,
+          "e": 16.3
+        },
+        {
+          "w": "ganha",
+          "s": 16.3,
+          "e": 16.6
+        },
+        {
+          "w": "tende",
+          "s": 16.6,
+          "e": 16.96
+        },
+        {
+          "w": "a",
+          "s": 16.96,
+          "e": 17.02
+        }
+      ]
+    },
+    {
+      "text": "repetir a mesma jogada.",
+      "start": 17.02,
+      "end": 18.27,
+      "words": [
+        {
+          "w": "repetir",
+          "s": 17.02,
+          "e": 17.4
+        },
+        {
+          "w": "a",
+          "s": 17.4,
+          "e": 17.52
+        },
+        {
+          "w": "mesma",
+          "s": 17.52,
+          "e": 17.74
+        },
+        {
+          "w": "jogada.",
+          "s": 17.74,
+          "e": 18.2
+        }
+      ]
+    },
+    {
+      "text": "Então jogue logo o",
+      "start": 18.54,
+      "end": 19.565,
+      "words": [
+        {
+          "w": "Então",
+          "s": 18.54,
+          "e": 18.84
+        },
+        {
+          "w": "jogue",
+          "s": 18.92,
+          "e": 19.22
+        },
+        {
+          "w": "logo",
+          "s": 19.22,
+          "e": 19.38
+        },
+        {
+          "w": "o",
+          "s": 19.38,
+          "e": 19.58
+        }
+      ]
+    },
+    {
+      "text": "que vence o que",
+      "start": 19.58,
+      "end": 20.165,
+      "words": [
+        {
+          "w": "que",
+          "s": 19.58,
+          "e": 19.64
+        },
+        {
+          "w": "vence",
+          "s": 19.64,
+          "e": 20.0
+        },
+        {
+          "w": "o",
+          "s": 20.1,
+          "e": 20.12
+        },
+        {
+          "w": "que",
+          "s": 20.1,
+          "e": 20.18
+        }
+      ]
+    },
+    {
+      "text": "acabou de te derrotar.",
+      "start": 20.18,
+      "end": 21.25,
+      "words": [
+        {
+          "w": "acabou",
+          "s": 20.18,
+          "e": 20.4
+        },
+        {
+          "w": "de",
+          "s": 20.4,
+          "e": 20.62
+        },
+        {
+          "w": "te",
+          "s": 20.62,
+          "e": 20.74
+        },
+        {
+          "w": "derrotar.",
+          "s": 20.74,
+          "e": 21.18
+        }
+      ]
+    },
+    {
+      "text": "Já quem perde quase",
+      "start": 21.35,
+      "end": 22.215,
+      "words": [
+        {
+          "w": "Já",
+          "s": 21.35,
+          "e": 21.47
+        },
+        {
+          "w": "quem",
+          "s": 21.47,
+          "e": 21.63
+        },
+        {
+          "w": "perde",
+          "s": 21.63,
+          "e": 21.97
+        },
+        {
+          "w": "quase",
+          "s": 21.97,
+          "e": 22.23
+        }
+      ]
+    },
+    {
+      "text": "sempre muda pra vencer",
+      "start": 22.23,
+      "end": 23.355,
+      "words": [
+        {
+          "w": "sempre",
+          "s": 22.23,
+          "e": 22.61
+        },
+        {
+          "w": "muda",
+          "s": 22.61,
+          "e": 22.93
+        },
+        {
+          "w": "pra",
+          "s": 22.93,
+          "e": 23.03
+        },
+        {
+          "w": "vencer",
+          "s": 23.03,
+          "e": 23.37
+        }
+      ]
+    },
+    {
+      "text": "a sua última jogada.",
+      "start": 23.37,
+      "end": 24.58,
+      "words": [
+        {
+          "w": "a",
+          "s": 23.37,
+          "e": 23.49
+        },
+        {
+          "w": "sua",
+          "s": 23.49,
+          "e": 23.63
+        },
+        {
+          "w": "última",
+          "s": 23.63,
+          "e": 23.97
+        },
+        {
+          "w": "jogada.",
+          "s": 23.97,
+          "e": 24.51
+        }
+      ]
+    },
+    {
+      "text": "Se você ganhou com",
+      "start": 24.83,
+      "end": 25.555,
+      "words": [
+        {
+          "w": "Se",
+          "s": 24.83,
+          "e": 24.95
+        },
+        {
+          "w": "você",
+          "s": 24.95,
+          "e": 25.11
+        },
+        {
+          "w": "ganhou",
+          "s": 25.11,
+          "e": 25.41
+        },
+        {
+          "w": "com",
+          "s": 25.41,
+          "e": 25.57
+        }
+      ]
+    },
+    {
+      "text": "Pedra, ele vai jogar",
+      "start": 25.57,
+      "end": 26.715,
+      "words": [
+        {
+          "w": "Pedra,",
+          "s": 25.57,
+          "e": 25.99
+        },
+        {
+          "w": "ele",
+          "s": 25.99,
+          "e": 26.31
+        },
+        {
+          "w": "vai",
+          "s": 26.31,
+          "e": 26.45
+        },
+        {
+          "w": "jogar",
+          "s": 26.45,
+          "e": 26.73
+        }
+      ]
+    },
+    {
+      "text": "Papel — então já",
+      "start": 26.73,
+      "end": 27.895,
+      "words": [
+        {
+          "w": "Papel",
+          "s": 26.73,
+          "e": 27.11
+        },
+        {
+          "w": "—",
+          "s": 27.11,
+          "e": 27.43
+        },
+        {
+          "w": "então",
+          "s": 27.43,
+          "e": 27.67
+        },
+        {
+          "w": "já",
+          "s": 27.67,
+          "e": 27.91
+        }
+      ]
+    },
+    {
+      "text": "solte a Tesoura.",
+      "start": 27.91,
+      "end": 28.86,
+      "words": [
+        {
+          "w": "solte",
+          "s": 27.91,
+          "e": 28.29
+        },
+        {
+          "w": "a",
+          "s": 28.29,
+          "e": 28.37
+        },
+        {
+          "w": "Tesoura.",
+          "s": 28.37,
+          "e": 28.79
+        }
+      ]
+    },
+    {
+      "text": "Manda esse vídeo pro",
+      "start": 28.96,
+      "end": 29.805,
+      "words": [
+        {
+          "w": "Manda",
+          "s": 28.96,
+          "e": 29.18
+        },
+        {
+          "w": "esse",
+          "s": 29.18,
+          "e": 29.3
+        },
+        {
+          "w": "vídeo",
+          "s": 29.3,
+          "e": 29.56
+        },
+        {
+          "w": "pro",
+          "s": 29.56,
+          "e": 29.82
+        }
+      ]
+    },
+    {
+      "text": "seu amigo que vai",
+      "start": 29.82,
+      "end": 30.605,
+      "words": [
+        {
+          "w": "seu",
+          "s": 29.82,
+          "e": 29.92
+        },
+        {
+          "w": "amigo",
+          "s": 29.92,
+          "e": 30.18
+        },
+        {
+          "w": "que",
+          "s": 30.18,
+          "e": 30.5
+        },
+        {
+          "w": "vai",
+          "s": 30.5,
+          "e": 30.62
+        }
+      ]
+    },
+    {
+      "text": "perder todas no intervalo",
+      "start": 30.62,
+      "end": 31.905,
+      "words": [
+        {
+          "w": "perder",
+          "s": 30.62,
+          "e": 30.88
+        },
+        {
+          "w": "todas",
+          "s": 30.88,
+          "e": 31.18
+        },
+        {
+          "w": "no",
+          "s": 31.18,
+          "e": 31.4
+        },
+        {
+          "w": "intervalo",
+          "s": 31.4,
+          "e": 31.92
+        }
+      ]
+    },
+    {
+      "text": "amanhã. E comenta qual",
+      "start": 31.92,
+      "end": 33.185,
+      "words": [
+        {
+          "w": "amanhã.",
+          "s": 31.92,
+          "e": 32.24
+        },
+        {
+          "w": "E",
+          "s": 32.24,
+          "e": 32.7
+        },
+        {
+          "w": "comenta",
+          "s": 32.7,
+          "e": 33.02
+        },
+        {
+          "w": "qual",
+          "s": 33.02,
+          "e": 33.2
+        }
+      ]
+    },
+    {
+      "text": "outro como faz isso",
+      "start": 33.2,
+      "end": 34.165,
+      "words": [
+        {
+          "w": "outro",
+          "s": 33.2,
+          "e": 33.56
+        },
+        {
+          "w": "como",
+          "s": 33.56,
+          "e": 33.76
+        },
+        {
+          "w": "faz",
+          "s": 33.76,
+          "e": 33.94
+        },
+        {
+          "w": "isso",
+          "s": 33.94,
+          "e": 34.18
+        }
+      ]
+    },
+    {
+      "text": "você quer ver!",
+      "start": 34.18,
+      "end": 34.87,
+      "words": [
+        {
+          "w": "você",
+          "s": 34.18,
+          "e": 34.38
+        },
+        {
+          "w": "quer",
+          "s": 34.38,
+          "e": 34.54
+        },
+        {
+          "w": "ver!",
+          "s": 34.54,
+          "e": 34.8
+        }
+      ]
+    }
+  ]
+}
